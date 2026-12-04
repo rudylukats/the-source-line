@@ -1,49 +1,76 @@
 {
-  "generated_at": "2026-12-03T02:19:02.009874+00:00",
+  "generated_at": "2026-12-04T04:18:02.517001+00:00",
   "articles": [
     {
-      "id": "60b976f4f2e8",
+      "id": "cc73845f24cc",
       "source": "Al Jazeera",
-      "headline": "US appeals court clears the way for Nidal Hasan’s execution",
-      "excerpt": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
-      "published": "2026-12-03T01:45:39+00:00",
+      "headline": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+      "excerpt": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+      "published": "2026-12-04T03:50:26+00:00",
       "featured": true
     },
     {
-      "id": "7c9ef35201fa",
+      "id": "2823ca2902d0",
+      "source": "The Lever",
+      "headline": "This Democrat Wants To Regulate Crypto And Wall Street. They Funded Her Campaign.",
+      "excerpt": "Rep. Janelle Bynum says merit should determine who leads a powerful financial oversight panel. Her record includes nearly $1 million from the industries it oversees.",
+      "link": "https://www.levernews.com/this-democrat-wants-to-regulate-crypto-and-wall-street-they-funded-her-campaign/",
+      "published": "2026-12-04T01:39:19+00:00",
+      "featured": true
+    },
+    {
+      "id": "2b8ecf1689bc",
       "source": "The Intercept",
-      "headline": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
-      "excerpt": "Pro-Israel writers worry the Myanmar ruling sets a risky precedent for potential accountability over Gaza, “given the genocide libel about Israel.” The post Myanmar Was Found Guilty of Genocide. Israel Supporters Are...",
-      "link": "https://theintercept.com/2026/12/02/israel-gaza-myanmar-rohingya-genocide/",
-      "published": "2026-12-02T20:01:48+00:00",
+      "headline": "Decoding the NSA’s Cryptic Cryptography Press Release",
+      "excerpt": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols. The post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+      "published": "2026-12-04T00:59:57+00:00",
       "featured": true
     },
     {
-      "id": "cb98d0011e15",
-      "source": "OCCRP",
-      "headline": "Businessman Behind $625 Million Papua New Guinea Project Was Penalized by Chinese Courts for Unpaid Debts",
-      "excerpt": "Top officials including Papua New Guinean prime ministers and Chinese ambassadors have promoted the Baosen Chinatown development in the country’s capital. But records obtained by OCCRP show that the managing director of...",
-      "link": "https://www.occrp.org/en/news/businessman-behind-625-million-papua-new-guinea-project-was-penalized-by-chinese-courts-for-unpaid-debts",
-      "published": "2026-12-02T19:00:00+00:00",
-      "featured": true
-    },
-    {
-      "id": "c90e5a1c8c5d",
-      "source": "404 Media",
-      "headline": "Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet",
-      "excerpt": "“Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
-      "link": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
-      "published": "2026-12-02T18:32:28+00:00",
+      "id": "d5ba4e26aa28",
+      "source": "Dropsite News",
+      "headline": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
+      "excerpt": "For the fourth winter in a row, Palestinian children are dying from exposure to the elements as a result of Israel’s continued blockade.",
+      "link": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+      "published": "2026-12-04T00:06:40+00:00",
       "featured": false
     },
     {
-      "id": "9b74e71b16f2",
-      "source": "The Lever",
-      "headline": "DOGE Cost Taxpayers $235M In Administrative Leave",
-      "excerpt": "The Department of Energy paid its employees hundreds of millions of dollars to not work as part of DOGE’s deferred resignation program.",
-      "link": "https://www.levernews.com/doge-put-energy-dept-employees-on-235m-paid-leave/",
-      "published": "2026-12-02T18:00:00+00:00",
+      "id": "de3a18b687ce",
+      "source": "404 Media",
+      "headline": "Podcast: Government Malware Was on Apple’s App Store for Months",
+      "excerpt": "Government malware was on the Apple App Store; we've living in a golden age of dumb tech ads; and a unique way to listen to Sandstorm.",
+      "link": "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
+      "published": "2026-12-03T19:39:03+00:00",
+      "featured": false
+    },
+    {
+      "id": "2690192cac69",
+      "source": "OCCRP",
+      "headline": "Searches in Cyprus and Greece Net Arrest, Luxury Assets in EU Gas Terminal Fraud Probe",
+      "excerpt": "Searches in Cyprus and Greece target suspected fraud and money laundering tied to an unfinished, EU-backed project flagged by Cypriot auditors in 2024.",
+      "link": "https://www.occrp.org/en/news/searches-in-cyprus-and-greece-net-arrest-luxury-assets-in-eu-gas-terminal-fraud-probe",
+      "published": "2026-12-03T17:53:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "d0cc126ac67c",
+      "source": "Rest of World",
+      "headline": "The myth of the shutdown-proof satellite network",
+      "excerpt": "Satellite internet use is growing, but it is not a safeguard against internet shutdowns because of state controls, regulatory chokepoints, and the whims of the operator.",
+      "link": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-12-03T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "f65f77df3d68",
+      "source": "ProPublica",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "excerpt": "The post He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+      "published": "2026-12-03T10:00:00+00:00",
       "featured": false
     },
     {
@@ -56,39 +83,12 @@
       "featured": false
     },
     {
-      "id": "2cb3289513c1",
-      "source": "Dropsite News",
-      "headline": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
-      "excerpt": "Drop Site Daily: December 2, 2026",
-      "link": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
-      "published": "2026-12-02T16:10:53+00:00",
-      "featured": false
-    },
-    {
-      "id": "95b5ced7b417",
-      "source": "ProPublica",
-      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-      "excerpt": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
-      "published": "2026-12-02T12:00:00+00:00",
-      "featured": false
-    },
-    {
       "id": "964f69f75b96",
       "source": "Bellingcat",
       "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
       "excerpt": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be...",
       "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
       "published": "2026-12-01T09:13:09+00:00",
-      "featured": false
-    },
-    {
-      "id": "296d4657f086",
-      "source": "Rest of World",
-      "headline": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
-      "excerpt": "Teacher giving instruction during Mahjong Night at St. Joseph Arts Society in San Francisco, CA on Wednesday October 21, 2026.",
-      "link": "https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-11-30T11:00:00+00:00",
       "featured": false
     },
     {
@@ -101,66 +101,66 @@
       "featured": false
     },
     {
-      "id": "a45c2ace21f9",
+      "id": "58d453417ccf",
       "source": "Al Jazeera",
-      "headline": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
-      "excerpt": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
-      "published": "2026-12-03T01:30:20+00:00",
+      "headline": "Moscow warns of reciprocal action unless US frees Russian reporter",
+      "excerpt": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+      "published": "2026-12-04T03:27:17+00:00",
       "featured": false
     },
     {
-      "id": "59a20791aee2",
-      "source": "OCCRP",
-      "headline": "Belgian University Backs Imamoglu’s Degree Amid Forgery Probe and Backlash in Turkey",
-      "excerpt": "A Belgian university confirms jailed Istanbul Mayor Ekrem Imamoglu’s new degree is authentic after Ankara launched a forgery probe, leaving his presidential eligibility hanging in the balance.",
-      "link": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
-      "published": "2026-12-02T15:59:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "4be19707d177",
-      "source": "404 Media",
-      "headline": "My Apple Watch Recorded Other Peoples’ Conversations",
-      "excerpt": "The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
-      "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
-      "published": "2026-12-02T15:47:13+00:00",
-      "featured": false
-    },
-    {
-      "id": "b510ae5e042e",
-      "source": "The Intercept",
-      "headline": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
-      "excerpt": "After halting joint operations with Ecuador, the U.S. still wants to upgrade facilities for “ghost” planes favored by Special Ops. The post U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations...",
-      "link": "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/",
-      "published": "2026-12-02T13:29:38+00:00",
-      "featured": false
-    },
-    {
-      "id": "826721564c38",
-      "source": "Dropsite News",
-      "headline": "Israel’s Fortified Military Road Inside Syrian Territory Is Stripping Forests and Olive Groves",
-      "excerpt": "Sufa 53, which Israel has been building inside Syrian territory, has damaged large tracts of farmland and forests, devastating the local economy and ecology.",
-      "link": "https://www.dropsitenews.com/p/syria-quneitra-sufa53-israeli-military-road-golan-environment",
-      "published": "2026-12-02T12:02:24+00:00",
-      "featured": false
-    },
-    {
-      "id": "753b58d2daac",
-      "source": "ProPublica",
-      "headline": "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.",
-      "excerpt": "The post Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/private-schools-vouchers-takeaways",
-      "published": "2026-12-02T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "2f0a02038b3b",
+      "id": "77dc05337322",
       "source": "The Lever",
-      "headline": "Schumer Won — He May Already Be A Lame Duck",
-      "excerpt": "Democratic senators chose Chuck Schumer to lead their new majority, despite polls showing AOC crushing him in a primary.",
-      "link": "https://www.levernews.com/schumer-won-he-may-already-be-a-lame-duck/",
-      "published": "2026-12-01T18:20:44+00:00",
+      "headline": "Smile, You’re In Mark Penn’s Israeli Influence Campaign",
+      "excerpt": "Foreign-agent filings reveal that Mark Penn’s communications empire is helping Israel produce man-on-the-street videos targeting American audiences.",
+      "link": "https://www.levernews.com/smile-youre-in-mark-penns-israeli-influence-campaign/",
+      "published": "2026-12-04T01:32:23+00:00",
+      "featured": false
+    },
+    {
+      "id": "f2c1b513ce0e",
+      "source": "The Intercept",
+      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
+      "excerpt": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?” The post Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF appeared...",
+      "link": "https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/",
+      "published": "2026-12-03T21:57:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "034385c53d19",
+      "source": "Dropsite News",
+      "headline": "Israeli Quadcopters Demolish Dozens of Homes in Gaza With Jugs of Explosives",
+      "excerpt": "Over three years into the genocide, Israel is destroying Palestinians’ homes and shelters in Gaza, including near the yellow line in Al-Maghazi refugee camp, by lowering explosives onto buildings.",
+      "link": "https://www.dropsitenews.com/p/gaza-maghazi-israeli-quadcopters-homes-destruction-displacement",
+      "published": "2026-12-03T19:27:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "a0b31b060987",
+      "source": "404 Media",
+      "headline": "Alien Life on Mars Could Be Hiding Underground, Scientists Say",
+      "excerpt": "A comprehensive review of Mars past and present habitability suggests that “thousands of sites…could be examined for evidence for ancient life” and “localized niches” of the red planet may still be habitable today.",
+      "link": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
+      "published": "2026-12-03T19:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "b29bae49630c",
+      "source": "OCCRP",
+      "headline": "U.S. Moves to Cut Off United Bank Limited UAE Over Iran Shadow Banking",
+      "excerpt": "",
+      "link": "https://www.occrp.org/en/news/us-moves-to-cut-off-united-bank-limited-uae-over-iran-shadow-banking",
+      "published": "2026-12-03T12:10:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "95b5ced7b417",
+      "source": "ProPublica",
+      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
+      "excerpt": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
+      "published": "2026-12-02T12:00:00+00:00",
       "featured": false
     },
     {
@@ -173,21 +173,21 @@
       "featured": false
     },
     {
+      "id": "296d4657f086",
+      "source": "Rest of World",
+      "headline": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
+      "excerpt": "Teacher giving instruction during Mahjong Night at St. Joseph Arts Society in San Francisco, CA on Wednesday October 21, 2026.",
+      "link": "https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-11-30T11:00:00+00:00",
+      "featured": false
+    },
+    {
       "id": "5b2ddfb37f08",
       "source": "Bellingcat",
       "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
       "excerpt": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously...",
       "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
       "published": "2026-11-28T15:04:21+00:00",
-      "featured": false
-    },
-    {
-      "id": "04faff4baea0",
-      "source": "Rest of World",
-      "headline": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-      "excerpt": "With no local safeguards in place, addictive chatbots are testing communal values and hooking children on synthetic love.",
-      "link": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-11-25T11:00:00+00:00",
       "featured": false
     },
     {
@@ -200,66 +200,66 @@
       "featured": false
     },
     {
-      "id": "681661c01deb",
+      "id": "e358e369f8ad",
       "source": "Al Jazeera",
-      "headline": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "excerpt": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
-      "published": "2026-12-03T00:55:43+00:00",
+      "headline": "Rapturous scenes as Venezuela opposition leader returns from exile",
+      "excerpt": "Venezuelan opposition leader Edmundo Gonzalez has returned home after two years in exile.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+      "published": "2026-12-04T03:07:38+00:00",
       "featured": false
     },
     {
-      "id": "21adaea52085",
-      "source": "404 Media",
-      "headline": "The 'Dataset Farmers' Market' is Bushwick’s Answer to AI Slop",
-      "excerpt": "Artists are selling their artisanal, human-curated datasets to discerning digital connoisseurs — from individually printed text messages to potato USB sticks.",
-      "link": "https://www.404media.co/dataset-farmers-market-bushwick/",
-      "published": "2026-12-02T14:40:21+00:00",
-      "featured": false
-    },
-    {
-      "id": "d4274387cd8a",
-      "source": "OCCRP",
-      "headline": "French Appeals Court Upholds Ex-President Sarkozy's 5-Year Sentence Over Libyan Funding",
-      "excerpt": "The Paris Court of Appeal confirms the former president's five-year prison sentence over the 2007 Libyan campaign finance scheme, though he will remain free pending a final appeal with France's highest court, the Court...",
-      "link": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
-      "published": "2026-12-02T14:25:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f7c5e77b65d1",
-      "source": "ProPublica",
-      "headline": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
-      "excerpt": "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
-      "published": "2026-12-02T00:20:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "65c8d462a1a0",
-      "source": "The Intercept",
-      "headline": "Republicans Ram Anti-Protest “Buffer Zone” Bill Through Committee — Despite Objections on Free Speech Grounds",
-      "excerpt": "Critics say the bill was targeted at demonstrations against Israeli settlements, but opposition from abortion rights groups may ultimately doom it. The post Republicans Ram Anti-Protest “Buffer Zone” Bill Through...",
-      "link": "https://theintercept.com/2026/12/01/protest-buffer-zone-settlements-israel-palestine/",
-      "published": "2026-12-01T22:08:07+00:00",
-      "featured": false
-    },
-    {
-      "id": "f327079cf02a",
-      "source": "Dropsite News",
-      "headline": "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in Caribbean boat strike",
-      "excerpt": "Drop Site Daily: December 1, 2026",
-      "link": "https://www.dropsitenews.com/p/chuck-schumer-senate-majority-leader-israel-palestinian-death-row-boat-strike-carribean",
-      "published": "2026-12-01T16:11:39+00:00",
-      "featured": false
-    },
-    {
-      "id": "bdb5112d477c",
+      "id": "530af7a3608a",
       "source": "The Lever",
-      "headline": "Trump Wants Your 401(k) Betting On Fossil Fuels",
-      "excerpt": "A newly proposed rule is set to steer workers’ retirement investments away from climate-friendly companies and toward fossil fuels.",
-      "link": "https://www.levernews.com/trumps-anti-esg-rule-could-erase-billions-from-workers-401-k-s/",
-      "published": "2026-11-30T19:08:07+00:00",
+      "headline": "He Wants To Slow Down AI. Why Did Anthropic Give Him Money?",
+      "excerpt": "Brad Carson fears AI could end the world. He’s pushing Congress to act — with help from a company building it.",
+      "link": "https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/",
+      "published": "2026-12-03T23:23:51+00:00",
+      "featured": false
+    },
+    {
+      "id": "6b6d62331b47",
+      "source": "404 Media",
+      "headline": "'Challenging' might be an understatement",
+      "excerpt": "A really bad graphic design job, the Jensen livestream, and more.",
+      "link": "https://www.404media.co/challenging-might-be-an-understatement/",
+      "published": "2026-12-03T17:30:19+00:00",
+      "featured": false
+    },
+    {
+      "id": "0888af20a08f",
+      "source": "Dropsite News",
+      "headline": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
+      "excerpt": "Drop Site Daily: December 3, 2026",
+      "link": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia",
+      "published": "2026-12-03T16:11:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "c106d3526140",
+      "source": "The Intercept",
+      "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
+      "excerpt": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so. The post Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It...",
+      "link": "https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/",
+      "published": "2026-12-03T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "cb98d0011e15",
+      "source": "OCCRP",
+      "headline": "Businessman Behind $625 Million Papua New Guinea Project Was Penalized by Chinese Courts for Unpaid Debts",
+      "excerpt": "Top officials including Papua New Guinean prime ministers and Chinese ambassadors have promoted the Baosen Chinatown development in the country’s capital. But records obtained by OCCRP show that the managing director of...",
+      "link": "https://www.occrp.org/en/news/businessman-behind-625-million-papua-new-guinea-project-was-penalized-by-chinese-courts-for-unpaid-debts",
+      "published": "2026-12-02T19:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "753b58d2daac",
+      "source": "ProPublica",
+      "headline": "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.",
+      "excerpt": "The post Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/private-schools-vouchers-takeaways",
+      "published": "2026-12-02T11:00:00+00:00",
       "featured": false
     },
     {
@@ -272,12 +272,12 @@
       "featured": false
     },
     {
-      "id": "b1d0b321e18b",
+      "id": "04faff4baea0",
       "source": "Rest of World",
-      "headline": "The catch in IBM’s offer to relocate its U.S.-based immigrant workers",
-      "excerpt": "Ending U.S. visa sponsorship and shifting roles abroad helps the company retain talent, but leaves employees paying a steep financial and personal price.",
-      "link": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-11-23T11:00:00+00:00",
+      "headline": "How foreign AI romance apps are reshaping youth intimacy in Africa",
+      "excerpt": "With no local safeguards in place, addictive chatbots are testing communal values and hooking children on synthetic love.",
+      "link": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-11-25T11:00:00+00:00",
       "featured": false
     },
     {
@@ -299,66 +299,66 @@
       "featured": false
     },
     {
-      "id": "241c973877bd",
+      "id": "2155354d3714",
       "source": "Al Jazeera",
-      "headline": "Paraguay’s former first lady charged with money laundering",
-      "excerpt": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
-      "published": "2026-12-03T00:36:27+00:00",
+      "headline": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+      "excerpt": "Salvadoran forces help local units to capture a power facility and coastguard headquarters in a gang-controlled area.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
+      "published": "2026-12-04T02:23:24+00:00",
       "featured": false
     },
     {
-      "id": "c9630876b1cd",
-      "source": "OCCRP",
-      "headline": "Global Watchdog Raps US over Weak Beneficial Ownership Rules",
-      "excerpt": "The United States is not above reproach, a global watchdog on financial transparency warned in a new report that cited the rollback of disclosure rules for shell companies",
-      "link": "https://www.occrp.org/en/news/global-watchdog-raps-us-over-weak-beneficial-ownership-rules",
-      "published": "2026-12-02T14:13:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "e83053e2ddf1",
-      "source": "404 Media",
-      "headline": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
-      "excerpt": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t...",
-      "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
-      "published": "2026-12-02T13:51:19+00:00",
-      "featured": false
-    },
-    {
-      "id": "2c51e284089e",
-      "source": "The Intercept",
-      "headline": "The House Passed BAAJA. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.",
-      "excerpt": "The new bill to speed up permitting could imperil lawsuits and future efforts to prevent detention center development. The post The House Passed BAAJA. Progressives Warn It Will Get Harder to Stop ICE Detention Centers....",
-      "link": "https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers/",
-      "published": "2026-12-01T19:13:43+00:00",
-      "featured": false
-    },
-    {
-      "id": "f00689390007",
-      "source": "Dropsite News",
-      "headline": "As War Rages in Yemen, African Migrants Are Forced to Sleep on the Sidewalks",
-      "excerpt": "“What kind of life is this?”—Thousands of African migrants arriving in Yemen in the hopes of making it to Gulf countries for work find themselves stranded by the war without any support.",
-      "link": "https://www.dropsitenews.com/p/yemen-aden-african-migrants-saudi-war-displacement",
-      "published": "2026-12-01T13:32:34+00:00",
-      "featured": false
-    },
-    {
-      "id": "74f322f05a24",
-      "source": "ProPublica",
-      "headline": "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services",
-      "excerpt": "The post New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
-      "published": "2026-12-01T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "93337173645d",
+      "id": "f0c184f2044b",
       "source": "The Lever",
-      "headline": "Democrats Clear The Path For Trump’s Court-Packing",
-      "excerpt": "Not one Senate Democrat stood up to block the GOP’s lame-duck judicial confirmations.",
-      "link": "https://www.levernews.com/democrats-clear-the-path-for-trumps-court-packing/",
-      "published": "2026-11-30T18:40:52+00:00",
+      "headline": "The White House Asked Nvidia For $25M Ballroom Donation Before Okaying Chip Sales To China",
+      "excerpt": "Congress’ in-house physician reportedly ordered prescriptions for patients who were never examined.",
+      "link": "https://www.levernews.com/the-white-house-asked-nvidia-for-25m-ballroom-donation-before-okaying-chip-sales-to-china/",
+      "published": "2026-12-03T18:00:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "d2cef71f3a18",
+      "source": "Dropsite News",
+      "headline": "A War Without Bombs: Sanctions Designed To Hurt Ordinary Iranians with Ehsan Safarnejad",
+      "excerpt": "War Brief: Episode 10",
+      "link": "https://www.dropsitenews.com/p/a-war-without-bombs-sanctions-designed",
+      "published": "2026-12-03T14:58:38+00:00",
+      "featured": false
+    },
+    {
+      "id": "57bf5dd306ec",
+      "source": "404 Media",
+      "headline": "Graphic Designer for ISIS Sentenced to 15 Years in Prison",
+      "excerpt": "The designer's time working for ISIS was plagued by an overbearing boss nicknamed \"The Nightmare.\"",
+      "link": "https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/",
+      "published": "2026-12-03T14:45:13+00:00",
+      "featured": false
+    },
+    {
+      "id": "1aaa4127575b",
+      "source": "The Intercept",
+      "headline": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
+      "excerpt": "Despite an order allowing the Fort Hood shooter to challenge his case in federal court, the Trump administration plans to execute him on Saturday. The post Trump Is on the Verge of Executing Nidal Hasan by Firing Squad...",
+      "link": "https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/",
+      "published": "2026-12-03T05:41:48+00:00",
+      "featured": false
+    },
+    {
+      "id": "59a20791aee2",
+      "source": "OCCRP",
+      "headline": "Belgian University Backs Imamoglu’s Degree Amid Forgery Probe and Backlash in Turkey",
+      "excerpt": "A Belgian university confirms jailed Istanbul Mayor Ekrem Imamoglu’s new degree is authentic after Ankara launched a forgery probe, leaving his presidential eligibility hanging in the balance.",
+      "link": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+      "published": "2026-12-02T15:59:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "f7c5e77b65d1",
+      "source": "ProPublica",
+      "headline": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
+      "excerpt": "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
+      "published": "2026-12-02T00:20:00+00:00",
       "featured": false
     },
     {
@@ -371,12 +371,12 @@
       "featured": false
     },
     {
-      "id": "b2365444ebf0",
+      "id": "b1d0b321e18b",
       "source": "Rest of World",
-      "headline": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
-      "excerpt": "Surgeon Kapil Sahnan uses a DaVinci Robot during surgery on a woman, 2026.",
-      "link": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-11-19T11:00:00+00:00",
+      "headline": "The catch in IBM’s offer to relocate its U.S.-based immigrant workers",
+      "excerpt": "Ending U.S. visa sponsorship and shifting roles abroad helps the company retain talent, but leaves employees paying a steep financial and personal price.",
+      "link": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-11-23T11:00:00+00:00",
       "featured": false
     },
     {
@@ -389,66 +389,66 @@
       "featured": false
     },
     {
-      "id": "6ba71686a914",
+      "id": "1ac6f69a22b8",
       "source": "Al Jazeera",
-      "headline": "Morocco’s Hakimi named African Player of the Year",
-      "excerpt": "Paris St-Germain defender Achraf Hakimi has been named African Player of the Year for a second consecutive year.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moroccos-hakimi-named-african-player-of-the-year?traffic_source=rss",
-      "published": "2026-12-03T00:36:14+00:00",
+      "headline": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+      "excerpt": "Brock Dahl resigns as legal adviser amid expected congressional probes into the Trump administration's foreign policy.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+      "published": "2026-12-04T02:21:36+00:00",
       "featured": false
     },
     {
-      "id": "a1049f518eb5",
-      "source": "OCCRP",
-      "headline": "The Mysterious Death of a Young American in Iraqi Kurdistan",
-      "excerpt": "A 25-year-old from San Francisco died in the remote mountains of Iraqi Kurdistan in what local authorities described as a hiking accident. But records obtained by reporters, plus the U.S. government’s unwillingness to...",
-      "link": "https://www.occrp.org/en/investigation/the-mysterious-death-of-a-young-american-in-iraqi-kurdistan",
-      "published": "2026-12-02T10:50:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "528fc92cab40",
+      "id": "7c9ef35201fa",
       "source": "The Intercept",
-      "headline": "Democratic Voters Said They Wanted Change. They’re Getting Chuck Schumer.",
-      "excerpt": "Schumer comfortably won a vote for Senate majority leader — despite demands from voters saying they want a fresh face. The post Democratic Voters Said They Wanted Change. They’re Getting Chuck Schumer. appeared first on...",
-      "link": "https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/",
-      "published": "2026-12-01T18:33:53+00:00",
+      "headline": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
+      "excerpt": "Pro-Israel writers worry the Myanmar ruling sets a risky precedent for potential accountability over Gaza, “given the genocide libel about Israel.” The post Myanmar Was Found Guilty of Genocide. Israel Supporters Are...",
+      "link": "https://theintercept.com/2026/12/02/israel-gaza-myanmar-rohingya-genocide/",
+      "published": "2026-12-02T20:01:48+00:00",
       "featured": false
     },
     {
-      "id": "21b4f60cc1de",
+      "id": "c90e5a1c8c5d",
       "source": "404 Media",
-      "headline": "Who asked for this?",
-      "excerpt": "\"Slopaganda,\" tech ads that miss the point, and more.",
-      "link": "https://www.404media.co/who-asked-for-this/",
-      "published": "2026-12-01T18:20:57+00:00",
+      "headline": "Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet",
+      "excerpt": "“Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
+      "link": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+      "published": "2026-12-02T18:32:28+00:00",
       "featured": false
     },
     {
-      "id": "4d3899db959b",
-      "source": "ProPublica",
-      "headline": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.",
-      "excerpt": "The post Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
-      "published": "2026-12-01T10:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "40e5ab768221",
+      "id": "9b74e71b16f2",
       "source": "The Lever",
-      "headline": "California Investigates Private Equity’s Youth Sports Takeover",
-      "excerpt": "The Golden State is investigating private equity’s role in soaring youth sports costs after The Lever exposed Wall Street’s takeover of kids’ hockey.",
-      "link": "https://www.levernews.com/california-investigates-private-equitys-youth-sports-takeover/",
-      "published": "2026-11-30T18:20:15+00:00",
+      "headline": "DOGE Cost Taxpayers $235M In Administrative Leave",
+      "excerpt": "The Department of Energy paid its employees hundreds of millions of dollars to not work as part of DOGE’s deferred resignation program.",
+      "link": "https://www.levernews.com/doge-put-energy-dept-employees-on-235m-paid-leave/",
+      "published": "2026-12-02T18:00:00+00:00",
       "featured": false
     },
     {
-      "id": "7a949fafb1b6",
+      "id": "2cb3289513c1",
       "source": "Dropsite News",
-      "headline": "Conservatives win Spanish election; Van Hollen gains on Schumer in Senate; Over 370,000 displaced in Yemen",
-      "excerpt": "Drop Site Daily: November 30, 2026",
-      "link": "https://www.dropsitenews.com/p/spain-elections-conservatives-van-hollen-schumer-senate-yemen-displacement",
-      "published": "2026-11-30T15:25:42+00:00",
+      "headline": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
+      "excerpt": "Drop Site Daily: December 2, 2026",
+      "link": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
+      "published": "2026-12-02T16:10:53+00:00",
+      "featured": false
+    },
+    {
+      "id": "d4274387cd8a",
+      "source": "OCCRP",
+      "headline": "French Appeals Court Upholds Ex-President Sarkozy's 5-Year Sentence Over Libyan Funding",
+      "excerpt": "The Paris Court of Appeal confirms the former president's five-year prison sentence over the 2007 Libyan campaign finance scheme, though he will remain free pending a final appeal with France's highest court, the Court...",
+      "link": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+      "published": "2026-12-02T14:25:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "74f322f05a24",
+      "source": "ProPublica",
+      "headline": "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services",
+      "excerpt": "The post New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
+      "published": "2026-12-01T11:00:00+00:00",
       "featured": false
     },
     {
@@ -461,12 +461,12 @@
       "featured": false
     },
     {
-      "id": "20e8852a9626",
+      "id": "b2365444ebf0",
       "source": "Rest of World",
-      "headline": "The small African lab sounding the alarm on AI bioweapons",
-      "excerpt": "Photograph showing Georgina an AI Engineer building and working on the user interface of the new model Moremi.",
-      "link": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-11-16T11:00:23+00:00",
+      "headline": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
+      "excerpt": "Surgeon Kapil Sahnan uses a DaVinci Robot during surgery on a woman, 2026.",
+      "link": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-11-19T11:00:00+00:00",
       "featured": false
     },
     {
@@ -479,66 +479,66 @@
       "featured": false
     },
     {
-      "id": "931c8c7c2be4",
+      "id": "5255295227b6",
       "source": "Al Jazeera",
-      "headline": "Judge dismisses Trump administration transgender sports case against Maine",
-      "excerpt": "A federal judge has ruled that the administration did not properly apply Title IX in seeking to overturn Maine's policy.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/judge-dismisses-trump-administration-transgender-sports-case-against-maine?traffic_source=rss",
-      "published": "2026-12-03T00:29:00+00:00",
+      "headline": "Canada’s controversial bill to fast-track projects clears House of Commons",
+      "excerpt": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+      "published": "2026-12-04T02:03:44+00:00",
       "featured": false
     },
     {
-      "id": "4e374050b6bf",
-      "source": "OCCRP",
-      "headline": "Dubai Documents Raise Questions Over Tates’ Claims in Court About Ownership of Luxury Hypercars",
-      "excerpt": "Andrew and Tristan Tate’s lawyers told a U.S. federal court the brothers “rented,” and did not own, a fleet of luxury vehicles. But company and vehicle information from Dubai shows several cars, including Andrew Tate’s...",
-      "link": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars",
-      "published": "2026-12-02T10:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "6cdd6a84c8a4",
-      "source": "The Intercept",
-      "headline": "Living on Base Is Hard Enough Without Stephen Miller Next Door, Say Military Families",
-      "excerpt": "The spouse of a Pentagon officer said having civilian officials like Miller and Pete Hegseth living on bases politicizes the military and risks their safety. The post Living on Base Is Hard Enough Without Stephen Miller...",
-      "link": "https://theintercept.com/2026/12/01/hegseth-miller-rubio-military-housing/",
-      "published": "2026-12-01T17:41:32+00:00",
-      "featured": false
-    },
-    {
-      "id": "bf6f007d5e46",
+      "id": "4be19707d177",
       "source": "404 Media",
-      "headline": "We Are Living in a Golden Era of Stupid Tech Advertisements",
-      "excerpt": "Tech companies have started saying the quiet part louder and louder, in the form of commercials everyone hates.",
-      "link": "https://www.404media.co/the-golden-era-of-bad-tech-ads/",
-      "published": "2026-12-01T16:51:06+00:00",
+      "headline": "My Apple Watch Recorded Other Peoples’ Conversations",
+      "excerpt": "The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
+      "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+      "published": "2026-12-02T15:47:13+00:00",
       "featured": false
     },
     {
-      "id": "4108e585cf9f",
-      "source": "ProPublica",
-      "headline": "A Crew of Jailhouse Lawyers Did the Improbable: Walked Free After Getting Life Sentences",
-      "excerpt": "The post A Crew of Jailhouse Lawyers Did the Improbable: Walked Free After Getting Life Sentences appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/post-conviction-firm-jailhouse-lawyers-philadelphia-pennsylvania",
-      "published": "2026-12-01T10:00:00+00:00",
+      "id": "c9630876b1cd",
+      "source": "OCCRP",
+      "headline": "Global Watchdog Raps US over Weak Beneficial Ownership Rules",
+      "excerpt": "The United States is not above reproach, a global watchdog on financial transparency warned in a new report that cited the rollback of disclosure rules for shell companies",
+      "link": "https://www.occrp.org/en/news/global-watchdog-raps-us-over-weak-beneficial-ownership-rules",
+      "published": "2026-12-02T14:13:00+00:00",
       "featured": false
     },
     {
-      "id": "410dce812e22",
-      "source": "The Lever",
-      "headline": "Lever Weekly: There’s A Billionaire In My Big Tent",
-      "excerpt": "Party crashers, Medicare maneuverings, and more from The Lever this week.",
-      "link": "https://www.levernews.com/lever-weekly-theres-a-billionaire-in-my-big-tent/",
-      "published": "2026-11-29T14:10:00+00:00",
+      "id": "b510ae5e042e",
+      "source": "The Intercept",
+      "headline": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
+      "excerpt": "After halting joint operations with Ecuador, the U.S. still wants to upgrade facilities for “ghost” planes favored by Special Ops. The post U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations...",
+      "link": "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/",
+      "published": "2026-12-02T13:29:38+00:00",
       "featured": false
     },
     {
-      "id": "bf452af3ea35",
+      "id": "826721564c38",
       "source": "Dropsite News",
-      "headline": "After Pentagon Official Took Office, His Family Firm’s Clients Won Up to $3.5 Billion in Military Contracts",
-      "excerpt": "Michael Dodd and his family own a defense consulting company whose clients have won up to $3.5 billion in contracts since he joined the War Department as assistant secretary for critical technologies.",
-      "link": "https://www.dropsitenews.com/p/michael-dodd-pentagon-dioltas-contracts",
-      "published": "2026-11-25T20:18:23+00:00",
+      "headline": "Israel’s Fortified Military Road Inside Syrian Territory Is Stripping Forests and Olive Groves",
+      "excerpt": "Sufa 53, which Israel has been building inside Syrian territory, has damaged large tracts of farmland and forests, devastating the local economy and ecology.",
+      "link": "https://www.dropsitenews.com/p/syria-quneitra-sufa53-israeli-military-road-golan-environment",
+      "published": "2026-12-02T12:02:24+00:00",
+      "featured": false
+    },
+    {
+      "id": "2f0a02038b3b",
+      "source": "The Lever",
+      "headline": "Schumer Won — He May Already Be A Lame Duck",
+      "excerpt": "Democratic senators chose Chuck Schumer to lead their new majority, despite polls showing AOC crushing him in a primary.",
+      "link": "https://www.levernews.com/schumer-won-he-may-already-be-a-lame-duck/",
+      "published": "2026-12-01T18:20:44+00:00",
+      "featured": false
+    },
+    {
+      "id": "4d3899db959b",
+      "source": "ProPublica",
+      "headline": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.",
+      "excerpt": "The post Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
+      "published": "2026-12-01T10:30:00+00:00",
       "featured": false
     }
   ]
