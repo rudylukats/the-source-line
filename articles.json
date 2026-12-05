@@ -1,23 +1,41 @@
 {
-  "generated_at": "2026-12-05T07:47:59.747642+00:00",
+  "generated_at": "2026-12-05T18:00:17.144241+00:00",
   "articles": [
     {
-      "id": "f71ba9ad3f6b",
+      "id": "2cff6fcc662d",
       "source": "Al Jazeera",
-      "headline": "Trump names UN envoy Mike Waltz as White House press secretary",
-      "excerpt": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-      "published": "2026-12-05T06:59:57+00:00",
+      "headline": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "excerpt": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "published": "2026-12-05T17:15:37+00:00",
       "featured": true
     },
     {
-      "id": "605c75f52a39",
-      "source": "ProPublica",
-      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "excerpt": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
-      "published": "2026-12-04T22:25:00+00:00",
+      "id": "6f3418b97687",
+      "source": "Bellingcat",
+      "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "excerpt": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee,...",
+      "link": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
+      "published": "2026-12-05T15:58:33+00:00",
       "featured": true
+    },
+    {
+      "id": "000913519eb1",
+      "source": "ProPublica",
+      "headline": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+      "excerpt": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
+      "published": "2026-12-05T10:00:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "7e697b90cb0f",
+      "source": "The Intercept",
+      "headline": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
+      "excerpt": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts. The post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope...",
+      "link": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
+      "published": "2026-12-05T09:03:00+00:00",
+      "featured": false
     },
     {
       "id": "55ae1e60d5e9",
@@ -26,7 +44,7 @@
       "excerpt": "Jefferson Morley, a former Washington Post reporter who helped write the House's new JFK report, breaks down what the CIA knew about Oswald and why it took 60 years to find out.",
       "link": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
       "published": "2026-12-04T21:57:39+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "51edb586f71a",
@@ -56,15 +74,6 @@
       "featured": false
     },
     {
-      "id": "121229269ab7",
-      "source": "The Intercept",
-      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
-      "excerpt": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests. The post What If Gun Control Advocates Are to Blame for the Failures of AR-15...",
-      "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
-      "published": "2026-12-04T13:18:15+00:00",
-      "featured": false
-    },
-    {
       "id": "97d3a14d1b08",
       "source": "Rest of World",
       "headline": "If Character.AI is sold, who protects the private chats of its global users?",
@@ -83,15 +92,6 @@
       "featured": false
     },
     {
-      "id": "964f69f75b96",
-      "source": "Bellingcat",
-      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
-      "excerpt": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be...",
-      "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
-      "published": "2026-12-01T09:13:09+00:00",
-      "featured": false
-    },
-    {
       "id": "be9397135655",
       "source": "More Perfect Union",
       "headline": "Springfield, Ohio’s ICE Raids: One Year Later",
@@ -101,12 +101,21 @@
       "featured": false
     },
     {
-      "id": "0cc368dfed0d",
+      "id": "bfa5a24d1f13",
       "source": "Al Jazeera",
-      "headline": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
-      "excerpt": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
-      "published": "2026-12-05T06:59:50+00:00",
+      "headline": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "excerpt": "Economic hardship and stalled democratic reforms weigh on voters.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "published": "2026-12-05T17:04:52+00:00",
+      "featured": false
+    },
+    {
+      "id": "605c75f52a39",
+      "source": "ProPublica",
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "excerpt": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "published": "2026-12-04T22:25:00+00:00",
       "featured": false
     },
     {
@@ -137,21 +146,12 @@
       "featured": false
     },
     {
-      "id": "c73e2605de9d",
-      "source": "ProPublica",
-      "headline": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
-      "excerpt": "The post A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
-      "published": "2026-12-04T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "a2c6b9fce94d",
+      "id": "121229269ab7",
       "source": "The Intercept",
-      "headline": "Socialist Down: Spanish Elections and the Global Far Right",
-      "excerpt": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell. The post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
-      "published": "2026-12-04T11:00:00+00:00",
+      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+      "excerpt": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests. The post What If Gun Control Advocates Are to Blame for the Failures of AR-15...",
+      "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
+      "published": "2026-12-04T13:18:15+00:00",
       "featured": false
     },
     {
@@ -173,21 +173,21 @@
       "featured": false
     },
     {
+      "id": "964f69f75b96",
+      "source": "Bellingcat",
+      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "excerpt": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be...",
+      "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+      "published": "2026-12-01T09:13:09+00:00",
+      "featured": false
+    },
+    {
       "id": "194ed1848d84",
       "source": "ICIJ",
       "headline": "North Koreans infiltrated Canadian workforce in weapons financing scheme, CBC documentary finds",
       "excerpt": "In a new investigative documentary, ICIJ media partner CBC News explores the long reach of a fraud plaguing employers throughout the world.",
       "link": "https://www.icij.org/news/2026/11/north-koreans-infiltrated-canadian-workforce-as-part-of-weapons-financing-scheme-cbc-documentary-finds/",
       "published": "2026-11-30T17:36:53+00:00",
-      "featured": false
-    },
-    {
-      "id": "5b2ddfb37f08",
-      "source": "Bellingcat",
-      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-      "excerpt": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously...",
-      "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
-      "published": "2026-11-28T15:04:21+00:00",
       "featured": false
     },
     {
@@ -200,12 +200,12 @@
       "featured": false
     },
     {
-      "id": "7081bd57cbe6",
+      "id": "a7d6beb7ac09",
       "source": "Al Jazeera",
-      "headline": "The peril of affordability politics",
-      "excerpt": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
-      "published": "2026-12-05T06:16:32+00:00",
+      "headline": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+      "excerpt": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+      "published": "2026-12-05T17:00:39+00:00",
       "featured": false
     },
     {
@@ -218,12 +218,21 @@
       "featured": false
     },
     {
-      "id": "680bf177536f",
+      "id": "c73e2605de9d",
       "source": "ProPublica",
-      "headline": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
-      "excerpt": "The post A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up? appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
-      "published": "2026-12-04T10:00:00+00:00",
+      "headline": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "excerpt": "The post A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+      "published": "2026-12-04T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "a2c6b9fce94d",
+      "source": "The Intercept",
+      "headline": "Socialist Down: Spanish Elections and the Global Far Right",
+      "excerpt": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell. The post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
+      "published": "2026-12-04T11:00:00+00:00",
       "featured": false
     },
     {
@@ -233,15 +242,6 @@
       "excerpt": "Rep. Janelle Bynum says merit should determine who leads a powerful financial oversight panel. Her record includes nearly $1 million from the industries it oversees.",
       "link": "https://www.levernews.com/this-democrat-wants-to-regulate-crypto-and-wall-street-they-funded-her-campaign/",
       "published": "2026-12-04T01:39:19+00:00",
-      "featured": false
-    },
-    {
-      "id": "2b8ecf1689bc",
-      "source": "The Intercept",
-      "headline": "Decoding the NSA’s Cryptic Cryptography Press Release",
-      "excerpt": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols. The post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
-      "published": "2026-12-04T00:59:57+00:00",
       "featured": false
     },
     {
@@ -272,6 +272,15 @@
       "featured": false
     },
     {
+      "id": "5b2ddfb37f08",
+      "source": "Bellingcat",
+      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+      "excerpt": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously...",
+      "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
+      "published": "2026-11-28T15:04:21+00:00",
+      "featured": false
+    },
+    {
       "id": "5964b6a319fb",
       "source": "ICIJ",
       "headline": "New study shows proposed UN tax convention could see countries recover nearly $400B in taxes",
@@ -290,21 +299,12 @@
       "featured": false
     },
     {
-      "id": "c88c15aa3fe0",
-      "source": "Bellingcat",
-      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-      "excerpt": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Become a member and support our work here. In September, CBS News obtained new images of the aftermath of attacks on US...",
-      "link": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/",
-      "published": "2026-11-05T09:46:18+00:00",
-      "featured": false
-    },
-    {
-      "id": "7eb4d0b49414",
+      "id": "48eb01f691ac",
       "source": "Al Jazeera",
-      "headline": "Why Europe is struggling to contain the rise of the far right",
-      "excerpt": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
-      "published": "2026-12-05T06:08:25+00:00",
+      "headline": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "excerpt": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "published": "2026-12-05T16:51:11+00:00",
       "featured": false
     },
     {
@@ -317,6 +317,15 @@
       "featured": false
     },
     {
+      "id": "680bf177536f",
+      "source": "ProPublica",
+      "headline": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
+      "excerpt": "The post A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up? appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
+      "published": "2026-12-04T10:00:00+00:00",
+      "featured": false
+    },
+    {
       "id": "77dc05337322",
       "source": "The Lever",
       "headline": "Smile, You’re In Mark Penn’s Israeli Influence Campaign",
@@ -326,12 +335,12 @@
       "featured": false
     },
     {
-      "id": "f2c1b513ce0e",
+      "id": "2b8ecf1689bc",
       "source": "The Intercept",
-      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
-      "excerpt": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?” The post Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF appeared...",
-      "link": "https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/",
-      "published": "2026-12-03T21:57:33+00:00",
+      "headline": "Decoding the NSA’s Cryptic Cryptography Press Release",
+      "excerpt": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols. The post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+      "published": "2026-12-04T00:59:57+00:00",
       "featured": false
     },
     {
@@ -350,15 +359,6 @@
       "excerpt": "Drop Site Daily: December 3, 2026",
       "link": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia",
       "published": "2026-12-03T16:11:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "f65f77df3d68",
-      "source": "ProPublica",
-      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
-      "excerpt": "The post He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
-      "published": "2026-12-03T10:00:00+00:00",
       "featured": false
     },
     {
@@ -389,12 +389,12 @@
       "featured": false
     },
     {
-      "id": "e7e9e9570f51",
+      "id": "9fbc7177d3c8",
       "source": "Al Jazeera",
-      "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-      "excerpt": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-      "published": "2026-12-05T05:28:55+00:00",
+      "headline": "Rare white lion cubs delight visitors at Pakistan zoo",
+      "excerpt": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+      "published": "2026-12-05T16:35:31+00:00",
       "featured": false
     },
     {
@@ -404,6 +404,15 @@
       "excerpt": "Brad Carson fears AI could end the world. He’s pushing Congress to act — with help from a company building it.",
       "link": "https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/",
       "published": "2026-12-03T23:23:51+00:00",
+      "featured": false
+    },
+    {
+      "id": "f2c1b513ce0e",
+      "source": "The Intercept",
+      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
+      "excerpt": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?” The post Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF appeared...",
+      "link": "https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/",
+      "published": "2026-12-03T21:57:33+00:00",
       "featured": false
     },
     {
@@ -434,21 +443,12 @@
       "featured": false
     },
     {
-      "id": "c106d3526140",
-      "source": "The Intercept",
-      "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
-      "excerpt": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so. The post Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It...",
-      "link": "https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/",
-      "published": "2026-12-03T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "95b5ced7b417",
+      "id": "f65f77df3d68",
       "source": "ProPublica",
-      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-      "excerpt": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
-      "published": "2026-12-02T12:00:00+00:00",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "excerpt": "The post He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+      "published": "2026-12-03T10:00:00+00:00",
       "featured": false
     },
     {
@@ -479,12 +479,12 @@
       "featured": false
     },
     {
-      "id": "7e3101749e58",
+      "id": "f5958750c3ff",
       "source": "Al Jazeera",
-      "headline": "Trump mocks California county, renames forest after John Wayne",
-      "excerpt": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-      "published": "2026-12-05T05:03:35+00:00",
+      "headline": "ICE officers shoot and critically injure Texas man",
+      "excerpt": "ICE officers shoot and critically injure Texas man",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+      "published": "2026-12-05T16:22:01+00:00",
       "featured": false
     },
     {
@@ -515,12 +515,12 @@
       "featured": false
     },
     {
-      "id": "1aaa4127575b",
+      "id": "c106d3526140",
       "source": "The Intercept",
-      "headline": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
-      "excerpt": "Despite an order allowing the Fort Hood shooter to challenge his case in federal court, the Trump administration plans to execute him on Saturday. The post Trump Is on the Verge of Executing Nidal Hasan by Firing Squad...",
-      "link": "https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/",
-      "published": "2026-12-03T05:41:48+00:00",
+      "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
+      "excerpt": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so. The post Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It...",
+      "link": "https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/",
+      "published": "2026-12-03T11:00:00+00:00",
       "featured": false
     },
     {
@@ -533,12 +533,12 @@
       "featured": false
     },
     {
-      "id": "753b58d2daac",
+      "id": "95b5ced7b417",
       "source": "ProPublica",
-      "headline": "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.",
-      "excerpt": "The post Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/private-schools-vouchers-takeaways",
-      "published": "2026-12-02T11:00:00+00:00",
+      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
+      "excerpt": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
+      "published": "2026-12-02T12:00:00+00:00",
       "featured": false
     }
   ]
