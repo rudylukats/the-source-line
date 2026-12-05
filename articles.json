@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-04T22:30:54.062565+00:00",
+  "generated_at": "2026-12-05T07:47:59.747642+00:00",
   "articles": [
+    {
+      "id": "f71ba9ad3f6b",
+      "source": "Al Jazeera",
+      "headline": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "excerpt": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "published": "2026-12-05T06:59:57+00:00",
+      "featured": true
+    },
+    {
+      "id": "605c75f52a39",
+      "source": "ProPublica",
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "excerpt": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "published": "2026-12-04T22:25:00+00:00",
+      "featured": true
+    },
     {
       "id": "55ae1e60d5e9",
       "source": "The Lever",
@@ -11,22 +29,13 @@
       "featured": true
     },
     {
-      "id": "b745f8d642a7",
-      "source": "Al Jazeera",
-      "headline": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "excerpt": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-      "published": "2026-12-04T21:50:58+00:00",
-      "featured": true
-    },
-    {
       "id": "51edb586f71a",
       "source": "OCCRP",
       "headline": "UK Court Orders Abdukadyr Family to Explain How They Paid for London Properties",
       "excerpt": "A U.K judge has approved an Unexplained Wealth Order requiring members of the Abdukadyr family to show the source of funds used to purchase several properties. The U.K. properties were first identified in an OCCRP...",
       "link": "https://www.occrp.org/en/news/uk-court-orders-abdukadyr-family-to-explain-how-they-paid-for-london-properties",
       "published": "2026-12-04T20:00:00+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "d8813608977e",
@@ -53,15 +62,6 @@
       "excerpt": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests. The post What If Gun Control Advocates Are to Blame for the Failures of AR-15...",
       "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
       "published": "2026-12-04T13:18:15+00:00",
-      "featured": false
-    },
-    {
-      "id": "c73e2605de9d",
-      "source": "ProPublica",
-      "headline": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
-      "excerpt": "The post A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
-      "published": "2026-12-04T11:00:00+00:00",
       "featured": false
     },
     {
@@ -101,12 +101,12 @@
       "featured": false
     },
     {
-      "id": "f4692a3a49a7",
+      "id": "0cc368dfed0d",
       "source": "Al Jazeera",
-      "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "excerpt": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-      "published": "2026-12-04T21:35:44+00:00",
+      "headline": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+      "excerpt": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+      "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+      "published": "2026-12-05T06:59:50+00:00",
       "featured": false
     },
     {
@@ -137,21 +137,21 @@
       "featured": false
     },
     {
+      "id": "c73e2605de9d",
+      "source": "ProPublica",
+      "headline": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "excerpt": "The post A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+      "published": "2026-12-04T11:00:00+00:00",
+      "featured": false
+    },
+    {
       "id": "a2c6b9fce94d",
       "source": "The Intercept",
       "headline": "Socialist Down: Spanish Elections and the Global Far Right",
       "excerpt": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell. The post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept.",
       "link": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
       "published": "2026-12-04T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "680bf177536f",
-      "source": "ProPublica",
-      "headline": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
-      "excerpt": "The post A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up? appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
-      "published": "2026-12-04T10:00:00+00:00",
       "featured": false
     },
     {
@@ -200,12 +200,12 @@
       "featured": false
     },
     {
-      "id": "94a733dcfbc2",
+      "id": "7081bd57cbe6",
       "source": "Al Jazeera",
-      "headline": "Daughter of Uzbekistan’s president elected governing party leader",
-      "excerpt": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-      "published": "2026-12-04T21:33:05+00:00",
+      "headline": "The peril of affordability politics",
+      "excerpt": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+      "published": "2026-12-05T06:16:32+00:00",
       "featured": false
     },
     {
@@ -215,6 +215,15 @@
       "excerpt": "",
       "link": "https://www.occrp.org/en/news/bosnian-chief-prosecutor-signs-latin-america-deals-to-target-organized-crime",
       "published": "2026-12-04T11:32:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "680bf177536f",
+      "source": "ProPublica",
+      "headline": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
+      "excerpt": "The post A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up? appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
+      "published": "2026-12-04T10:00:00+00:00",
       "featured": false
     },
     {
@@ -254,15 +263,6 @@
       "featured": false
     },
     {
-      "id": "f65f77df3d68",
-      "source": "ProPublica",
-      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
-      "excerpt": "The post He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
-      "published": "2026-12-03T10:00:00+00:00",
-      "featured": false
-    },
-    {
       "id": "296d4657f086",
       "source": "Rest of World",
       "headline": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
@@ -299,12 +299,12 @@
       "featured": false
     },
     {
-      "id": "29dde6be0ed6",
+      "id": "7eb4d0b49414",
       "source": "Al Jazeera",
-      "headline": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-      "excerpt": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-      "published": "2026-12-04T21:31:42+00:00",
+      "headline": "Why Europe is struggling to contain the rise of the far right",
+      "excerpt": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+      "published": "2026-12-05T06:08:25+00:00",
       "featured": false
     },
     {
@@ -353,12 +353,12 @@
       "featured": false
     },
     {
-      "id": "95b5ced7b417",
+      "id": "f65f77df3d68",
       "source": "ProPublica",
-      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-      "excerpt": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
-      "published": "2026-12-02T12:00:00+00:00",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "excerpt": "The post He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+      "published": "2026-12-03T10:00:00+00:00",
       "featured": false
     },
     {
@@ -389,12 +389,12 @@
       "featured": false
     },
     {
-      "id": "48c7cb1e8051",
+      "id": "e7e9e9570f51",
       "source": "Al Jazeera",
-      "headline": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-      "excerpt": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-      "published": "2026-12-04T21:30:18+00:00",
+      "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "excerpt": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "published": "2026-12-05T05:28:55+00:00",
       "featured": false
     },
     {
@@ -443,12 +443,12 @@
       "featured": false
     },
     {
-      "id": "753b58d2daac",
+      "id": "95b5ced7b417",
       "source": "ProPublica",
-      "headline": "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.",
-      "excerpt": "The post Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/private-schools-vouchers-takeaways",
-      "published": "2026-12-02T11:00:00+00:00",
+      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
+      "excerpt": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
+      "published": "2026-12-02T12:00:00+00:00",
       "featured": false
     },
     {
@@ -479,12 +479,12 @@
       "featured": false
     },
     {
-      "id": "691d7741b1a6",
+      "id": "7e3101749e58",
       "source": "Al Jazeera",
-      "headline": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-      "excerpt": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
-      "published": "2026-12-04T21:27:47+00:00",
+      "headline": "Trump mocks California county, renames forest after John Wayne",
+      "excerpt": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+      "published": "2026-12-05T05:03:35+00:00",
       "featured": false
     },
     {
@@ -533,12 +533,12 @@
       "featured": false
     },
     {
-      "id": "f7c5e77b65d1",
+      "id": "753b58d2daac",
       "source": "ProPublica",
-      "headline": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
-      "excerpt": "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
-      "published": "2026-12-02T00:20:00+00:00",
+      "headline": "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.",
+      "excerpt": "The post Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/private-schools-vouchers-takeaways",
+      "published": "2026-12-02T11:00:00+00:00",
       "featured": false
     }
   ]
