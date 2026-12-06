@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-06T07:35:51.473820+00:00",
+  "generated_at": "2026-12-06T17:53:02.318477+00:00",
   "articles": [
     {
-      "id": "725d56b33252",
-      "source": "Al Jazeera",
-      "headline": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-      "excerpt": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
-      "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-      "published": "2026-12-06T07:15:07+00:00",
+      "id": "15f4761b6dda",
+      "source": "The Intercept",
+      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chamber’s Posts About Gaza",
+      "excerpt": "Before the grand jury, a federal prosecutor asked two witnesses about Fergie Chambers’s social media posts and his ties to protests against Israel’s genocide in Gaza. The post Inside the Secret Grand Jury Fishing for...",
+      "link": "https://theintercept.com/2026/12/06/secret-grand-jury-fergie-chambers-gaza/",
+      "published": "2026-12-06T16:55:22+00:00",
       "featured": true
+    },
+    {
+      "id": "e21cb632b6de",
+      "source": "Al Jazeera",
+      "headline": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "excerpt": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+      "published": "2026-12-06T16:49:47+00:00",
+      "featured": true
+    },
+    {
+      "id": "1a00a5ceb506",
+      "source": "The Lever",
+      "headline": "Lever Weekly: Your Apocalypse Is Loading",
+      "excerpt": "AI alarm bells, Israeli influence ops, JFK bombshells, and more from The Lever this week.",
+      "link": "https://www.levernews.com/lever-weekly-your-apocalypse-is-loading/",
+      "published": "2026-12-06T14:05:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "88d4713c8413",
+      "source": "Dropsite News",
+      "headline": "MAGA Fanatic With a “Messiah Complex”: The Pilot Who Invaded Cuba’s Airspace",
+      "excerpt": "Friends and associates describe the pilot, Steven Mylrea, as a “religious nut,” a fanatical supporter of President Donald Trump, and a self-styled liberator of Cuba.",
+      "link": "https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea",
+      "published": "2026-12-06T13:02:20+00:00",
+      "featured": false
     },
     {
       "id": "cd999bd48ca4",
@@ -17,7 +44,7 @@
       "excerpt": "A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.",
       "link": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
       "published": "2026-12-06T04:41:24+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "6f3418b97687",
@@ -26,7 +53,7 @@
       "excerpt": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee,...",
       "link": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
       "published": "2026-12-05T15:58:33+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "000913519eb1",
@@ -38,39 +65,12 @@
       "featured": false
     },
     {
-      "id": "7e697b90cb0f",
-      "source": "The Intercept",
-      "headline": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
-      "excerpt": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts. The post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope...",
-      "link": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
-      "published": "2026-12-05T09:03:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "55ae1e60d5e9",
-      "source": "The Lever",
-      "headline": "What the New JFK Files Reveal, According to a Leading Investigator",
-      "excerpt": "Jefferson Morley, a former Washington Post reporter who helped write the House's new JFK report, breaks down what the CIA knew about Oswald and why it took 60 years to find out.",
-      "link": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
-      "published": "2026-12-04T21:57:39+00:00",
-      "featured": false
-    },
-    {
       "id": "51edb586f71a",
       "source": "OCCRP",
       "headline": "UK Court Orders Abdukadyr Family to Explain How They Paid for London Properties",
       "excerpt": "A U.K judge has approved an Unexplained Wealth Order requiring members of the Abdukadyr family to show the source of funds used to purchase several properties. The U.K. properties were first identified in an OCCRP...",
       "link": "https://www.occrp.org/en/news/uk-court-orders-abdukadyr-family-to-explain-how-they-paid-for-london-properties",
       "published": "2026-12-04T20:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "2813d87d3924",
-      "source": "Dropsite News",
-      "headline": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
-      "excerpt": "Drop Site Daily: December 4, 2026",
-      "link": "https://www.dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon",
-      "published": "2026-12-04T15:33:11+00:00",
       "featured": false
     },
     {
@@ -101,12 +101,21 @@
       "featured": false
     },
     {
-      "id": "050a90a91ba0",
+      "id": "0869a682d1fd",
       "source": "Al Jazeera",
-      "headline": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-      "excerpt": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
-      "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-      "published": "2026-12-06T07:14:50+00:00",
+      "headline": "Commission says Manchester City officials misled inquiry into club finances",
+      "excerpt": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+      "published": "2026-12-06T16:43:23+00:00",
+      "featured": false
+    },
+    {
+      "id": "b684d0fa01a5",
+      "source": "The Intercept",
+      "headline": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
+      "excerpt": "Despite Hegseth’s promise to livestream Hasan’s execution, it was highly orchestrated, sanitized, and witnessed only by invited guests. The post Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution appeared...",
+      "link": "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
+      "published": "2026-12-06T15:38:24+00:00",
       "featured": false
     },
     {
@@ -119,12 +128,12 @@
       "featured": false
     },
     {
-      "id": "f1d8f8683dd3",
+      "id": "55ae1e60d5e9",
       "source": "The Lever",
-      "headline": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
-      "excerpt": "New FEC filings reveal the cost of Majority Democrats’ flashy What’s Next summit, where billionaires and party leaders gathered to chart Democrats’ future.",
-      "link": "https://www.levernews.com/majority-democrats-fec-filings/",
-      "published": "2026-12-04T19:57:10+00:00",
+      "headline": "What the New JFK Files Reveal, According to a Leading Investigator",
+      "excerpt": "Jefferson Morley, a former Washington Post reporter who helped write the House's new JFK report, breaks down what the CIA knew about Oswald and why it took 60 years to find out.",
+      "link": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
+      "published": "2026-12-04T21:57:39+00:00",
       "featured": false
     },
     {
@@ -146,21 +155,12 @@
       "featured": false
     },
     {
-      "id": "121229269ab7",
-      "source": "The Intercept",
-      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
-      "excerpt": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests. The post What If Gun Control Advocates Are to Blame for the Failures of AR-15...",
-      "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
-      "published": "2026-12-04T13:18:15+00:00",
-      "featured": false
-    },
-    {
-      "id": "d5ba4e26aa28",
+      "id": "2813d87d3924",
       "source": "Dropsite News",
-      "headline": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
-      "excerpt": "For the fourth winter in a row, Palestinian children are dying from exposure to the elements as a result of Israel’s continued blockade.",
-      "link": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
-      "published": "2026-12-04T00:06:40+00:00",
+      "headline": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
+      "excerpt": "Drop Site Daily: December 4, 2026",
+      "link": "https://www.dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon",
+      "published": "2026-12-04T15:33:11+00:00",
       "featured": false
     },
     {
@@ -200,12 +200,30 @@
       "featured": false
     },
     {
-      "id": "3f3641ddfb80",
+      "id": "a904081cd660",
       "source": "Al Jazeera",
-      "headline": "Netanyahu’s embrace of the far right may bring his demise",
-      "excerpt": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
-      "published": "2026-12-06T07:00:36+00:00",
+      "headline": "Iran’s ski resort where you can hit the slopes before work",
+      "excerpt": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+      "published": "2026-12-06T16:40:45+00:00",
+      "featured": false
+    },
+    {
+      "id": "7e697b90cb0f",
+      "source": "The Intercept",
+      "headline": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
+      "excerpt": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts. The post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope...",
+      "link": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
+      "published": "2026-12-05T09:03:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "f1d8f8683dd3",
+      "source": "The Lever",
+      "headline": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
+      "excerpt": "New FEC filings reveal the cost of Majority Democrats’ flashy What’s Next summit, where billionaires and party leaders gathered to chart Democrats’ future.",
+      "link": "https://www.levernews.com/majority-democrats-fec-filings/",
+      "published": "2026-12-04T19:57:10+00:00",
       "featured": false
     },
     {
@@ -236,30 +254,12 @@
       "featured": false
     },
     {
-      "id": "a2c6b9fce94d",
-      "source": "The Intercept",
-      "headline": "Socialist Down: Spanish Elections and the Global Far Right",
-      "excerpt": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell. The post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
-      "published": "2026-12-04T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "2823ca2902d0",
-      "source": "The Lever",
-      "headline": "This Democrat Wants To Regulate Crypto And Wall Street. They Funded Her Campaign.",
-      "excerpt": "Rep. Janelle Bynum says merit should determine who leads a powerful financial oversight panel. Her record includes nearly $1 million from the industries it oversees.",
-      "link": "https://www.levernews.com/this-democrat-wants-to-regulate-crypto-and-wall-street-they-funded-her-campaign/",
-      "published": "2026-12-04T01:39:19+00:00",
-      "featured": false
-    },
-    {
-      "id": "034385c53d19",
+      "id": "d5ba4e26aa28",
       "source": "Dropsite News",
-      "headline": "Israeli Quadcopters Demolish Dozens of Homes in Gaza With Jugs of Explosives",
-      "excerpt": "Over three years into the genocide, Israel is destroying Palestinians’ homes and shelters in Gaza, including near the yellow line in Al-Maghazi refugee camp, by lowering explosives onto buildings.",
-      "link": "https://www.dropsitenews.com/p/gaza-maghazi-israeli-quadcopters-homes-destruction-displacement",
-      "published": "2026-12-03T19:27:33+00:00",
+      "headline": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
+      "excerpt": "For the fourth winter in a row, Palestinian children are dying from exposure to the elements as a result of Israel’s continued blockade.",
+      "link": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+      "published": "2026-12-04T00:06:40+00:00",
       "featured": false
     },
     {
@@ -299,12 +299,21 @@
       "featured": false
     },
     {
-      "id": "fe6c63b468cb",
+      "id": "c86fa6aa8c6d",
       "source": "Al Jazeera",
-      "headline": "Children in war zones cannot wait for another anniversary",
-      "excerpt": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
-      "published": "2026-12-06T06:51:17+00:00",
+      "headline": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+      "excerpt": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+      "published": "2026-12-06T16:35:09+00:00",
+      "featured": false
+    },
+    {
+      "id": "121229269ab7",
+      "source": "The Intercept",
+      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+      "excerpt": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests. The post What If Gun Control Advocates Are to Blame for the Failures of AR-15...",
+      "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
+      "published": "2026-12-04T13:18:15+00:00",
       "featured": false
     },
     {
@@ -326,21 +335,12 @@
       "featured": false
     },
     {
-      "id": "77dc05337322",
+      "id": "2823ca2902d0",
       "source": "The Lever",
-      "headline": "Smile, You’re In Mark Penn’s Israeli Influence Campaign",
-      "excerpt": "Foreign-agent filings reveal that Mark Penn’s communications empire is helping Israel produce man-on-the-street videos targeting American audiences.",
-      "link": "https://www.levernews.com/smile-youre-in-mark-penns-israeli-influence-campaign/",
-      "published": "2026-12-04T01:32:23+00:00",
-      "featured": false
-    },
-    {
-      "id": "2b8ecf1689bc",
-      "source": "The Intercept",
-      "headline": "Decoding the NSA’s Cryptic Cryptography Press Release",
-      "excerpt": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols. The post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
-      "published": "2026-12-04T00:59:57+00:00",
+      "headline": "This Democrat Wants To Regulate Crypto And Wall Street. They Funded Her Campaign.",
+      "excerpt": "Rep. Janelle Bynum says merit should determine who leads a powerful financial oversight panel. Her record includes nearly $1 million from the industries it oversees.",
+      "link": "https://www.levernews.com/this-democrat-wants-to-regulate-crypto-and-wall-street-they-funded-her-campaign/",
+      "published": "2026-12-04T01:39:19+00:00",
       "featured": false
     },
     {
@@ -353,12 +353,12 @@
       "featured": false
     },
     {
-      "id": "0888af20a08f",
+      "id": "034385c53d19",
       "source": "Dropsite News",
-      "headline": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
-      "excerpt": "Drop Site Daily: December 3, 2026",
-      "link": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia",
-      "published": "2026-12-03T16:11:28+00:00",
+      "headline": "Israeli Quadcopters Demolish Dozens of Homes in Gaza With Jugs of Explosives",
+      "excerpt": "Over three years into the genocide, Israel is destroying Palestinians’ homes and shelters in Gaza, including near the yellow line in Al-Maghazi refugee camp, by lowering explosives onto buildings.",
+      "link": "https://www.dropsitenews.com/p/gaza-maghazi-israeli-quadcopters-homes-destruction-displacement",
+      "published": "2026-12-03T19:27:33+00:00",
       "featured": false
     },
     {
@@ -389,30 +389,30 @@
       "featured": false
     },
     {
-      "id": "82e88467218c",
+      "id": "3e1fa405cd52",
       "source": "Al Jazeera",
-      "headline": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-      "excerpt": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
-      "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-      "published": "2026-12-06T06:17:58+00:00",
+      "headline": "One killed, 28 wounded in Somalia clashes",
+      "excerpt": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+      "published": "2026-12-06T16:31:45+00:00",
       "featured": false
     },
     {
-      "id": "530af7a3608a",
-      "source": "The Lever",
-      "headline": "AI Can Break The Internet. What Happens Now?",
-      "excerpt": "Brad Carson fears AI could end the world. He’s pushing Congress to act — with help from a company building it.",
-      "link": "https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/",
-      "published": "2026-12-03T23:23:51+00:00",
-      "featured": false
-    },
-    {
-      "id": "f2c1b513ce0e",
+      "id": "a2c6b9fce94d",
       "source": "The Intercept",
-      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
-      "excerpt": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?” The post Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF appeared...",
-      "link": "https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/",
-      "published": "2026-12-03T21:57:33+00:00",
+      "headline": "Socialist Down: Spanish Elections and the Global Far Right",
+      "excerpt": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell. The post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
+      "published": "2026-12-04T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "77dc05337322",
+      "source": "The Lever",
+      "headline": "Smile, You’re In Mark Penn’s Israeli Influence Campaign",
+      "excerpt": "Foreign-agent filings reveal that Mark Penn’s communications empire is helping Israel produce man-on-the-street videos targeting American audiences.",
+      "link": "https://www.levernews.com/smile-youre-in-mark-penns-israeli-influence-campaign/",
+      "published": "2026-12-04T01:32:23+00:00",
       "featured": false
     },
     {
@@ -434,12 +434,12 @@
       "featured": false
     },
     {
-      "id": "d2cef71f3a18",
+      "id": "0888af20a08f",
       "source": "Dropsite News",
-      "headline": "A War Without Bombs: Sanctions Designed To Hurt Ordinary Iranians with Ehsan Safarnejad",
-      "excerpt": "War Brief: Episode 10",
-      "link": "https://www.dropsitenews.com/p/a-war-without-bombs-sanctions-designed",
-      "published": "2026-12-03T14:58:38+00:00",
+      "headline": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
+      "excerpt": "Drop Site Daily: December 3, 2026",
+      "link": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia",
+      "published": "2026-12-03T16:11:28+00:00",
       "featured": false
     },
     {
@@ -479,21 +479,30 @@
       "featured": false
     },
     {
-      "id": "44aafd40002d",
+      "id": "7c6cb43f32ab",
       "source": "Al Jazeera",
-      "headline": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-      "excerpt": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-      "published": "2026-12-06T05:48:16+00:00",
+      "headline": "Jerusalem Daily: Eisenkot poised to announce government",
+      "excerpt": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+      "published": "2026-12-06T16:06:46+00:00",
       "featured": false
     },
     {
-      "id": "f0c184f2044b",
+      "id": "2b8ecf1689bc",
+      "source": "The Intercept",
+      "headline": "Decoding the NSA’s Cryptic Cryptography Press Release",
+      "excerpt": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols. The post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+      "published": "2026-12-04T00:59:57+00:00",
+      "featured": false
+    },
+    {
+      "id": "530af7a3608a",
       "source": "The Lever",
-      "headline": "The White House Asked Nvidia For $25M Ballroom Donation Before Okaying Chip Sales To China",
-      "excerpt": "Congress’ in-house physician reportedly ordered prescriptions for patients who were never examined.",
-      "link": "https://www.levernews.com/the-white-house-asked-nvidia-for-25m-ballroom-donation-before-okaying-chip-sales-to-china/",
-      "published": "2026-12-03T18:00:20+00:00",
+      "headline": "AI Can Break The Internet. What Happens Now?",
+      "excerpt": "Brad Carson fears AI could end the world. He’s pushing Congress to act — with help from a company building it.",
+      "link": "https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/",
+      "published": "2026-12-03T23:23:51+00:00",
       "featured": false
     },
     {
@@ -506,30 +515,21 @@
       "featured": false
     },
     {
+      "id": "d2cef71f3a18",
+      "source": "Dropsite News",
+      "headline": "A War Without Bombs: Sanctions Designed To Hurt Ordinary Iranians with Ehsan Safarnejad",
+      "excerpt": "War Brief: Episode 10",
+      "link": "https://www.dropsitenews.com/p/a-war-without-bombs-sanctions-designed",
+      "published": "2026-12-03T14:58:38+00:00",
+      "featured": false
+    },
+    {
       "id": "b29bae49630c",
       "source": "OCCRP",
       "headline": "U.S. Moves to Cut Off United Bank Limited UAE Over Iran Shadow Banking",
       "excerpt": "",
       "link": "https://www.occrp.org/en/news/us-moves-to-cut-off-united-bank-limited-uae-over-iran-shadow-banking",
       "published": "2026-12-03T12:10:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "c106d3526140",
-      "source": "The Intercept",
-      "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
-      "excerpt": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so. The post Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It...",
-      "link": "https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/",
-      "published": "2026-12-03T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "2cb3289513c1",
-      "source": "Dropsite News",
-      "headline": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
-      "excerpt": "Drop Site Daily: December 2, 2026",
-      "link": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
-      "published": "2026-12-02T16:10:53+00:00",
       "featured": false
     },
     {
