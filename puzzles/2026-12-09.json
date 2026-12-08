@@ -1,0 +1,1154 @@
+{
+  "generated_at": "2026-12-08T06:56:22.000807+00:00",
+  "date": "2026-12-09",
+  "theme": "Spring Blooms",
+  "word_search": {
+    "size": 14,
+    "grid": [
+      [
+        "A",
+        "X",
+        "I",
+        "M",
+        "B",
+        "A",
+        "S",
+        "D",
+        "S",
+        "I",
+        "C",
+        "I",
+        "U",
+        "N"
+      ],
+      [
+        "N",
+        "P",
+        "Z",
+        "F",
+        "E",
+        "F",
+        "X",
+        "A",
+        "Y",
+        "P",
+        "X",
+        "S",
+        "L",
+        "E"
+      ],
+      [
+        "E",
+        "P",
+        "Q",
+        "Y",
+        "E",
+        "A",
+        "E",
+        "F",
+        "T",
+        "J",
+        "R",
+        "E",
+        "S",
+        "B"
+      ],
+      [
+        "C",
+        "I",
+        "C",
+        "R",
+        "E",
+        "U",
+        "D",
+        "F",
+        "W",
+        "H",
+        "R",
+        "O",
+        "D",
+        "Q"
+      ],
+      [
+        "T",
+        "L",
+        "R",
+        "E",
+        "B",
+        "G",
+        "Q",
+        "O",
+        "C",
+        "Y",
+        "M",
+        "M",
+        "U",
+        "G"
+      ],
+      [
+        "A",
+        "U",
+        "J",
+        "N",
+        "E",
+        "P",
+        "Q",
+        "D",
+        "W",
+        "R",
+        "H",
+        "J",
+        "E",
+        "T"
+      ],
+      [
+        "R",
+        "T",
+        "M",
+        "E",
+        "L",
+        "B",
+        "O",
+        "I",
+        "B",
+        "A",
+        "O",
+        "V",
+        "Z",
+        "M"
+      ],
+      [
+        "N",
+        "H",
+        "T",
+        "E",
+        "B",
+        "W",
+        "M",
+        "L",
+        "O",
+        "M",
+        "T",
+        "C",
+        "K",
+        "O"
+      ],
+      [
+        "W",
+        "B",
+        "D",
+        "R",
+        "M",
+        "T",
+        "S",
+        "A",
+        "L",
+        "T",
+        "M",
+        "A",
+        "U",
+        "S"
+      ],
+      [
+        "Q",
+        "R",
+        "K",
+        "G",
+        "U",
+        "N",
+        "X",
+        "J",
+        "Q",
+        "E",
+        "V",
+        "U",
+        "M",
+        "S"
+      ],
+      [
+        "T",
+        "A",
+        "U",
+        "J",
+        "B",
+        "P",
+        "F",
+        "V",
+        "B",
+        "K",
+        "N",
+        "Q",
+        "S",
+        "O"
+      ],
+      [
+        "D",
+        "L",
+        "B",
+        "U",
+        "T",
+        "T",
+        "E",
+        "R",
+        "F",
+        "L",
+        "Y",
+        "T",
+        "F",
+        "L"
+      ],
+      [
+        "M",
+        "L",
+        "T",
+        "T",
+        "O",
+        "F",
+        "O",
+        "B",
+        "H",
+        "Q",
+        "T",
+        "H",
+        "G",
+        "B"
+      ],
+      [
+        "R",
+        "A",
+        "I",
+        "N",
+        "D",
+        "R",
+        "O",
+        "P",
+        "N",
+        "F",
+        "S",
+        "Q",
+        "G",
+        "E"
+      ]
+    ],
+    "words": [
+      "BUTTERFLY",
+      "BUMBLEBEE",
+      "GREENERY",
+      "DAFFODIL",
+      "RAINDROP",
+      "BLOSSOM",
+      "CROCUS",
+      "POLLEN",
+      "NECTAR",
+      "SPROUT",
+      "MEADOW",
+      "TULIP"
+    ]
+  },
+  "crossword": {
+    "width": 25,
+    "height": 16,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 1
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 2
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": 3
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "C",
+          "number": null
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": 4
+        },
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": 5
+        },
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 6
+        },
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": 7
+        },
+        null,
+        {
+          "letter": "R",
+          "number": 8
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": null
+        }
+      ],
+      [
+        {
+          "letter": "R",
+          "number": 9
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "B",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": 10
+        },
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 11
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "F",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "F",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "F",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "W",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        {
+          "letter": "P",
+          "number": 12
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        {
+          "letter": "G",
+          "number": 13
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "G",
+          "number": 14
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": 15
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "G",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 16
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "U",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": 17
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "across": [
+      {
+        "number": 3,
+        "clue": "Early spring bloom",
+        "answer": "CROCUS",
+        "row": 2,
+        "col": 7,
+        "length": 6
+      },
+      {
+        "number": 8,
+        "clue": "A single drop of rain",
+        "answer": "RAINDROP",
+        "row": 5,
+        "col": 17,
+        "length": 8
+      },
+      {
+        "number": 9,
+        "clue": "Bird of early spring",
+        "answer": "ROBIN",
+        "row": 6,
+        "col": 0,
+        "length": 5
+      },
+      {
+        "number": 11,
+        "clue": "Insect with bright wings",
+        "answer": "BUTTERFLY",
+        "row": 6,
+        "col": 7,
+        "length": 9
+      },
+      {
+        "number": 12,
+        "clue": "Small pool of rainwater",
+        "answer": "PUDDLE",
+        "row": 8,
+        "col": 6,
+        "length": 6
+      },
+      {
+        "number": 14,
+        "clue": "Where flowers are grown",
+        "answer": "GARDEN",
+        "row": 10,
+        "col": 3,
+        "length": 6
+      },
+      {
+        "number": 15,
+        "clue": "Bright light from the sun",
+        "answer": "SUNSHINE",
+        "row": 10,
+        "col": 13,
+        "length": 8
+      },
+      {
+        "number": 16,
+        "clue": "Yellow dust from flowers",
+        "answer": "POLLEN",
+        "row": 13,
+        "col": 16,
+        "length": 6
+      },
+      {
+        "number": 17,
+        "clue": "Cup-shaped spring flower",
+        "answer": "TULIP",
+        "row": 15,
+        "col": 13,
+        "length": 5
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "A flower in bloom",
+        "answer": "BLOSSOM",
+        "row": 0,
+        "col": 23,
+        "length": 7
+      },
+      {
+        "number": 2,
+        "clue": "Fuzzy pollinator",
+        "answer": "BUMBLEBEE",
+        "row": 1,
+        "col": 11,
+        "length": 9
+      },
+      {
+        "number": 4,
+        "clue": "Grassy open field",
+        "answer": "MEADOW",
+        "row": 2,
+        "col": 21,
+        "length": 6
+      },
+      {
+        "number": 5,
+        "clue": "Yellow trumpet flower",
+        "answer": "DAFFODIL",
+        "row": 4,
+        "col": 18,
+        "length": 8
+      },
+      {
+        "number": 6,
+        "clue": "Just starting to bloom",
+        "answer": "BUDDING",
+        "row": 5,
+        "col": 8,
+        "length": 7
+      },
+      {
+        "number": 7,
+        "clue": "Fragrant spring flower",
+        "answer": "HYACINTH",
+        "row": 5,
+        "col": 15,
+        "length": 8
+      },
+      {
+        "number": 10,
+        "clue": "Sweet flower liquid",
+        "answer": "NECTAR",
+        "row": 6,
+        "col": 4,
+        "length": 6
+      },
+      {
+        "number": 13,
+        "clue": "Fresh green plants",
+        "answer": "GREENERY",
+        "row": 8,
+        "col": 20,
+        "length": 8
+      },
+      {
+        "number": 15,
+        "clue": "Young shoot from a seed",
+        "answer": "SPROUT",
+        "row": 10,
+        "col": 13,
+        "length": 6
+      }
+    ],
+    "placed_count": 18,
+    "skipped": []
+  }
+}
