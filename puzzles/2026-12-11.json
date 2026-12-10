@@ -1,0 +1,1170 @@
+{
+  "generated_at": "2026-12-10T09:07:57.125352+00:00",
+  "date": "2026-12-11",
+  "theme": "Card Games",
+  "word_search": {
+    "size": 14,
+    "grid": [
+      [
+        "J",
+        "T",
+        "B",
+        "P",
+        "R",
+        "R",
+        "G",
+        "A",
+        "H",
+        "X",
+        "V",
+        "S",
+        "X",
+        "H"
+      ],
+      [
+        "X",
+        "X",
+        "K",
+        "C",
+        "E",
+        "A",
+        "X",
+        "X",
+        "F",
+        "F",
+        "S",
+        "L",
+        "E",
+        "U"
+      ],
+      [
+        "V",
+        "E",
+        "U",
+        "K",
+        "K",
+        "A",
+        "D",
+        "F",
+        "E",
+        "O",
+        "F",
+        "W",
+        "R",
+        "V"
+      ],
+      [
+        "E",
+        "B",
+        "O",
+        "K",
+        "O",
+        "A",
+        "U",
+        "R",
+        "L",
+        "G",
+        "B",
+        "O",
+        "U",
+        "S"
+      ],
+      [
+        "L",
+        "P",
+        "G",
+        "Q",
+        "J",
+        "L",
+        "P",
+        "I",
+        "A",
+        "U",
+        "A",
+        "N",
+        "B",
+        "R"
+      ],
+      [
+        "L",
+        "Q",
+        "P",
+        "K",
+        "B",
+        "A",
+        "T",
+        "M",
+        "D",
+        "C",
+        "W",
+        "G",
+        "E",
+        "I"
+      ],
+      [
+        "T",
+        "L",
+        "G",
+        "D",
+        "A",
+        "A",
+        "G",
+        "I",
+        "U",
+        "B",
+        "D",
+        "X",
+        "P",
+        "X"
+      ],
+      [
+        "M",
+        "C",
+        "R",
+        "S",
+        "I",
+        "S",
+        "A",
+        "H",
+        "R",
+        "R",
+        "D",
+        "L",
+        "J",
+        "Q"
+      ],
+      [
+        "L",
+        "C",
+        "Q",
+        "R",
+        "H",
+        "M",
+        "E",
+        "E",
+        "V",
+        "R",
+        "T",
+        "A",
+        "I",
+        "H"
+      ],
+      [
+        "A",
+        "V",
+        "E",
+        "H",
+        "O",
+        "U",
+        "L",
+        "D",
+        "A",
+        "U",
+        "C",
+        "A",
+        "G",
+        "W"
+      ],
+      [
+        "G",
+        "K",
+        "W",
+        "N",
+        "S",
+        "A",
+        "F",
+        "C",
+        "A",
+        "K",
+        "U",
+        "L",
+        "L",
+        "O"
+      ],
+      [
+        "W",
+        "B",
+        "D",
+        "K",
+        "E",
+        "N",
+        "S",
+        "F",
+        "P",
+        "P",
+        "M",
+        "Q",
+        "K",
+        "W"
+      ],
+      [
+        "C",
+        "S",
+        "A",
+        "D",
+        "O",
+        "I",
+        "M",
+        "O",
+        "L",
+        "S",
+        "S",
+        "W",
+        "S",
+        "N"
+      ],
+      [
+        "Y",
+        "U",
+        "X",
+        "L",
+        "D",
+        "B",
+        "T",
+        "H",
+        "I",
+        "E",
+        "H",
+        "W",
+        "D",
+        "D"
+      ]
+    ],
+    "words": [
+      "SOLITAIRE",
+      "WILDCARD",
+      "DIAMONDS",
+      "JACKPOT",
+      "SHUFFLE",
+      "DISCARD",
+      "DEALER",
+      "SPADES",
+      "POKER",
+      "JOKER",
+      "TRUMP",
+      "BLUFF"
+    ]
+  },
+  "crossword": {
+    "width": 21,
+    "height": 20,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": 1
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": 2
+        },
+        {
+          "letter": "R",
+          "number": 3
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 4
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "U",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "U",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": 5
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "F",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": 6
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "F",
+          "number": null
+        },
+        {
+          "letter": "F",
+          "number": 7
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": 8
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "J",
+          "number": 9
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "C",
+          "number": null
+        },
+        {
+          "letter": "K",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": 10
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": 11
+        }
+      ],
+      [
+        {
+          "letter": "J",
+          "number": 12
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "K",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 13
+        },
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        {
+          "letter": "S",
+          "number": 14
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": 15
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": 16
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        {
+          "letter": "C",
+          "number": 17
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "W",
+          "number": 18
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "C",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        {
+          "letter": "R",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        {
+          "letter": "U",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "W",
+          "number": null
+        },
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "clue": "The winning suit",
+        "answer": "TRUMP",
+        "row": 1,
+        "col": 2,
+        "length": 5
+      },
+      {
+        "number": 6,
+        "clue": "Mix up the deck",
+        "answer": "SHUFFLE",
+        "row": 5,
+        "col": 6,
+        "length": 7
+      },
+      {
+        "number": 9,
+        "clue": "The big pot of winnings",
+        "answer": "JACKPOT",
+        "row": 7,
+        "col": 8,
+        "length": 7
+      },
+      {
+        "number": 12,
+        "clue": "The wild extra card",
+        "answer": "JOKER",
+        "row": 11,
+        "col": 0,
+        "length": 5
+      },
+      {
+        "number": 14,
+        "clue": "Game played alone",
+        "answer": "SOLITAIRE",
+        "row": 11,
+        "col": 12,
+        "length": 9
+      },
+      {
+        "number": 15,
+        "clue": "A red card suit",
+        "answer": "DIAMONDS",
+        "row": 12,
+        "col": 4,
+        "length": 8
+      },
+      {
+        "number": 18,
+        "clue": "Card that stands for any",
+        "answer": "WILDCARD",
+        "row": 15,
+        "col": 11,
+        "length": 8
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "A black card suit",
+        "answer": "SPADES",
+        "row": 0,
+        "col": 6,
+        "length": 6
+      },
+      {
+        "number": 3,
+        "clue": "Game of matching sets",
+        "answer": "RUMMY",
+        "row": 1,
+        "col": 3,
+        "length": 5
+      },
+      {
+        "number": 4,
+        "clue": "Pretend to hold a strong hand",
+        "answer": "BLUFF",
+        "row": 1,
+        "col": 9,
+        "length": 5
+      },
+      {
+        "number": 5,
+        "clue": "A red card suit",
+        "answer": "HEARTS",
+        "row": 3,
+        "col": 14,
+        "length": 6
+      },
+      {
+        "number": 7,
+        "clue": "King, queen, or jack",
+        "answer": "FACECARD",
+        "row": 5,
+        "col": 10,
+        "length": 8
+      },
+      {
+        "number": 8,
+        "clue": "Throw away a card",
+        "answer": "DISCARD",
+        "row": 6,
+        "col": 4,
+        "length": 7
+      },
+      {
+        "number": 10,
+        "clue": "Hand cards to players",
+        "answer": "DEALCARDS",
+        "row": 9,
+        "col": 17,
+        "length": 9
+      },
+      {
+        "number": 11,
+        "clue": "One who hands out cards",
+        "answer": "DEALER",
+        "row": 10,
+        "col": 20,
+        "length": 6
+      },
+      {
+        "number": 13,
+        "clue": "Betting game of hands",
+        "answer": "POKER",
+        "row": 11,
+        "col": 8,
+        "length": 5
+      },
+      {
+        "number": 16,
+        "clue": "When hands are revealed",
+        "answer": "SHOWDOWN",
+        "row": 12,
+        "col": 11,
+        "length": 8
+      },
+      {
+        "number": 17,
+        "clue": "A black card suit",
+        "answer": "CLUBS",
+        "row": 14,
+        "col": 13,
+        "length": 5
+      }
+    ],
+    "placed_count": 18,
+    "skipped": []
+  }
+}
