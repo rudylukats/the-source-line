@@ -1,0 +1,1160 @@
+{
+  "generated_at": "2026-12-11T10:43:22.030087+00:00",
+  "date": "2026-12-12",
+  "theme": "Ancient Egypt",
+  "word_search": {
+    "size": 14,
+    "grid": [
+      [
+        "G",
+        "U",
+        "U",
+        "M",
+        "H",
+        "C",
+        "U",
+        "Z",
+        "D",
+        "A",
+        "T",
+        "D",
+        "N",
+        "Q"
+      ],
+      [
+        "A",
+        "Z",
+        "V",
+        "V",
+        "L",
+        "P",
+        "Q",
+        "J",
+        "M",
+        "G",
+        "R",
+        "A",
+        "C",
+        "B"
+      ],
+      [
+        "S",
+        "U",
+        "O",
+        "M",
+        "T",
+        "M",
+        "H",
+        "F",
+        "L",
+        "U",
+        "Y",
+        "K",
+        "M",
+        "V"
+      ],
+      [
+        "H",
+        "S",
+        "S",
+        "U",
+        "R",
+        "Y",
+        "P",
+        "A",
+        "P",
+        "V",
+        "M",
+        "O",
+        "Z",
+        "A"
+      ],
+      [
+        "O",
+        "T",
+        "U",
+        "S",
+        "W",
+        "K",
+        "M",
+        "U",
+        "R",
+        "H",
+        "T",
+        "M",
+        "P",
+        "R"
+      ],
+      [
+        "A",
+        "D",
+        "V",
+        "G",
+        "H",
+        "V",
+        "X",
+        "M",
+        "I",
+        "A",
+        "D",
+        "M",
+        "Y",
+        "R"
+      ],
+      [
+        "R",
+        "H",
+        "P",
+        "A",
+        "A",
+        "N",
+        "U",
+        "E",
+        "S",
+        "H",
+        "O",
+        "E",
+        "L",
+        "L"
+      ],
+      [
+        "A",
+        "B",
+        "E",
+        "A",
+        "I",
+        "H",
+        "R",
+        "D",
+        "V",
+        "C",
+        "L",
+        "H",
+        "Z",
+        "G"
+      ],
+      [
+        "H",
+        "C",
+        "E",
+        "H",
+        "H",
+        "O",
+        "P",
+        "K",
+        "I",
+        "I",
+        "A",
+        "A",
+        "A",
+        "Q"
+      ],
+      [
+        "P",
+        "I",
+        "P",
+        "N",
+        "G",
+        "I",
+        "Y",
+        "O",
+        "N",
+        "M",
+        "D",
+        "R",
+        "E",
+        "W"
+      ],
+      [
+        "K",
+        "S",
+        "I",
+        "L",
+        "E",
+        "B",
+        "O",
+        "Q",
+        "C",
+        "M",
+        "A",
+        "N",
+        "A",
+        "X"
+      ],
+      [
+        "D",
+        "Y",
+        "Y",
+        "N",
+        "R",
+        "W",
+        "K",
+        "J",
+        "K",
+        "R",
+        "M",
+        "R",
+        "V",
+        "B"
+      ],
+      [
+        "V",
+        "P",
+        "Q",
+        "H",
+        "U",
+        "W",
+        "R",
+        "W",
+        "L",
+        "J",
+        "A",
+        "Z",
+        "Y",
+        "G"
+      ],
+      [
+        "H",
+        "R",
+        "I",
+        "E",
+        "N",
+        "B",
+        "L",
+        "A",
+        "F",
+        "P",
+        "N",
+        "S",
+        "C",
+        "P"
+      ]
+    ],
+    "words": [
+      "SARCOPHAGUS",
+      "HIEROGLYPH",
+      "PHARAOHS",
+      "PHARAOH",
+      "OBELISK",
+      "PAPYRUS",
+      "PYRAMID",
+      "SCARAB",
+      "SPHINX",
+      "MUMMY",
+      "NILE",
+      "TOMB"
+    ]
+  },
+  "crossword": {
+    "width": 16,
+    "height": 24,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 1
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "O",
+          "number": 2
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": 3
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 4
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": 5
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "T",
+          "number": 6
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 7
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "S",
+          "number": 8
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "C",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": 9
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "G",
+          "number": null
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 10
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "H",
+          "number": 11
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "G",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": null
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 12
+        },
+        null
+      ],
+      [
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null
+      ],
+      [
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "M",
+          "number": 13
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 14
+        },
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null
+      ],
+      [
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": 15
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "N",
+          "number": 16
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "S",
+          "number": 17
+        },
+        {
+          "letter": "P",
+          "number": null
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "X",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "across": [
+      {
+        "number": 3,
+        "clue": "Charm worn for protection",
+        "answer": "AMULET",
+        "row": 3,
+        "col": 10,
+        "length": 6
+      },
+      {
+        "number": 4,
+        "clue": "Reed used for paper",
+        "answer": "PAPYRUS",
+        "row": 6,
+        "col": 8,
+        "length": 7
+      },
+      {
+        "number": 7,
+        "clue": "Ancient Egyptian ruler",
+        "answer": "PHARAOH",
+        "row": 9,
+        "col": 7,
+        "length": 7
+      },
+      {
+        "number": 8,
+        "clue": "Stone coffin",
+        "answer": "SARCOPHAGUS",
+        "row": 13,
+        "col": 0,
+        "length": 11
+      },
+      {
+        "number": 11,
+        "clue": "Picture-based writing",
+        "answer": "HIEROGLYPH",
+        "row": 15,
+        "col": 2,
+        "length": 10
+      },
+      {
+        "number": 13,
+        "clue": "Preserved wrapped body",
+        "answer": "MUMMY",
+        "row": 17,
+        "col": 2,
+        "length": 5
+      },
+      {
+        "number": 15,
+        "clue": "A line of rulers",
+        "answer": "DYNASTY",
+        "row": 18,
+        "col": 8,
+        "length": 7
+      },
+      {
+        "number": 16,
+        "clue": "Great river of Egypt",
+        "answer": "NILE",
+        "row": 20,
+        "col": 4,
+        "length": 4
+      },
+      {
+        "number": 17,
+        "clue": "Lion-bodied statue",
+        "answer": "SPHINX",
+        "row": 22,
+        "col": 1,
+        "length": 6
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "Reed boat of the river",
+        "answer": "PAPUS",
+        "row": 0,
+        "col": 12,
+        "length": 5
+      },
+      {
+        "number": 2,
+        "clue": "Tall four-sided pillar",
+        "answer": "OBELISK",
+        "row": 1,
+        "col": 14,
+        "length": 7
+      },
+      {
+        "number": 5,
+        "clue": "Line of Egyptian kings",
+        "answer": "PHARAOHS",
+        "row": 6,
+        "col": 10,
+        "length": 8
+      },
+      {
+        "number": 6,
+        "clue": "Burial chamber",
+        "answer": "TOMB",
+        "row": 8,
+        "col": 12,
+        "length": 4
+      },
+      {
+        "number": 8,
+        "clue": "Sacred beetle symbol",
+        "answer": "SCARAB",
+        "row": 13,
+        "col": 0,
+        "length": 6
+      },
+      {
+        "number": 9,
+        "clue": "Capstone of a pyramid",
+        "answer": "PYRAMIDION",
+        "row": 13,
+        "col": 5,
+        "length": 10
+      },
+      {
+        "number": 10,
+        "clue": "Of the pharaohs",
+        "answer": "PHARAONIC",
+        "row": 14,
+        "col": 11,
+        "length": 9
+      },
+      {
+        "number": 12,
+        "clue": "Ancient scrolls",
+        "answer": "PAPYRI",
+        "row": 15,
+        "col": 14,
+        "length": 6
+      },
+      {
+        "number": 14,
+        "clue": "Great royal tomb",
+        "answer": "PYRAMID",
+        "row": 17,
+        "col": 9,
+        "length": 7
+      }
+    ],
+    "placed_count": 18,
+    "skipped": []
+  }
+}
