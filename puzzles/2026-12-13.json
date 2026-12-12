@@ -1,0 +1,1150 @@
+{
+  "generated_at": "2026-12-12T10:50:55.758790+00:00",
+  "date": "2026-12-13",
+  "theme": "Volcano and Rock",
+  "word_search": {
+    "size": 14,
+    "grid": [
+      [
+        "T",
+        "K",
+        "Y",
+        "Q",
+        "H",
+        "K",
+        "D",
+        "A",
+        "N",
+        "Q",
+        "P",
+        "K",
+        "O",
+        "G"
+      ],
+      [
+        "B",
+        "B",
+        "Q",
+        "B",
+        "D",
+        "E",
+        "R",
+        "U",
+        "P",
+        "T",
+        "I",
+        "O",
+        "N",
+        "X"
+      ],
+      [
+        "G",
+        "O",
+        "J",
+        "U",
+        "Q",
+        "X",
+        "H",
+        "V",
+        "X",
+        "W",
+        "S",
+        "R",
+        "C",
+        "B"
+      ],
+      [
+        "R",
+        "Q",
+        "O",
+        "L",
+        "Q",
+        "R",
+        "X",
+        "B",
+        "H",
+        "L",
+        "Y",
+        "Q",
+        "P",
+        "W"
+      ],
+      [
+        "A",
+        "K",
+        "C",
+        "O",
+        "R",
+        "D",
+        "E",
+        "B",
+        "A",
+        "G",
+        "V",
+        "U",
+        "M",
+        "D"
+      ],
+      [
+        "N",
+        "S",
+        "I",
+        "P",
+        "S",
+        "E",
+        "N",
+        "R",
+        "E",
+        "P",
+        "M",
+        "A",
+        "J",
+        "Z"
+      ],
+      [
+        "I",
+        "E",
+        "M",
+        "A",
+        "M",
+        "B",
+        "E",
+        "Y",
+        "R",
+        "I",
+        "T",
+        "R",
+        "B",
+        "N"
+      ],
+      [
+        "T",
+        "D",
+        "A",
+        "T",
+        "Q",
+        "N",
+        "S",
+        "P",
+        "C",
+        "I",
+        "R",
+        "T",
+        "Z",
+        "O"
+      ],
+      [
+        "E",
+        "I",
+        "G",
+        "W",
+        "I",
+        "E",
+        "S",
+        "E",
+        "Z",
+        "E",
+        "Y",
+        "Z",
+        "N",
+        "I"
+      ],
+      [
+        "D",
+        "M",
+        "M",
+        "M",
+        "R",
+        "F",
+        "L",
+        "Y",
+        "T",
+        "O",
+        "L",
+        "V",
+        "V",
+        "O"
+      ],
+      [
+        "P",
+        "E",
+        "A",
+        "T",
+        "L",
+        "A",
+        "S",
+        "A",
+        "B",
+        "F",
+        "A",
+        "N",
+        "U",
+        "E"
+      ],
+      [
+        "X",
+        "N",
+        "G",
+        "G",
+        "Q",
+        "K",
+        "R",
+        "Q",
+        "W",
+        "O",
+        "V",
+        "J",
+        "P",
+        "X"
+      ],
+      [
+        "J",
+        "T",
+        "H",
+        "X",
+        "H",
+        "C",
+        "H",
+        "D",
+        "N",
+        "K",
+        "A",
+        "P",
+        "V",
+        "R"
+      ],
+      [
+        "C",
+        "J",
+        "M",
+        "L",
+        "H",
+        "B",
+        "M",
+        "M",
+        "E",
+        "E",
+        "S",
+        "T",
+        "R",
+        "V"
+      ]
+    ],
+    "words": [
+      "ERUPTION",
+      "SEDIMENT",
+      "BEDROCK",
+      "GRANITE",
+      "MINERAL",
+      "QUARTZ",
+      "GEYSER",
+      "PUMICE",
+      "BASALT",
+      "CRATER",
+      "MAGMA",
+      "LAVA"
+    ]
+  },
+  "crossword": {
+    "width": 17,
+    "height": 23,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": 1
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "V",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "V",
+          "number": 2
+        },
+        {
+          "letter": "O",
+          "number": 3
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "C",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "M",
+          "number": 4
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": 5
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "C",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "G",
+          "number": null
+        },
+        null,
+        {
+          "letter": "C",
+          "number": 6
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "M",
+          "number": 7
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "B",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": 8
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": 9
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "S",
+          "number": 10
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "D",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": 11
+        },
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 12
+        },
+        null,
+        null,
+        {
+          "letter": "U",
+          "number": null
+        },
+        null,
+        {
+          "letter": "M",
+          "number": 13
+        }
+      ],
+      [
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        {
+          "letter": "I",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "D",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        {
+          "letter": "N",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 14
+        },
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        {
+          "letter": "G",
+          "number": 15
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        {
+          "letter": "R",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "G",
+          "number": 16
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        {
+          "letter": "A",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": 17
+        },
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        {
+          "letter": "Q",
+          "number": 18
+        },
+        {
+          "letter": "U",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "Z",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "clue": "Mountain that erupts",
+        "answer": "VOLCANO",
+        "row": 3,
+        "col": 6,
+        "length": 7
+      },
+      {
+        "number": 5,
+        "clue": "Dust thrown by an eruption",
+        "answer": "ASHCLOUD",
+        "row": 5,
+        "col": 6,
+        "length": 8
+      },
+      {
+        "number": 7,
+        "clue": "Polished metamorphic rock",
+        "answer": "MARBLE",
+        "row": 7,
+        "col": 0,
+        "length": 6
+      },
+      {
+        "number": 8,
+        "clue": "Rock made of shells",
+        "answer": "LIMESTONE",
+        "row": 8,
+        "col": 6,
+        "length": 9
+      },
+      {
+        "number": 10,
+        "clue": "Settled layers of matter",
+        "answer": "SEDIMENT",
+        "row": 10,
+        "col": 1,
+        "length": 8
+      },
+      {
+        "number": 15,
+        "clue": "Hard speckled rock",
+        "answer": "GRANITE",
+        "row": 13,
+        "col": 10,
+        "length": 7
+      },
+      {
+        "number": 16,
+        "clue": "Jet of hot spring water",
+        "answer": "GEYSER",
+        "row": 15,
+        "col": 3,
+        "length": 6
+      },
+      {
+        "number": 18,
+        "clue": "Common crystal mineral",
+        "answer": "QUARTZ",
+        "row": 18,
+        "col": 2,
+        "length": 6
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "Molten rock at the surface",
+        "answer": "LAVA",
+        "row": 0,
+        "col": 10,
+        "length": 4
+      },
+      {
+        "number": 3,
+        "clue": "Glassy volcanic rock",
+        "answer": "OBSIDIAN",
+        "row": 3,
+        "col": 7,
+        "length": 8
+      },
+      {
+        "number": 4,
+        "clue": "Molten rock underground",
+        "answer": "MAGMA",
+        "row": 4,
+        "col": 0,
+        "length": 5
+      },
+      {
+        "number": 6,
+        "clue": "Bowl at a volcano's top",
+        "answer": "CRATER",
+        "row": 6,
+        "col": 2,
+        "length": 6
+      },
+      {
+        "number": 9,
+        "clue": "A volcanic outburst",
+        "answer": "ERUPTION",
+        "row": 8,
+        "col": 14,
+        "length": 8
+      },
+      {
+        "number": 11,
+        "clue": "A small earthquake",
+        "answer": "TREMOR",
+        "row": 10,
+        "col": 8,
+        "length": 6
+      },
+      {
+        "number": 12,
+        "clue": "Solid rock below the soil",
+        "answer": "BEDROCK",
+        "row": 10,
+        "col": 11,
+        "length": 7
+      },
+      {
+        "number": 13,
+        "clue": "Natural solid substance",
+        "answer": "MINERAL",
+        "row": 10,
+        "col": 16,
+        "length": 7
+      },
+      {
+        "number": 14,
+        "clue": "Dark volcanic rock",
+        "answer": "BASALT",
+        "row": 13,
+        "col": 6,
+        "length": 6
+      },
+      {
+        "number": 17,
+        "clue": "Light frothy volcanic rock",
+        "answer": "PUMICE",
+        "row": 17,
+        "col": 3,
+        "length": 6
+      }
+    ],
+    "placed_count": 18,
+    "skipped": []
+  }
+}
