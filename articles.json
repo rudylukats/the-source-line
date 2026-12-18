@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-18T00:35:55.378637+00:00",
+  "generated_at": "2026-12-18T09:37:56.217468+00:00",
   "articles": [
     {
-      "id": "2766e05234a5",
+      "id": "d692b6c73a7f",
+      "source": "OCCRP",
+      "headline": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
+      "excerpt": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
+      "link": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
+      "published": "2026-12-18T09:16:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "51c024831352",
       "source": "Al Jazeera",
-      "headline": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-      "excerpt": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-      "published": "2026-12-18T00:07:56+00:00",
+      "headline": "Israel arrests 11 as right-wing protests turn violent",
+      "excerpt": "Journalists are attacked while covering the pro-Netanyahu, antigovernment demonstrations.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+      "published": "2026-12-18T09:12:12+00:00",
       "featured": true
     },
     {
@@ -26,15 +35,6 @@
       "excerpt": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica.",
       "link": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
       "published": "2026-12-17T23:00:00+00:00",
-      "featured": true
-    },
-    {
-      "id": "c7134d8ae4fb",
-      "source": "OCCRP",
-      "headline": "Germany Sentences Darknet Drug Market Operator to 9 Years",
-      "excerpt": "A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace.",
-      "link": "https://www.occrp.org/en/news/germany-sentences-darknet-drug-market-operator-to-9-years",
-      "published": "2026-12-17T18:53:00+00:00",
       "featured": false
     },
     {
@@ -110,21 +110,30 @@
       "featured": false
     },
     {
-      "id": "3b7adc77c943",
+      "id": "30c64bd9c43b",
       "source": "Al Jazeera",
-      "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "excerpt": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "published": "2026-12-18T00:00:00+00:00",
+      "headline": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+      "excerpt": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+      "published": "2026-12-18T08:59:27+00:00",
       "featured": false
     },
     {
       "id": "a9047a3cc09c",
       "source": "The Lever",
-      "headline": "Ro Khanna Responds To Congress Defying Trump's Veto",
-      "excerpt": "Rep. Ro Khanna describes how he and Thomas Massie built a bipartisan coalition with Epstein survivors to override Trump’s veto—and explains what the law allows survivors and state attorneys general to do if DOJ...",
+      "headline": "Congress Defies Trump's Epstein Veto, With Ro Khanna And Tara Palmeri",
+      "excerpt": "Congress just overrode President Trump’s veto of the Epstein Files Transparency Act 2.0. Representative Ro Khanna and Tara Palmeri join us to break it all down.",
       "link": "https://www.levernews.com/ro-khanna-congress-trump-epstein-veto/",
       "published": "2026-12-17T21:51:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "c7134d8ae4fb",
+      "source": "OCCRP",
+      "headline": "Germany Sentences Darknet Drug Market Operator to 9 Years",
+      "excerpt": "A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace.",
+      "link": "https://www.occrp.org/en/news/germany-sentences-darknet-drug-market-operator-to-9-years",
+      "published": "2026-12-17T18:53:00+00:00",
       "featured": false
     },
     {
@@ -134,15 +143,6 @@
       "excerpt": "The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica.",
       "link": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
       "published": "2026-12-17T18:50:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "2f63268265f6",
-      "source": "OCCRP",
-      "headline": "Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan",
-      "excerpt": "The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for...",
-      "link": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan",
-      "published": "2026-12-17T17:40:00+00:00",
       "featured": false
     },
     {
@@ -218,12 +218,12 @@
       "featured": false
     },
     {
-      "id": "dfac54dfc10a",
+      "id": "f67ff557f41b",
       "source": "Al Jazeera",
-      "headline": "New climate fund approves first tranche of $84m for five countries",
-      "excerpt": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-      "published": "2026-12-17T23:59:52+00:00",
+      "headline": "Japan hikes interest rates to highest level since 1995",
+      "excerpt": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "published": "2026-12-18T08:44:43+00:00",
       "featured": false
     },
     {
@@ -245,21 +245,21 @@
       "featured": false
     },
     {
+      "id": "2f63268265f6",
+      "source": "OCCRP",
+      "headline": "Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan",
+      "excerpt": "The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for...",
+      "link": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan",
+      "published": "2026-12-17T17:40:00+00:00",
+      "featured": false
+    },
+    {
       "id": "5f861cebcf48",
       "source": "404 Media",
       "headline": "Gift Subscription Discount and a Very Sloppy Doomsday",
       "excerpt": "Gift 404 Media to your friends and family!",
       "link": "https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/",
       "published": "2026-12-17T16:13:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "b2ca868f7333",
-      "source": "OCCRP",
-      "headline": "Report: Russia Recruited ‘Fake’ Election Observers",
-      "excerpt": "",
-      "link": "https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers",
-      "published": "2026-12-17T14:08:00+00:00",
       "featured": false
     },
     {
@@ -317,12 +317,12 @@
       "featured": false
     },
     {
-      "id": "2ff195514452",
+      "id": "16a115cc7e3e",
       "source": "Al Jazeera",
-      "headline": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "excerpt": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-      "published": "2026-12-17T23:28:08+00:00",
+      "headline": "World Arabic Language Day: The push to promote Modern Standard Arabic",
+      "excerpt": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated.",
+      "link": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+      "published": "2026-12-18T08:11:17+00:00",
       "featured": false
     },
     {
@@ -344,21 +344,21 @@
       "featured": false
     },
     {
+      "id": "b2ca868f7333",
+      "source": "OCCRP",
+      "headline": "Report: Russia Recruited ‘Fake’ Election Observers",
+      "excerpt": "",
+      "link": "https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers",
+      "published": "2026-12-17T14:08:00+00:00",
+      "featured": false
+    },
+    {
       "id": "dcd06e757711",
       "source": "ProPublica",
       "headline": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
       "excerpt": "The post DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior. appeared first on ProPublica.",
       "link": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis",
       "published": "2026-12-17T11:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f26a214b75aa",
-      "source": "OCCRP",
-      "headline": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
-      "excerpt": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the...",
-      "link": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
-      "published": "2026-12-17T09:15:00+00:00",
       "featured": false
     },
     {
@@ -416,12 +416,12 @@
       "featured": false
     },
     {
-      "id": "4e1e4b04a5ec",
+      "id": "3cc25eb2fff8",
       "source": "Al Jazeera",
-      "headline": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-      "excerpt": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-      "published": "2026-12-17T22:40:03+00:00",
+      "headline": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+      "excerpt": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+      "published": "2026-12-18T07:57:35+00:00",
       "featured": false
     },
     {
@@ -443,21 +443,21 @@
       "featured": false
     },
     {
+      "id": "f26a214b75aa",
+      "source": "OCCRP",
+      "headline": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
+      "excerpt": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the...",
+      "link": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
+      "published": "2026-12-17T09:15:00+00:00",
+      "featured": false
+    },
+    {
       "id": "4a196efeb706",
       "source": "The Intercept",
       "headline": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
       "excerpt": "A report details a “new doctrine” of hiding U.S. personnel in hotels and office buildings, exposing locals to grave danger. The post U.S. Military May Have Used Civilians as Human Shields During Iran War appeared first...",
       "link": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/",
       "published": "2026-12-17T00:01:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "a97a7546e5d2",
-      "source": "OCCRP",
-      "headline": "Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning",
-      "excerpt": "Less than a month before the scheduled start of trial, accused drug trafficker Sebastián Marset and prosecutors say they’re at an impasse. It signals a long, messy trial in January.",
-      "link": "https://www.occrp.org/en/news/accused-south-american-drug-kingpin-refuses-all-pretrial-deals-drawing-judges-warning",
-      "published": "2026-12-16T20:39:00+00:00",
       "featured": false
     },
     {
@@ -506,12 +506,12 @@
       "featured": false
     },
     {
-      "id": "f4261a808291",
+      "id": "804d35f0249b",
       "source": "Al Jazeera",
-      "headline": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-      "excerpt": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-      "published": "2026-12-17T22:31:11+00:00",
+      "headline": "Expert picks apart Trump’s defence of Epstein files veto",
+      "excerpt": "Expert picks apart Trump’s defence of Epstein files veto",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+      "published": "2026-12-18T07:54:49+00:00",
       "featured": false
     },
     {
@@ -533,12 +533,12 @@
       "featured": false
     },
     {
-      "id": "536859cbd0f4",
+      "id": "a97a7546e5d2",
       "source": "OCCRP",
-      "headline": "Iraq Seizes 800 Tonnes of Fake Fertilizer Made of Soil, Gypsum and Tire Waste",
-      "excerpt": "Roughly 800 tonnes of purported fertilizer seized from two unlicensed factories in northern Iraq earlier this month turned out to be little more than soil, gypsum, salt, industrial dyes and waste from vehicle...",
-      "link": "https://www.occrp.org/en/news/iraq-seizes-800-tonnes-of-fake-fertilizer-made-of-soil-gypsum-and-tire-waste",
-      "published": "2026-12-16T18:23:00+00:00",
+      "headline": "Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning",
+      "excerpt": "Less than a month before the scheduled start of trial, accused drug trafficker Sebastián Marset and prosecutors say they’re at an impasse. It signals a long, messy trial in January.",
+      "link": "https://www.occrp.org/en/news/accused-south-american-drug-kingpin-refuses-all-pretrial-deals-drawing-judges-warning",
+      "published": "2026-12-16T20:39:00+00:00",
       "featured": false
     }
   ]
