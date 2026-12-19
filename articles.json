@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-19T05:14:30.930698+00:00",
+  "generated_at": "2026-12-19T12:10:16.328478+00:00",
   "articles": [
     {
-      "id": "8c84a8690a56",
-      "source": "Al Jazeera",
-      "headline": "Hezbollah supporters launch fireworks toward govt headquarters",
-      "excerpt": "Hezbollah supporters launch fireworks toward govt headquarters",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
-      "published": "2026-12-19T04:06:15+00:00",
+      "id": "0626fba356de",
+      "source": "404 Media",
+      "headline": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+      "excerpt": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
+      "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+      "published": "2026-12-19T12:00:00+00:00",
       "featured": true
+    },
+    {
+      "id": "094de4f37621",
+      "source": "Al Jazeera",
+      "headline": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+      "excerpt": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
+      "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+      "published": "2026-12-19T11:55:53+00:00",
+      "featured": true
+    },
+    {
+      "id": "2a8d74e7eb29",
+      "source": "The Intercept",
+      "headline": "From AI to Imperial Decline, Infrastructure Tells the Story",
+      "excerpt": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
+      "published": "2026-12-19T11:00:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "a575f1bc96d9",
+      "source": "ProPublica",
+      "headline": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+      "excerpt": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+      "published": "2026-12-19T10:00:00+00:00",
+      "featured": false
     },
     {
       "id": "69cc57251bb6",
@@ -17,7 +44,7 @@
       "excerpt": "David Sirota gets Senator Van Hollen’s thoughts on the upcoming 2028 Democratic primary.",
       "link": "https://www.levernews.com/sen-chris-van-hollen-on-2028/",
       "published": "2026-12-19T02:57:23+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "92f67fbf0e61",
@@ -26,33 +53,6 @@
       "excerpt": "Khanna’s father-in-law, who funds a trust for Khanna’s wife and children, confirmed the two keep their finances separate.",
       "link": "https://www.dropsitenews.com/p/ro-khanna-stock-trades-father-in-law",
       "published": "2026-12-18T23:25:58+00:00",
-      "featured": true
-    },
-    {
-      "id": "440b65b57b6f",
-      "source": "ProPublica",
-      "headline": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
-      "excerpt": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
-      "published": "2026-12-18T20:50:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "a61fb529bb58",
-      "source": "404 Media",
-      "headline": "Flock To Delete Records That Show What Cops Use Flock For",
-      "excerpt": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
-      "link": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
-      "published": "2026-12-18T19:57:34+00:00",
-      "featured": false
-    },
-    {
-      "id": "01d9254c3b15",
-      "source": "The Intercept",
-      "headline": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
-      "excerpt": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to...",
-      "link": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
-      "published": "2026-12-18T19:39:46+00:00",
       "featured": false
     },
     {
@@ -110,12 +110,21 @@
       "featured": false
     },
     {
-      "id": "7664cb162c5b",
+      "id": "57c8f2d7a1e9",
       "source": "Al Jazeera",
-      "headline": "UN to appoint caretaker leader after failing to pick new secretary-general",
-      "excerpt": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
-      "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-      "published": "2026-12-19T03:28:14+00:00",
+      "headline": "Why is the world fighting over AI chips?",
+      "excerpt": "Governments are stopping shipments of advanced computer chips at borders.",
+      "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+      "published": "2026-12-19T11:30:48+00:00",
+      "featured": false
+    },
+    {
+      "id": "440b65b57b6f",
+      "source": "ProPublica",
+      "headline": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+      "excerpt": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
+      "published": "2026-12-18T20:50:00+00:00",
       "featured": false
     },
     {
@@ -128,12 +137,21 @@
       "featured": false
     },
     {
-      "id": "d1614226109d",
+      "id": "a61fb529bb58",
       "source": "404 Media",
-      "headline": "Behind the Blog: Internet Road Rage",
-      "excerpt": "Who gets invited to the White House, and who gets raided by the FBI?",
-      "link": "https://www.404media.co/behind-the-blog-internet-road-rage/",
-      "published": "2026-12-18T17:50:58+00:00",
+      "headline": "Flock To Delete Records That Show What Cops Use Flock For",
+      "excerpt": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
+      "link": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+      "published": "2026-12-18T19:57:34+00:00",
+      "featured": false
+    },
+    {
+      "id": "01d9254c3b15",
+      "source": "The Intercept",
+      "headline": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
+      "excerpt": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to...",
+      "link": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
+      "published": "2026-12-18T19:39:46+00:00",
       "featured": false
     },
     {
@@ -143,24 +161,6 @@
       "excerpt": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
       "link": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
       "published": "2026-12-18T15:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "064af500a1e7",
-      "source": "ProPublica",
-      "headline": "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough.",
-      "excerpt": "The post The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/cdc-vitamin-k-shot-refusals-data",
-      "published": "2026-12-18T11:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "39d65a308e06",
-      "source": "The Intercept",
-      "headline": "The Left Doesn’t Have a Presidential Candidate. Yet.",
-      "excerpt": "Who will carry progressive momentum into the 2028 Democratic presidential primary? For now, it depends on who you ask. The post The Left Doesn’t Have a Presidential Candidate. Yet. appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/18/2028-democratic-presidential-candidate-progressives/",
-      "published": "2026-12-18T11:00:00+00:00",
       "featured": false
     },
     {
@@ -218,12 +218,21 @@
       "featured": false
     },
     {
-      "id": "e8563c870f16",
+      "id": "95f4249cd08e",
       "source": "Al Jazeera",
-      "headline": "Bolivian teachers clash with police at rally against education reforms",
-      "excerpt": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-      "published": "2026-12-19T03:16:04+00:00",
+      "headline": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "excerpt": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+      "published": "2026-12-19T11:20:58+00:00",
+      "featured": false
+    },
+    {
+      "id": "d1614226109d",
+      "source": "404 Media",
+      "headline": "Behind the Blog: Internet Road Rage",
+      "excerpt": "Who gets invited to the White House, and who gets raided by the FBI?",
+      "link": "https://www.404media.co/behind-the-blog-internet-road-rage/",
+      "published": "2026-12-18T17:50:58+00:00",
       "featured": false
     },
     {
@@ -245,30 +254,21 @@
       "featured": false
     },
     {
-      "id": "74e0af2451c0",
-      "source": "404 Media",
-      "headline": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
-      "excerpt": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
-      "link": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
-      "published": "2026-12-18T14:41:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "dffc38636a0d",
+      "id": "064af500a1e7",
       "source": "ProPublica",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "excerpt": "The post Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/dan-patrick-texas-higher-education",
-      "published": "2026-12-18T11:00:00+00:00",
+      "headline": "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough.",
+      "excerpt": "The post The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/cdc-vitamin-k-shot-refusals-data",
+      "published": "2026-12-18T11:30:00+00:00",
       "featured": false
     },
     {
-      "id": "309250611aac",
+      "id": "39d65a308e06",
       "source": "The Intercept",
-      "headline": "“We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War",
-      "excerpt": "The military won’t give his father the suicide note, but the airman had shown signs of profound moral distress. The post “We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War appeared...",
-      "link": "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
-      "published": "2026-12-18T10:00:00+00:00",
+      "headline": "The Left Doesn’t Have a Presidential Candidate. Yet.",
+      "excerpt": "Who will carry progressive momentum into the 2028 Democratic presidential primary? For now, it depends on who you ask. The post The Left Doesn’t Have a Presidential Candidate. Yet. appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/18/2028-democratic-presidential-candidate-progressives/",
+      "published": "2026-12-18T11:00:00+00:00",
       "featured": false
     },
     {
@@ -317,12 +317,21 @@
       "featured": false
     },
     {
-      "id": "41d4de0e09f4",
+      "id": "0a04a12aec95",
       "source": "Al Jazeera",
-      "headline": "Secret burial sites found in Mexico amid outcry over missing",
-      "excerpt": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-      "published": "2026-12-19T03:06:36+00:00",
+      "headline": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+      "excerpt": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+      "published": "2026-12-19T11:17:13+00:00",
+      "featured": false
+    },
+    {
+      "id": "74e0af2451c0",
+      "source": "404 Media",
+      "headline": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+      "excerpt": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
+      "link": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+      "published": "2026-12-18T14:41:11+00:00",
       "featured": false
     },
     {
@@ -335,12 +344,21 @@
       "featured": false
     },
     {
-      "id": "06f97ef6fdcd",
+      "id": "dffc38636a0d",
       "source": "ProPublica",
-      "headline": "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
-      "excerpt": "The post Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
-      "published": "2026-12-18T10:30:00+00:00",
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "excerpt": "The post Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/dan-patrick-texas-higher-education",
+      "published": "2026-12-18T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "309250611aac",
+      "source": "The Intercept",
+      "headline": "“We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War",
+      "excerpt": "The military won’t give his father the suicide note, but the airman had shown signs of profound moral distress. The post “We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War appeared...",
+      "link": "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
+      "published": "2026-12-18T10:00:00+00:00",
       "featured": false
     },
     {
@@ -353,30 +371,12 @@
       "featured": false
     },
     {
-      "id": "f2775d45a9e2",
-      "source": "404 Media",
-      "headline": "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.",
-      "excerpt": "For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.",
-      "link": "https://www.404media.co/christmas-story-astronomical-objects-study/",
-      "published": "2026-12-17T17:58:48+00:00",
-      "featured": false
-    },
-    {
       "id": "a0750ac8a233",
       "source": "Dropsite News",
       "headline": "House passes short FISA extension; Trump vetoes Epstein bill; Israel approves new West Bank colonization under Eisenkot",
       "excerpt": "Drop Site Daily: December 17, 2026",
       "link": "https://www.dropsitenews.com/p/house-fisa-surveillance-trump-veto-epstein-eisenkot-west-bank",
       "published": "2026-12-17T15:41:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "193131505441",
-      "source": "The Intercept",
-      "headline": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel",
-      "excerpt": "Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on...",
-      "link": "https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/",
-      "published": "2026-12-17T11:00:00+00:00",
       "featured": false
     },
     {
@@ -416,21 +416,21 @@
       "featured": false
     },
     {
-      "id": "f871817fe13c",
+      "id": "ef9c316ab4fd",
       "source": "Al Jazeera",
-      "headline": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "excerpt": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-      "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-      "published": "2026-12-19T02:44:29+00:00",
+      "headline": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+      "excerpt": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "published": "2026-12-19T11:08:04+00:00",
       "featured": false
     },
     {
-      "id": "1aa12a40d70c",
+      "id": "06f97ef6fdcd",
       "source": "ProPublica",
-      "headline": "“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence",
-      "excerpt": "The post “Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
-      "published": "2026-12-18T10:00:00+00:00",
+      "headline": "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
+      "excerpt": "The post Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
+      "published": "2026-12-18T10:30:00+00:00",
       "featured": false
     },
     {
@@ -443,12 +443,12 @@
       "featured": false
     },
     {
-      "id": "349790ce0085",
+      "id": "f2775d45a9e2",
       "source": "404 Media",
-      "headline": "Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI",
-      "excerpt": "Meta’s plan to get millions of books and then scan and destroy them to train AI; a new infinite scroll doom; and a piracy kingpin.",
-      "link": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
-      "published": "2026-12-17T17:29:06+00:00",
+      "headline": "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.",
+      "excerpt": "For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.",
+      "link": "https://www.404media.co/christmas-story-astronomical-objects-study/",
+      "published": "2026-12-17T17:58:48+00:00",
       "featured": false
     },
     {
@@ -461,12 +461,12 @@
       "featured": false
     },
     {
-      "id": "4249e62ee528",
+      "id": "193131505441",
       "source": "The Intercept",
-      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "excerpt": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even...",
-      "link": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
-      "published": "2026-12-17T10:00:00+00:00",
+      "headline": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel",
+      "excerpt": "Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on...",
+      "link": "https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/",
+      "published": "2026-12-17T11:00:00+00:00",
       "featured": false
     },
     {
@@ -506,21 +506,21 @@
       "featured": false
     },
     {
-      "id": "98aaa4efce2b",
+      "id": "6941716178fd",
       "source": "Al Jazeera",
-      "headline": "Belgian inmates stage prison break worthy of cinema",
-      "excerpt": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "published": "2026-12-19T01:34:42+00:00",
+      "headline": "Proposed $7bn US weapons deal for Israel: What we know",
+      "excerpt": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
+      "link": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+      "published": "2026-12-19T11:03:33+00:00",
       "featured": false
     },
     {
-      "id": "6bfebbe05c6f",
+      "id": "1aa12a40d70c",
       "source": "ProPublica",
-      "headline": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
-      "excerpt": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
-      "published": "2026-12-17T23:00:00+00:00",
+      "headline": "“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence",
+      "excerpt": "The post “Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
+      "published": "2026-12-18T10:00:00+00:00",
       "featured": false
     },
     {
@@ -533,12 +533,12 @@
       "featured": false
     },
     {
-      "id": "5f861cebcf48",
+      "id": "349790ce0085",
       "source": "404 Media",
-      "headline": "Gift Subscription Discount and a Very Sloppy Doomsday",
-      "excerpt": "Gift 404 Media to your friends and family!",
-      "link": "https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/",
-      "published": "2026-12-17T16:13:22+00:00",
+      "headline": "Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI",
+      "excerpt": "Meta’s plan to get millions of books and then scan and destroy them to train AI; a new infinite scroll doom; and a piracy kingpin.",
+      "link": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
+      "published": "2026-12-17T17:29:06+00:00",
       "featured": false
     }
   ]
