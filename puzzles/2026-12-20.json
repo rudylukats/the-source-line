@@ -1,0 +1,1175 @@
+{
+  "generated_at": "2026-12-19T00:00:06.963500+00:00",
+  "date": "2026-12-20",
+  "theme": "Backyard Camping",
+  "word_search": {
+    "size": 14,
+    "grid": [
+      [
+        "Y",
+        "C",
+        "U",
+        "Y",
+        "K",
+        "X",
+        "Y",
+        "K",
+        "J",
+        "U",
+        "F",
+        "M",
+        "G",
+        "U"
+      ],
+      [
+        "Z",
+        "H",
+        "B",
+        "L",
+        "B",
+        "C",
+        "M",
+        "Z",
+        "T",
+        "R",
+        "A",
+        "I",
+        "L",
+        "Z"
+      ],
+      [
+        "L",
+        "V",
+        "V",
+        "F",
+        "I",
+        "K",
+        "A",
+        "J",
+        "T",
+        "R",
+        "O",
+        "N",
+        "D",
+        "S"
+      ],
+      [
+        "L",
+        "F",
+        "B",
+        "E",
+        "N",
+        "X",
+        "Y",
+        "P",
+        "S",
+        "E",
+        "A",
+        "O",
+        "G",
+        "F"
+      ],
+      [
+        "C",
+        "J",
+        "P",
+        "R",
+        "O",
+        "S",
+        "K",
+        "H",
+        "K",
+        "U",
+        "N",
+        "A",
+        "T",
+        "Y"
+      ],
+      [
+        "K",
+        "O",
+        "D",
+        "I",
+        "C",
+        "L",
+        "M",
+        "B",
+        "V",
+        "C",
+        "B",
+        "T",
+        "H",
+        "P"
+      ],
+      [
+        "B",
+        "L",
+        "M",
+        "F",
+        "U",
+        "A",
+        "A",
+        "Q",
+        "S",
+        "P",
+        "A",
+        "C",
+        "G",
+        "K"
+      ],
+      [
+        "A",
+        "V",
+        "G",
+        "P",
+        "L",
+        "K",
+        "V",
+        "N",
+        "E",
+        "V",
+        "A",
+        "B",
+        "I",
+        "C"
+      ],
+      [
+        "G",
+        "R",
+        "A",
+        "L",
+        "A",
+        "Z",
+        "N",
+        "E",
+        "T",
+        "M",
+        "E",
+        "G",
+        "L",
+        "O"
+      ],
+      [
+        "L",
+        "V",
+        "O",
+        "D",
+        "R",
+        "S",
+        "L",
+        "W",
+        "P",
+        "E",
+        "C",
+        "E",
+        "H",
+        "M"
+      ],
+      [
+        "J",
+        "W",
+        "L",
+        "V",
+        "S",
+        "S",
+        "S",
+        "F",
+        "B",
+        "T",
+        "R",
+        "H",
+        "S",
+        "M"
+      ],
+      [
+        "N",
+        "D",
+        "J",
+        "Z",
+        "E",
+        "I",
+        "I",
+        "C",
+        "I",
+        "E",
+        "W",
+        "N",
+        "A",
+        "A"
+      ],
+      [
+        "F",
+        "F",
+        "F",
+        "B",
+        "X",
+        "R",
+        "H",
+        "K",
+        "F",
+        "L",
+        "B",
+        "K",
+        "L",
+        "H"
+      ],
+      [
+        "M",
+        "M",
+        "X",
+        "Y",
+        "E",
+        "X",
+        "K",
+        "O",
+        "Z",
+        "Q",
+        "N",
+        "C",
+        "F",
+        "Q"
+      ]
+    ],
+    "words": [
+      "MARSHMALLOW",
+      "BINOCULARS",
+      "FLASHLIGHT",
+      "BACKPACK",
+      "SLEEPBAG",
+      "CAMPFIRE",
+      "HAMMOCK",
+      "LANTERN",
+      "COMPASS",
+      "FIREFLY",
+      "TRAIL",
+      "TENT"
+    ]
+  },
+  "crossword": {
+    "width": 26,
+    "height": 15,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": 1
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": 2
+        },
+        null,
+        {
+          "letter": "R",
+          "number": 3
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": 4
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "B",
+          "number": 5
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        {
+          "letter": "B",
+          "number": 6
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "F",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "V",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": 7
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "C",
+          "number": 8
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "P",
+          "number": null
+        },
+        {
+          "letter": "F",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        {
+          "letter": "F",
+          "number": 9
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "O",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "F",
+          "number": 10
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "F",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "Y",
+          "number": null
+        },
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "U",
+          "number": null
+        },
+        null,
+        {
+          "letter": "C",
+          "number": 11
+        },
+        null,
+        null,
+        {
+          "letter": "L",
+          "number": 12
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        }
+      ],
+      [
+        {
+          "letter": "C",
+          "number": 13
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": 14
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "S",
+          "number": null
+        },
+        {
+          "letter": "H",
+          "number": null
+        },
+        {
+          "letter": "M",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "W",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "N",
+          "number": null
+        },
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "W",
+          "number": 15
+        },
+        null,
+        {
+          "letter": "B",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null,
+        {
+          "letter": "L",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        {
+          "letter": "P",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": 16
+        },
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        {
+          "letter": "A",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "I",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": 17
+        },
+        {
+          "letter": "T",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        {
+          "letter": "G",
+          "number": null
+        },
+        {
+          "letter": "A",
+          "number": null
+        },
+        {
+          "letter": "Z",
+          "number": null
+        },
+        {
+          "letter": "I",
+          "number": null
+        },
+        {
+          "letter": "N",
+          "number": null
+        },
+        {
+          "letter": "G",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "G",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "H",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "S",
+          "number": null
+        },
+        null,
+        null,
+        {
+          "letter": "M",
+          "number": null
+        },
+        null,
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "T",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": 18
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "O",
+          "number": null
+        },
+        {
+          "letter": "L",
+          "number": null
+        },
+        {
+          "letter": "E",
+          "number": null
+        },
+        {
+          "letter": "R",
+          "number": null
+        },
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "C",
+          "number": null
+        },
+        null,
+        {
+          "letter": "E",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "letter": "K",
+          "number": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "clue": "Portable shelter for sleeping outside",
+        "answer": "TENT",
+        "row": 0,
+        "col": 3,
+        "length": 4
+      },
+      {
+        "number": 6,
+        "clue": "Large outdoor fire",
+        "answer": "BONFIRE",
+        "row": 1,
+        "col": 10,
+        "length": 7
+      },
+      {
+        "number": 8,
+        "clue": "Fire built for warmth outdoors",
+        "answer": "CAMPFIRE",
+        "row": 3,
+        "col": 1,
+        "length": 8
+      },
+      {
+        "number": 10,
+        "clue": "Bug that glows at night",
+        "answer": "FIREFLY",
+        "row": 3,
+        "col": 18,
+        "length": 7
+      },
+      {
+        "number": 12,
+        "clue": "Portable light for a campsite",
+        "answer": "LANTERN",
+        "row": 5,
+        "col": 19,
+        "length": 7
+      },
+      {
+        "number": 13,
+        "clue": "Narrow boat paddled by hand",
+        "answer": "CANOE",
+        "row": 6,
+        "col": 0,
+        "length": 5
+      },
+      {
+        "number": 14,
+        "clue": "Sweet treat roasted on a stick",
+        "answer": "MARSHMALLOW",
+        "row": 6,
+        "col": 7,
+        "length": 11
+      },
+      {
+        "number": 17,
+        "clue": "Looking up at the night sky",
+        "answer": "STARGAZING",
+        "row": 9,
+        "col": 14,
+        "length": 10
+      },
+      {
+        "number": 18,
+        "clue": "Box that keeps food and drinks cold",
+        "answer": "COOLER",
+        "row": 12,
+        "col": 18,
+        "length": 6
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "clue": "Path used for hiking",
+        "answer": "TRAIL",
+        "row": 0,
+        "col": 6,
+        "length": 5
+      },
+      {
+        "number": 3,
+        "clue": "Land along the edge of a river",
+        "answer": "RIVERBANK",
+        "row": 0,
+        "col": 8,
+        "length": 9
+      },
+      {
+        "number": 4,
+        "clue": "Tool for seeing far away",
+        "answer": "BINOCULARS",
+        "row": 0,
+        "col": 14,
+        "length": 10
+      },
+      {
+        "number": 5,
+        "clue": "Bag carried on the shoulders",
+        "answer": "BACKPACK",
+        "row": 1,
+        "col": 1,
+        "length": 8
+      },
+      {
+        "number": 7,
+        "clue": "Padded sack for outdoor sleeping",
+        "answer": "SLEEPBAG",
+        "row": 2,
+        "col": 23,
+        "length": 8
+      },
+      {
+        "number": 9,
+        "clue": "Handheld electric light",
+        "answer": "FLASHLIGHT",
+        "row": 3,
+        "col": 10,
+        "length": 10
+      },
+      {
+        "number": 11,
+        "clue": "Tool that points north",
+        "answer": "COMPASS",
+        "row": 5,
+        "col": 16,
+        "length": 7
+      },
+      {
+        "number": 15,
+        "clue": "Small tool that makes a sharp sound",
+        "answer": "WHISTLE",
+        "row": 7,
+        "col": 21,
+        "length": 7
+      },
+      {
+        "number": 16,
+        "clue": "Hanging bed for lounging outside",
+        "answer": "HAMMOCK",
+        "row": 8,
+        "col": 19,
+        "length": 7
+      }
+    ],
+    "placed_count": 18,
+    "skipped": []
+  }
+}
