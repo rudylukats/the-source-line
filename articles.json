@@ -1,40 +1,76 @@
 {
-  "generated_at": "2026-12-21T10:37:18.056982+00:00",
+  "generated_at": "2026-12-21T21:04:02.024031+00:00",
   "articles": [
     {
-      "id": "4dd69c5eef09",
+      "id": "e6d153ebbd2d",
       "source": "Al Jazeera",
-      "headline": "Thai authorities rescue 240 people from suspected trafficking network",
-      "excerpt": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
-      "published": "2026-12-21T10:35:35+00:00",
+      "headline": "Spain’s traffic authority hit by cyberattack, services disrupted",
+      "excerpt": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+      "published": "2026-12-21T20:27:31+00:00",
       "featured": true
     },
     {
-      "id": "f4b43c1c2b91",
-      "source": "ProPublica",
-      "headline": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
-      "excerpt": "The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
-      "published": "2026-12-21T10:00:00+00:00",
-      "featured": true
-    },
-    {
-      "id": "6e2b1d870bb8",
+      "id": "d04946dd1aca",
       "source": "The Intercept",
-      "headline": "Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote",
-      "excerpt": "After a vote on Matt Zandi’s nomination was withdrawn, Trump’s controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions...",
-      "link": "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
-      "published": "2026-12-20T18:02:37+00:00",
+      "headline": "An Update on The Intercept's Secure Tipline",
+      "excerpt": "The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/",
+      "published": "2026-12-21T19:33:01+00:00",
       "featured": true
     },
     {
-      "id": "a6acad1e48c0",
+      "id": "83df03fbb0a6",
+      "source": "The Lever",
+      "headline": "The Hardship Economy Is Not Making Us Stronger",
+      "excerpt": "The difficulty is not making us great.",
+      "link": "https://www.levernews.com/the-hardship-economy-is-not-making-us-stronger/",
+      "published": "2026-12-21T18:10:20+00:00",
+      "featured": true
+    },
+    {
+      "id": "3ee6d98d00cb",
+      "source": "404 Media",
+      "headline": "Years of Flock data is slated for deletion",
+      "excerpt": "Important information about your dog's evolution inside.",
+      "link": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+      "published": "2026-12-21T15:22:45+00:00",
+      "featured": false
+    },
+    {
+      "id": "ead538b0d62d",
+      "source": "OCCRP",
+      "headline": "Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist",
+      "excerpt": "Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.",
+      "link": "https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist",
+      "published": "2026-12-21T14:48:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "cf0175d1f140",
       "source": "Dropsite News",
-      "headline": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
-      "excerpt": "War Brief: Episode 12",
-      "link": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
-      "published": "2026-12-20T17:05:35+00:00",
+      "headline": "Chinese Intelligence Agents Took Control of The Intercept’s Tip Line",
+      "excerpt": "An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.",
+      "link": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach",
+      "published": "2026-12-21T14:17:32+00:00",
+      "featured": false
+    },
+    {
+      "id": "834e95b52700",
+      "source": "ProPublica",
+      "headline": "We Compiled the Private School Regulations of Every State",
+      "excerpt": "The post We Compiled the Private School Regulations of Every State appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/private-school-state-regulations-database",
+      "published": "2026-12-21T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "92b13a7d24fd",
+      "source": "Rest of World",
+      "headline": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
+      "excerpt": "Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails.",
+      "link": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-12-21T11:00:00+00:00",
       "featured": false
     },
     {
@@ -47,48 +83,12 @@
       "featured": false
     },
     {
-      "id": "202cd2458a2f",
-      "source": "The Lever",
-      "headline": "You Love To See It: Labor Clause Is Coming To Town",
-      "excerpt": "Amazon workers deliver labor rights, a toy giant fails its saving throw, clean water scores a watershed win, and Google’s ultimatum backfires.",
-      "link": "https://www.levernews.com/you-love-to-see-it-labor-clause-is-coming-to-town/",
-      "published": "2026-12-19T13:51:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "0626fba356de",
-      "source": "404 Media",
-      "headline": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
-      "excerpt": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
-      "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
-      "published": "2026-12-19T12:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "5a1cd8f9c647",
-      "source": "OCCRP",
-      "headline": "Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom",
-      "excerpt": "Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.",
-      "link": "https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom",
-      "published": "2026-12-18T17:38:00+00:00",
-      "featured": false
-    },
-    {
       "id": "35d9adbebbc4",
       "source": "The Markup",
       "headline": "Dozens of data brokers broke California’s privacy law",
       "excerpt": "You told data brokers to delete your personal information. We found out which ones complied.",
       "link": "https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law",
       "published": "2026-12-17T13:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "3c18809cd73a",
-      "source": "Rest of World",
-      "headline": "This is how smaller nations can check the AI superpowers",
-      "excerpt": "An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.",
-      "link": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-12-17T11:00:00+00:00",
       "featured": false
     },
     {
@@ -110,12 +110,138 @@
       "featured": false
     },
     {
-      "id": "9bc2e84728de",
+      "id": "f69438145939",
       "source": "Al Jazeera",
-      "headline": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
-      "excerpt": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
-      "link": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
-      "published": "2026-12-21T10:24:48+00:00",
+      "headline": "US issues travel restrictions on four members of UK-based Palestine Action",
+      "excerpt": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+      "published": "2026-12-21T20:00:50+00:00",
+      "featured": false
+    },
+    {
+      "id": "0bf4e565193a",
+      "source": "OCCRP",
+      "headline": "Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan",
+      "excerpt": "Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had...",
+      "link": "https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan",
+      "published": "2026-12-21T14:15:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "2fd3da069885",
+      "source": "The Intercept",
+      "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
+      "excerpt": "An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth. The post U.S....",
+      "link": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/",
+      "published": "2026-12-21T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "f4b43c1c2b91",
+      "source": "ProPublica",
+      "headline": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
+      "excerpt": "The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
+      "published": "2026-12-21T10:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "a6acad1e48c0",
+      "source": "Dropsite News",
+      "headline": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
+      "excerpt": "War Brief: Episode 12",
+      "link": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
+      "published": "2026-12-20T17:05:35+00:00",
+      "featured": false
+    },
+    {
+      "id": "202cd2458a2f",
+      "source": "The Lever",
+      "headline": "You Love To See It: Labor Clause Is Coming To Town",
+      "excerpt": "Amazon workers deliver labor rights, a toy giant fails its saving throw, clean water scores a watershed win, and Google’s ultimatum backfires.",
+      "link": "https://www.levernews.com/you-love-to-see-it-labor-clause-is-coming-to-town/",
+      "published": "2026-12-19T13:51:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "0626fba356de",
+      "source": "404 Media",
+      "headline": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+      "excerpt": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
+      "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+      "published": "2026-12-19T12:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "d4833f00f45f",
+      "source": "More Perfect Union",
+      "headline": "Investigation: Uber's Secret Personalized Pricing Plan",
+      "excerpt": "Internal documents reveal how the company gives personalized discounts on the backs of other customers.",
+      "link": "https://substack.perfectunion.us/p/we-found-ubers-secret-plan-to-raise",
+      "published": "2026-12-18T13:31:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "a0d9d81e2c74",
+      "source": "The Markup",
+      "headline": "How we tested California's data deletion request tool to see how data brokers responded",
+      "excerpt": "CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.",
+      "link": "https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded",
+      "published": "2026-12-17T13:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "3c18809cd73a",
+      "source": "Rest of World",
+      "headline": "This is how smaller nations can check the AI superpowers",
+      "excerpt": "An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.",
+      "link": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published": "2026-12-17T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "0d4d6a7f8517",
+      "source": "ICIJ",
+      "headline": "EU states are shirking requirements to bolster access to beneficial ownership registries",
+      "excerpt": "The legal deadline for countries to give journalists and NGOs access to the data passed in July. Months later, most member states still haven’t complied.",
+      "link": "https://www.icij.org/news/2026/12/eu-states-are-shirking-requirements-to-bolster-access-to-beneficial-ownership-registries/",
+      "published": "2026-12-15T17:58:43+00:00",
+      "featured": false
+    },
+    {
+      "id": "6f3418b97687",
+      "source": "Bellingcat",
+      "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "excerpt": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee,...",
+      "link": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
+      "published": "2026-12-05T15:58:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "5ad3f5f4ec38",
+      "source": "Al Jazeera",
+      "headline": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "excerpt": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+      "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+      "published": "2026-12-21T19:35:52+00:00",
+      "featured": false
+    },
+    {
+      "id": "18068fdbc689",
+      "source": "OCCRP",
+      "headline": "Former Serbian PM Vučević Arrested in Anti-Corruption Sweep",
+      "excerpt": "Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax...",
+      "link": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep",
+      "published": "2026-12-21T14:13:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "6e2b1d870bb8",
+      "source": "The Intercept",
+      "headline": "Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote",
+      "excerpt": "After a vote on Matt Zandi’s nomination was withdrawn, Trump’s controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say if Women Could Be Fired for Abortions...",
+      "link": "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
+      "published": "2026-12-20T18:02:37+00:00",
       "featured": false
     },
     {
@@ -125,15 +251,6 @@
       "excerpt": "Jeffrey Epstein spent over a year ghost-writing messages from a female assistant to Sheikh Tamim bin Hamad Al Thani and paid her travel expenses, hoping to arrange a liaison.",
       "link": "https://www.dropsitenews.com/p/jeffrey-epstein-al-thani-qatar",
       "published": "2026-12-20T16:58:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "d641d7e70538",
-      "source": "The Intercept",
-      "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-      "excerpt": "A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic...",
-      "link": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
-      "published": "2026-12-20T16:11:46+00:00",
       "featured": false
     },
     {
@@ -164,39 +281,12 @@
       "featured": false
     },
     {
-      "id": "b84320332c11",
-      "source": "OCCRP",
-      "headline": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
-      "excerpt": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
-      "link": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
-      "published": "2026-12-18T15:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "d4833f00f45f",
+      "id": "76f660d1bdfc",
       "source": "More Perfect Union",
-      "headline": "Investigation: Uber's Secret Personalized Pricing Plan",
-      "excerpt": "Internal documents reveal how the company gives personalized discounts on the backs of other customers.",
-      "link": "https://substack.perfectunion.us/p/we-found-ubers-secret-plan-to-raise",
-      "published": "2026-12-18T13:31:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "a0d9d81e2c74",
-      "source": "The Markup",
-      "headline": "How we tested California's data deletion request tool to see how data brokers responded",
-      "excerpt": "CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.",
-      "link": "https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded",
-      "published": "2026-12-17T13:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "0d4d6a7f8517",
-      "source": "ICIJ",
-      "headline": "EU states are shirking requirements to bolster access to beneficial ownership registries",
-      "excerpt": "The legal deadline for countries to give journalists and NGOs access to the data passed in July. Months later, most member states still haven’t complied.",
-      "link": "https://www.icij.org/news/2026/12/eu-states-are-shirking-requirements-to-bolster-access-to-beneficial-ownership-registries/",
-      "published": "2026-12-15T17:58:43+00:00",
+      "headline": "How The Uber Model Is Coming For Every Job In America",
+      "excerpt": "Why did a billion dollar nursing company want to silence our work?",
+      "link": "https://substack.perfectunion.us/p/how-the-uber-model-is-coming-for",
+      "published": "2026-12-17T17:06:56+00:00",
       "featured": false
     },
     {
@@ -209,30 +299,39 @@
       "featured": false
     },
     {
-      "id": "6f3418b97687",
+      "id": "8d673cdd2c81",
+      "source": "ICIJ",
+      "headline": "International watchdog warns of major gap in US fight against money laundering",
+      "excerpt": "The Financial Action Task Force knocked Trump admin exemptions to the Corporate Transparency Act — changes now being challenged in court.",
+      "link": "https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/",
+      "published": "2026-12-10T19:27:43+00:00",
+      "featured": false
+    },
+    {
+      "id": "964f69f75b96",
       "source": "Bellingcat",
-      "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-      "excerpt": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee,...",
-      "link": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
-      "published": "2026-12-05T15:58:33+00:00",
+      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "excerpt": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be...",
+      "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+      "published": "2026-12-01T09:13:09+00:00",
       "featured": false
     },
     {
-      "id": "0107b59a0597",
+      "id": "b66a96a31d17",
       "source": "Al Jazeera",
-      "headline": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
-      "excerpt": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
-      "link": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
-      "published": "2026-12-21T10:14:05+00:00",
+      "headline": "Will Benjamin Netanyahu be able to make a comeback?",
+      "excerpt": "Israel’s former prime minister calls on supporters to demonstrate.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+      "published": "2026-12-21T18:41:17+00:00",
       "featured": false
     },
     {
-      "id": "474bb8ddabdd",
+      "id": "d641d7e70538",
       "source": "The Intercept",
-      "headline": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
-      "excerpt": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I’m incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being...",
-      "link": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
-      "published": "2026-12-20T11:00:00+00:00",
+      "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
+      "excerpt": "A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic...",
+      "link": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
+      "published": "2026-12-20T16:11:46+00:00",
       "featured": false
     },
     {
@@ -263,12 +362,12 @@
       "featured": false
     },
     {
-      "id": "6b1f8074eec1",
+      "id": "5a1cd8f9c647",
       "source": "OCCRP",
-      "headline": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
-      "excerpt": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related...",
-      "link": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
-      "published": "2026-12-18T14:46:00+00:00",
+      "headline": "Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom",
+      "excerpt": "Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.",
+      "link": "https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom",
+      "published": "2026-12-18T17:38:00+00:00",
       "featured": false
     },
     {
@@ -281,21 +380,12 @@
       "featured": false
     },
     {
-      "id": "76f660d1bdfc",
+      "id": "add3dda5da6a",
       "source": "More Perfect Union",
-      "headline": "How The Uber Model Is Coming For Every Job In America",
-      "excerpt": "Why did a billion dollar nursing company want to silence our work?",
-      "link": "https://substack.perfectunion.us/p/how-the-uber-model-is-coming-for",
-      "published": "2026-12-17T17:06:56+00:00",
-      "featured": false
-    },
-    {
-      "id": "8d673cdd2c81",
-      "source": "ICIJ",
-      "headline": "International watchdog warns of major gap in US fight against money laundering",
-      "excerpt": "The Financial Action Task Force knocked Trump admin exemptions to the Corporate Transparency Act — changes now being challenged in court.",
-      "link": "https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/",
-      "published": "2026-12-10T19:27:43+00:00",
+      "headline": "How A New Class Of Investing Apps Could Take Everything From You",
+      "excerpt": "Day trading apps are “democratizing” finance, while working people lose everything.",
+      "link": "https://substack.perfectunion.us/p/how-a-new-class-of-investing-apps",
+      "published": "2026-12-16T13:34:05+00:00",
       "featured": false
     },
     {
@@ -308,30 +398,39 @@
       "featured": false
     },
     {
-      "id": "964f69f75b96",
+      "id": "82ad064e75a2",
+      "source": "ICIJ",
+      "headline": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+      "excerpt": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
+      "link": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "published": "2026-12-08T00:03:29+00:00",
+      "featured": false
+    },
+    {
+      "id": "5b2ddfb37f08",
       "source": "Bellingcat",
-      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
-      "excerpt": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be...",
-      "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
-      "published": "2026-12-01T09:13:09+00:00",
+      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+      "excerpt": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously...",
+      "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
+      "published": "2026-11-28T15:04:21+00:00",
       "featured": false
     },
     {
-      "id": "2e344a4e2500",
+      "id": "0231cf20f03a",
       "source": "Al Jazeera",
-      "headline": "Road crash in UAE’s Sharjah kills 12",
-      "excerpt": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
-      "published": "2026-12-21T10:11:01+00:00",
+      "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "excerpt": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+      "published": "2026-12-21T18:26:21+00:00",
       "featured": false
     },
     {
-      "id": "6de5e662398b",
+      "id": "474bb8ddabdd",
       "source": "The Intercept",
-      "headline": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
-      "excerpt": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The...",
-      "link": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
-      "published": "2026-12-19T16:47:22+00:00",
+      "headline": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
+      "excerpt": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I’m incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being...",
+      "link": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
+      "published": "2026-12-20T11:00:00+00:00",
       "featured": false
     },
     {
@@ -344,21 +443,21 @@
       "featured": false
     },
     {
+      "id": "b84320332c11",
+      "source": "OCCRP",
+      "headline": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
+      "excerpt": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
+      "link": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
+      "published": "2026-12-18T15:30:00+00:00",
+      "featured": false
+    },
+    {
       "id": "74e0af2451c0",
       "source": "404 Media",
       "headline": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
       "excerpt": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
       "link": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
       "published": "2026-12-18T14:41:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "96963c766f35",
-      "source": "OCCRP",
-      "headline": "These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit",
-      "excerpt": "Two Russian bomber pilots have become popular online influencers, posting videos from their bombing runs and even selling merchandise. But despite taking care to hide their real identities, they left some clues —...",
-      "link": "https://www.occrp.org/en/investigation/these-russian-pilots-bomb-ukraine-and-post-selfies-from-the-cockpit",
-      "published": "2026-12-18T12:46:00+00:00",
       "featured": false
     },
     {
@@ -380,21 +479,12 @@
       "featured": false
     },
     {
-      "id": "add3dda5da6a",
+      "id": "e252fdb5a801",
       "source": "More Perfect Union",
-      "headline": "How A New Class Of Investing Apps Could Take Everything From You",
-      "excerpt": "Day trading apps are “democratizing” finance, while working people lose everything.",
-      "link": "https://substack.perfectunion.us/p/how-a-new-class-of-investing-apps",
-      "published": "2026-12-16T13:34:05+00:00",
-      "featured": false
-    },
-    {
-      "id": "82ad064e75a2",
-      "source": "ICIJ",
-      "headline": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-      "excerpt": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
-      "link": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-      "published": "2026-12-08T00:03:29+00:00",
+      "headline": "Larry Ellison Wanted To Remake Veteran Healthcare. Veterans Are Dying.",
+      "excerpt": "Whistleblowers are exposing Oracle’s $27 billion contract that has led to the deaths of at least six veterans.",
+      "link": "https://substack.perfectunion.us/p/larry-ellison-wanted-to-remake-veteran",
+      "published": "2026-12-08T19:42:28+00:00",
       "featured": false
     },
     {
@@ -407,30 +497,30 @@
       "featured": false
     },
     {
-      "id": "5b2ddfb37f08",
-      "source": "Bellingcat",
-      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-      "excerpt": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously...",
-      "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
-      "published": "2026-11-28T15:04:21+00:00",
+      "id": "3fba7a52d9ab",
+      "source": "ICIJ",
+      "headline": "Bahamas bank chair helped Kuwaiti official hide $31.5M in bribes, UK civil court finds",
+      "excerpt": "A previously unreported judgment includes a critical assessment of Deltec Bank Chair Jean Chalopin, a French entrepreneur who was called as a witness in the civil suit.",
+      "link": "https://www.icij.org/news/2026/12/bahamas-bank-chair-helped-kuwaiti-official-hide-31-5m-in-bribes-uk-civil-court-finds/",
+      "published": "2026-12-02T16:36:53+00:00",
       "featured": false
     },
     {
-      "id": "092d7f7349c9",
+      "id": "33114252f385",
       "source": "Al Jazeera",
-      "headline": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-      "excerpt": "This is a breaking news story.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-      "published": "2026-12-21T10:09:12+00:00",
+      "headline": "Sudan gold mine collapse kills at least 30 people",
+      "excerpt": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+      "published": "2026-12-21T17:32:06+00:00",
       "featured": false
     },
     {
-      "id": "2a8d74e7eb29",
+      "id": "6de5e662398b",
       "source": "The Intercept",
-      "headline": "From AI to Imperial Decline, Infrastructure Tells the Story",
-      "excerpt": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
-      "published": "2026-12-19T11:00:00+00:00",
+      "headline": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
+      "excerpt": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The...",
+      "link": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
+      "published": "2026-12-19T16:47:22+00:00",
       "featured": false
     },
     {
@@ -443,102 +533,12 @@
       "featured": false
     },
     {
-      "id": "dffc38636a0d",
-      "source": "ProPublica",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "excerpt": "The post Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/dan-patrick-texas-higher-education",
-      "published": "2026-12-18T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "d692b6c73a7f",
+      "id": "6b1f8074eec1",
       "source": "OCCRP",
-      "headline": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
-      "excerpt": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
-      "link": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
-      "published": "2026-12-18T09:16:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "2af21ff02c04",
-      "source": "The Lever",
-      "headline": "Wall Street’s Special Tax Break Is Bigger Than We Thought",
-      "excerpt": "The carried interest loophole will cost taxpayers $200 billion over the next decade if not closed.",
-      "link": "https://www.levernews.com/wall-streets-special-tax-break-is-bigger-than-we-thought/",
-      "published": "2026-12-17T18:00:39+00:00",
-      "featured": false
-    },
-    {
-      "id": "f2775d45a9e2",
-      "source": "404 Media",
-      "headline": "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.",
-      "excerpt": "For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.",
-      "link": "https://www.404media.co/christmas-story-astronomical-objects-study/",
-      "published": "2026-12-17T17:58:48+00:00",
-      "featured": false
-    },
-    {
-      "id": "e252fdb5a801",
-      "source": "More Perfect Union",
-      "headline": "Larry Ellison Wanted To Remake Veteran Healthcare. Veterans Are Dying.",
-      "excerpt": "Whistleblowers are exposing Oracle’s $27 billion contract that has led to the deaths of at least six veterans.",
-      "link": "https://substack.perfectunion.us/p/larry-ellison-wanted-to-remake-veteran",
-      "published": "2026-12-08T19:42:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "97d3a14d1b08",
-      "source": "Rest of World",
-      "headline": "If Character.AI is sold, who protects the private chats of its global users?",
-      "excerpt": "Companion chatbot maker Character.AI will transfer the data and accounts of tens of millions of global users to a company backed by an investment firm.",
-      "link": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published": "2026-12-04T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "3fba7a52d9ab",
-      "source": "ICIJ",
-      "headline": "Bahamas bank chair helped Kuwaiti official hide $31.5M in bribes, UK civil court finds",
-      "excerpt": "A previously unreported judgment includes a critical assessment of Deltec Bank Chair Jean Chalopin, a French entrepreneur who was called as a witness in the civil suit.",
-      "link": "https://www.icij.org/news/2026/12/bahamas-bank-chair-helped-kuwaiti-official-hide-31-5m-in-bribes-uk-civil-court-finds/",
-      "published": "2026-12-02T16:36:53+00:00",
-      "featured": false
-    },
-    {
-      "id": "8c41755982a7",
-      "source": "Al Jazeera",
-      "headline": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-      "excerpt": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-      "published": "2026-12-21T09:47:43+00:00",
-      "featured": false
-    },
-    {
-      "id": "01d9254c3b15",
-      "source": "The Intercept",
-      "headline": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
-      "excerpt": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to...",
-      "link": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
-      "published": "2026-12-18T19:39:46+00:00",
-      "featured": false
-    },
-    {
-      "id": "7674155b8f52",
-      "source": "Dropsite News",
-      "headline": "Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three",
-      "excerpt": "Drop Site Daily: December 18, 2026",
-      "link": "https://www.dropsitenews.com/p/newborn-freezes-gaza-congress-trump-epstein-caribbean-strike",
-      "published": "2026-12-18T15:35:19+00:00",
-      "featured": false
-    },
-    {
-      "id": "06f97ef6fdcd",
-      "source": "ProPublica",
-      "headline": "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
-      "excerpt": "The post Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
-      "published": "2026-12-18T10:30:00+00:00",
+      "headline": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
+      "excerpt": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related...",
+      "link": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
+      "published": "2026-12-18T14:46:00+00:00",
       "featured": false
     }
   ]
