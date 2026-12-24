@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-24T01:29:07.322030+00:00",
+  "generated_at": "2026-12-24T10:25:06.975098+00:00",
   "articles": [
     {
-      "id": "d15e94afcbd2",
+      "id": "b05613a2b5f9",
+      "source": "ProPublica",
+      "headline": "The Most Read ProPublica Stories of 2026",
+      "excerpt": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+      "published": "2026-12-24T10:00:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "80c4b4667bfe",
+      "source": "The Intercept",
+      "headline": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+      "excerpt": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret...",
+      "link": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "f1fcc20265ba",
       "source": "Al Jazeera",
-      "headline": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "excerpt": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-      "published": "2026-12-24T01:12:41+00:00",
+      "headline": "Holiday travellers face delays as storms sweep across US",
+      "excerpt": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+      "published": "2026-12-24T09:59:33+00:00",
       "featured": true
     },
     {
@@ -17,16 +35,7 @@
       "excerpt": "As Gov.-elect Gina Hinojosa prepares to take office, outgoing Gov. Greg Abbott and other Texas officials are rushing through semiconductor tax breaks, SpaceX land deals, and fossil fuel projects.",
       "link": "https://www.levernews.com/texas-conservatives-race-to-greenlight-big-tech-and-big-oil-before-democrats-take-over/",
       "published": "2026-12-23T22:01:57+00:00",
-      "featured": true
-    },
-    {
-      "id": "71a0fe6fc924",
-      "source": "The Intercept",
-      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "excerpt": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
-      "published": "2026-12-23T19:31:04+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "7be00661ab33",
@@ -35,15 +44,6 @@
       "excerpt": "An internal USAID report recommending funding for “democracy assistance” justified omitting Pakistan by citing anti-America sentiment among the Pakistani public and Imran Khan’s party.",
       "link": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
       "published": "2026-12-23T19:08:02+00:00",
-      "featured": false
-    },
-    {
-      "id": "68b6b4089906",
-      "source": "ProPublica",
-      "headline": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
-      "excerpt": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
-      "published": "2026-12-23T17:30:00+00:00",
       "featured": false
     },
     {
@@ -110,21 +110,30 @@
       "featured": false
     },
     {
-      "id": "341a9ba8ee67",
+      "id": "bcaa123af59b",
       "source": "Al Jazeera",
-      "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
-      "excerpt": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-      "published": "2026-12-24T00:40:39+00:00",
+      "headline": "Death toll from Nepal flood disaster rises to 4,568",
+      "excerpt": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "published": "2026-12-24T08:57:40+00:00",
       "featured": false
     },
     {
-      "id": "d927dfcffd79",
+      "id": "71a0fe6fc924",
       "source": "The Intercept",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "excerpt": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD...",
-      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
-      "published": "2026-12-23T15:57:06+00:00",
+      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+      "excerpt": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+      "published": "2026-12-23T19:31:04+00:00",
+      "featured": false
+    },
+    {
+      "id": "68b6b4089906",
+      "source": "ProPublica",
+      "headline": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+      "excerpt": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
+      "published": "2026-12-23T17:30:00+00:00",
       "featured": false
     },
     {
@@ -143,15 +152,6 @@
       "excerpt": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project.",
       "link": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
       "published": "2026-12-23T14:41:02+00:00",
-      "featured": false
-    },
-    {
-      "id": "f4a5bea5ee8c",
-      "source": "ProPublica",
-      "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
-      "excerpt": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
-      "published": "2026-12-23T10:00:00+00:00",
       "featured": false
     },
     {
@@ -218,12 +218,21 @@
       "featured": false
     },
     {
-      "id": "b851bbaa2a37",
+      "id": "e5bef8caa3c8",
       "source": "Al Jazeera",
-      "headline": "US and China extend trade truce by 6 months, Trump administration says",
-      "excerpt": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "published": "2026-12-24T00:30:20+00:00",
+      "headline": "Suicide attack kills several at funeral in Pakistan",
+      "excerpt": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "published": "2026-12-24T08:46:50+00:00",
+      "featured": false
+    },
+    {
+      "id": "d927dfcffd79",
+      "source": "The Intercept",
+      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "excerpt": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD...",
+      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "published": "2026-12-23T15:57:06+00:00",
       "featured": false
     },
     {
@@ -236,21 +245,12 @@
       "featured": false
     },
     {
-      "id": "200359e96aa7",
-      "source": "The Intercept",
-      "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
-      "excerpt": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s...",
-      "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
-      "published": "2026-12-23T12:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f8cdaf774a16",
+      "id": "f4a5bea5ee8c",
       "source": "ProPublica",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "excerpt": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
-      "published": "2026-12-22T21:55:00+00:00",
+      "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "excerpt": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+      "published": "2026-12-23T10:00:00+00:00",
       "featured": false
     },
     {
@@ -317,30 +317,30 @@
       "featured": false
     },
     {
-      "id": "5f8cf9bce19d",
+      "id": "a2f306590831",
       "source": "Al Jazeera",
-      "headline": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-      "excerpt": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-      "published": "2026-12-24T00:01:20+00:00",
+      "headline": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+      "excerpt": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "published": "2026-12-24T08:25:13+00:00",
       "featured": false
     },
     {
-      "id": "099dcb13fe73",
+      "id": "200359e96aa7",
       "source": "The Intercept",
-      "headline": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-      "excerpt": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first...",
-      "link": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
-      "published": "2026-12-22T21:22:24+00:00",
+      "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+      "excerpt": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s...",
+      "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
+      "published": "2026-12-23T12:00:00+00:00",
       "featured": false
     },
     {
-      "id": "291a649393a3",
+      "id": "f8cdaf774a16",
       "source": "ProPublica",
-      "headline": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
-      "excerpt": "The post 2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/2026-newsroom-diversity-inclusion-report",
-      "published": "2026-12-22T19:00:00+00:00",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "excerpt": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "published": "2026-12-22T21:55:00+00:00",
       "featured": false
     },
     {
@@ -416,21 +416,30 @@
       "featured": false
     },
     {
-      "id": "8432b03c8189",
+      "id": "60316449c55b",
       "source": "Al Jazeera",
-      "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "excerpt": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "published": "2026-12-24T00:00:00+00:00",
+      "headline": "Church vandalised ahead of Christmas in Syria",
+      "excerpt": "Church vandalised ahead of Christmas in Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "published": "2026-12-24T08:22:59+00:00",
       "featured": false
     },
     {
-      "id": "4cf38ec6a7ea",
+      "id": "099dcb13fe73",
+      "source": "The Intercept",
+      "headline": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+      "excerpt": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first...",
+      "link": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
+      "published": "2026-12-22T21:22:24+00:00",
+      "featured": false
+    },
+    {
+      "id": "291a649393a3",
       "source": "ProPublica",
-      "headline": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
-      "excerpt": "The post Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/illegal-trash-dumping-adobe-mountain-vandalism-charges",
-      "published": "2026-12-22T18:00:00+00:00",
+      "headline": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
+      "excerpt": "The post 2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/2026-newsroom-diversity-inclusion-report",
+      "published": "2026-12-22T19:00:00+00:00",
       "featured": false
     },
     {
@@ -440,15 +449,6 @@
       "excerpt": "A group of former officials who fled Ukraine - many amid criminal cases and sanctions - unveiled a manifesto calling on Kyiv to abandon European Union membership and halt military mobilization.",
       "link": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands",
       "published": "2026-12-22T16:33:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "9be079a030c3",
-      "source": "The Intercept",
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "excerpt": "More than 70 percent of combat-deployed sailors on one aircraft carrier suffered depression, anxiety, or PTSD, a previously unreported study reveals. The post Sailors Suffer Amid Navy Mental Health Crisis appeared first...",
-      "link": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/",
-      "published": "2026-12-22T10:00:00+00:00",
       "featured": false
     },
     {
@@ -506,21 +506,21 @@
       "featured": false
     },
     {
-      "id": "010692455c46",
+      "id": "dc2a27544de2",
       "source": "Al Jazeera",
-      "headline": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "excerpt": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "published": "2026-12-23T23:37:15+00:00",
+      "headline": "South Korean students protest against chief justice’s impeachment",
+      "excerpt": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+      "published": "2026-12-24T08:07:24+00:00",
       "featured": false
     },
     {
-      "id": "588005aceb4d",
+      "id": "4cf38ec6a7ea",
       "source": "ProPublica",
-      "headline": "Congress Passes Funding to Help Protect Against SNAP Theft",
-      "excerpt": "The post Congress Passes Funding to Help Protect Against SNAP Theft appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
-      "published": "2026-12-22T17:45:00+00:00",
+      "headline": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
+      "excerpt": "The post Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/illegal-trash-dumping-adobe-mountain-vandalism-charges",
+      "published": "2026-12-22T18:00:00+00:00",
       "featured": false
     },
     {
@@ -533,12 +533,12 @@
       "featured": false
     },
     {
-      "id": "d04946dd1aca",
+      "id": "9be079a030c3",
       "source": "The Intercept",
-      "headline": "An Update on The Intercept’s Secure Tipline",
-      "excerpt": "The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/",
-      "published": "2026-12-21T19:33:01+00:00",
+      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
+      "excerpt": "More than 70 percent of combat-deployed sailors on one aircraft carrier suffered depression, anxiety, or PTSD, a previously unreported study reveals. The post Sailors Suffer Amid Navy Mental Health Crisis appeared first...",
+      "link": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/",
+      "published": "2026-12-22T10:00:00+00:00",
       "featured": false
     }
   ]
