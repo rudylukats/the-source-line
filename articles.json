@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-23T18:59:54.022358+00:00",
+  "generated_at": "2026-12-24T01:29:07.322030+00:00",
   "articles": [
     {
-      "id": "ee0a3a895ba7",
+      "id": "d15e94afcbd2",
       "source": "Al Jazeera",
-      "headline": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "excerpt": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "published": "2026-12-23T18:39:31+00:00",
+      "headline": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "excerpt": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "published": "2026-12-24T01:12:41+00:00",
       "featured": true
+    },
+    {
+      "id": "8dfbd130e935",
+      "source": "The Lever",
+      "headline": "Texas Conservatives Race To Greenlight Big Tech And Big Oil Before Democrats Take Over",
+      "excerpt": "As Gov.-elect Gina Hinojosa prepares to take office, outgoing Gov. Greg Abbott and other Texas officials are rushing through semiconductor tax breaks, SpaceX land deals, and fossil fuel projects.",
+      "link": "https://www.levernews.com/texas-conservatives-race-to-greenlight-big-tech-and-big-oil-before-democrats-take-over/",
+      "published": "2026-12-23T22:01:57+00:00",
+      "featured": true
+    },
+    {
+      "id": "71a0fe6fc924",
+      "source": "The Intercept",
+      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+      "excerpt": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+      "published": "2026-12-23T19:31:04+00:00",
+      "featured": true
+    },
+    {
+      "id": "7be00661ab33",
+      "source": "Dropsite News",
+      "headline": "What the “USAID Files” Say About Imran Khan and Pakistan’s Military",
+      "excerpt": "An internal USAID report recommending funding for “democracy assistance” justified omitting Pakistan by citing anti-America sentiment among the Pakistani public and Imran Khan’s party.",
+      "link": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
+      "published": "2026-12-23T19:08:02+00:00",
+      "featured": false
     },
     {
       "id": "68b6b4089906",
@@ -17,7 +44,7 @@
       "excerpt": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica.",
       "link": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
       "published": "2026-12-23T17:30:00+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "98b669a9471e",
@@ -26,15 +53,6 @@
       "excerpt": "A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the...",
       "link": "https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts",
       "published": "2026-12-23T16:11:00+00:00",
-      "featured": true
-    },
-    {
-      "id": "d927dfcffd79",
-      "source": "The Intercept",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "excerpt": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD...",
-      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
-      "published": "2026-12-23T15:57:06+00:00",
       "featured": false
     },
     {
@@ -74,24 +92,6 @@
       "featured": false
     },
     {
-      "id": "04f9b2d7b142",
-      "source": "The Lever",
-      "headline": "Abundance Turns Right — With Billionaire Backing",
-      "excerpt": "At the latest Abundance Conference, Democratic-aligned policy wonks preached deregulation, courted Republicans, and sidestepped how their agenda could benefit the billionaires funding their movement.",
-      "link": "https://www.levernews.com/abundance-turns-right-with-billionaire-backing/",
-      "published": "2026-12-21T22:55:59+00:00",
-      "featured": false
-    },
-    {
-      "id": "cf0175d1f140",
-      "source": "Dropsite News",
-      "headline": "Chinese Intelligence Agents Took Control of The Intercept’s Tip Line",
-      "excerpt": "An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.",
-      "link": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach",
-      "published": "2026-12-21T14:17:32+00:00",
-      "featured": false
-    },
-    {
       "id": "35d9adbebbc4",
       "source": "The Markup",
       "headline": "Dozens of data brokers broke California’s privacy law",
@@ -110,12 +110,21 @@
       "featured": false
     },
     {
-      "id": "21fe4a110e02",
+      "id": "341a9ba8ee67",
       "source": "Al Jazeera",
-      "headline": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "excerpt": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-      "published": "2026-12-23T18:27:32+00:00",
+      "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "excerpt": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "published": "2026-12-24T00:40:39+00:00",
+      "featured": false
+    },
+    {
+      "id": "d927dfcffd79",
+      "source": "The Intercept",
+      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "excerpt": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD...",
+      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "published": "2026-12-23T15:57:06+00:00",
       "featured": false
     },
     {
@@ -137,15 +146,6 @@
       "featured": false
     },
     {
-      "id": "200359e96aa7",
-      "source": "The Intercept",
-      "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
-      "excerpt": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s...",
-      "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
-      "published": "2026-12-23T12:00:00+00:00",
-      "featured": false
-    },
-    {
       "id": "f4a5bea5ee8c",
       "source": "ProPublica",
       "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
@@ -155,12 +155,21 @@
       "featured": false
     },
     {
-      "id": "83df03fbb0a6",
+      "id": "04f9b2d7b142",
       "source": "The Lever",
-      "headline": "The Hardship Economy Is Not Making Us Stronger",
-      "excerpt": "The difficulty is not making us great.",
-      "link": "https://www.levernews.com/the-hardship-economy-is-not-making-us-stronger/",
-      "published": "2026-12-21T18:10:20+00:00",
+      "headline": "Abundance Turns Right — With Billionaire Backing",
+      "excerpt": "At the latest Abundance Conference, Democratic-aligned policy wonks preached deregulation, courted Republicans, and sidestepped how their agenda could benefit the billionaires funding their movement.",
+      "link": "https://www.levernews.com/abundance-turns-right-with-billionaire-backing/",
+      "published": "2026-12-21T22:55:59+00:00",
+      "featured": false
+    },
+    {
+      "id": "cf0175d1f140",
+      "source": "Dropsite News",
+      "headline": "Chinese Intelligence Agents Took Control of The Intercept’s Tip Line",
+      "excerpt": "An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.",
+      "link": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach",
+      "published": "2026-12-21T14:17:32+00:00",
       "featured": false
     },
     {
@@ -170,15 +179,6 @@
       "excerpt": "Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails.",
       "link": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "published": "2026-12-21T11:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "a6acad1e48c0",
-      "source": "Dropsite News",
-      "headline": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
-      "excerpt": "War Brief: Episode 12",
-      "link": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
-      "published": "2026-12-20T17:05:35+00:00",
       "featured": false
     },
     {
@@ -218,12 +218,12 @@
       "featured": false
     },
     {
-      "id": "36b035c2513f",
+      "id": "b851bbaa2a37",
       "source": "Al Jazeera",
-      "headline": "Argentina approves tax breaks to attract AI data centre investment",
-      "excerpt": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
-      "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "published": "2026-12-23T17:36:55+00:00",
+      "headline": "US and China extend trade truce by 6 months, Trump administration says",
+      "excerpt": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "published": "2026-12-24T00:30:20+00:00",
       "featured": false
     },
     {
@@ -236,21 +236,21 @@
       "featured": false
     },
     {
+      "id": "200359e96aa7",
+      "source": "The Intercept",
+      "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+      "excerpt": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s...",
+      "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
+      "published": "2026-12-23T12:00:00+00:00",
+      "featured": false
+    },
+    {
       "id": "f8cdaf774a16",
       "source": "ProPublica",
       "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
       "excerpt": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica.",
       "link": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
       "published": "2026-12-22T21:55:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "099dcb13fe73",
-      "source": "The Intercept",
-      "headline": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-      "excerpt": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first...",
-      "link": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
-      "published": "2026-12-22T21:22:24+00:00",
       "featured": false
     },
     {
@@ -263,21 +263,21 @@
       "featured": false
     },
     {
-      "id": "1652ceaee318",
-      "source": "Dropsite News",
-      "headline": "“Step by Step”: How Jeffrey Epstein Tried to Lure Qatar’s Emir to His Private Island",
-      "excerpt": "Jeffrey Epstein spent over a year ghost-writing messages from a female assistant to Sheikh Tamim bin Hamad Al Thani and paid her travel expenses, hoping to arrange a liaison.",
-      "link": "https://www.dropsitenews.com/p/jeffrey-epstein-al-thani-qatar",
-      "published": "2026-12-20T16:58:01+00:00",
+      "id": "83df03fbb0a6",
+      "source": "The Lever",
+      "headline": "The Hardship Economy Is Not Making Us Stronger",
+      "excerpt": "The difficulty is not making us great.",
+      "link": "https://www.levernews.com/the-hardship-economy-is-not-making-us-stronger/",
+      "published": "2026-12-21T18:10:20+00:00",
       "featured": false
     },
     {
-      "id": "202cd2458a2f",
-      "source": "The Lever",
-      "headline": "You Love To See It: Labor Clause Is Coming To Town",
-      "excerpt": "Amazon workers deliver labor rights, a toy giant fails its saving throw, clean water scores a watershed win, and Google’s ultimatum backfires.",
-      "link": "https://www.levernews.com/you-love-to-see-it-labor-clause-is-coming-to-town/",
-      "published": "2026-12-19T13:51:00+00:00",
+      "id": "a6acad1e48c0",
+      "source": "Dropsite News",
+      "headline": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
+      "excerpt": "War Brief: Episode 12",
+      "link": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
+      "published": "2026-12-20T17:05:35+00:00",
       "featured": false
     },
     {
@@ -317,12 +317,21 @@
       "featured": false
     },
     {
-      "id": "13ac37f5a915",
+      "id": "5f8cf9bce19d",
       "source": "Al Jazeera",
-      "headline": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "excerpt": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-      "published": "2026-12-23T17:00:00+00:00",
+      "headline": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "excerpt": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "published": "2026-12-24T00:01:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "099dcb13fe73",
+      "source": "The Intercept",
+      "headline": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+      "excerpt": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first...",
+      "link": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
+      "published": "2026-12-22T21:22:24+00:00",
       "featured": false
     },
     {
@@ -353,30 +362,21 @@
       "featured": false
     },
     {
-      "id": "9be079a030c3",
-      "source": "The Intercept",
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "excerpt": "More than 70 percent of combat-deployed sailors on one aircraft carrier suffered depression, anxiety, or PTSD, a previously unreported study reveals. The post Sailors Suffer Amid Navy Mental Health Crisis appeared first...",
-      "link": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/",
-      "published": "2026-12-22T10:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "a08031fbe84a",
+      "id": "1652ceaee318",
       "source": "Dropsite News",
-      "headline": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
-      "excerpt": "Drop Site Latin America: December 19, 2026",
-      "link": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
-      "published": "2026-12-19T14:02:11+00:00",
+      "headline": "“Step by Step”: How Jeffrey Epstein Tried to Lure Qatar’s Emir to His Private Island",
+      "excerpt": "Jeffrey Epstein spent over a year ghost-writing messages from a female assistant to Sheikh Tamim bin Hamad Al Thani and paid her travel expenses, hoping to arrange a liaison.",
+      "link": "https://www.dropsitenews.com/p/jeffrey-epstein-al-thani-qatar",
+      "published": "2026-12-20T16:58:01+00:00",
       "featured": false
     },
     {
-      "id": "69cc57251bb6",
+      "id": "202cd2458a2f",
       "source": "The Lever",
-      "headline": "Senator Chris Van Hollen On 2028",
-      "excerpt": "David Sirota gets Senator Van Hollen’s thoughts on the upcoming 2028 Democratic primary.",
-      "link": "https://www.levernews.com/sen-chris-van-hollen-on-2028/",
-      "published": "2026-12-19T02:57:23+00:00",
+      "headline": "You Love To See It: Labor Clause Is Coming To Town",
+      "excerpt": "Amazon workers deliver labor rights, a toy giant fails its saving throw, clean water scores a watershed win, and Google’s ultimatum backfires.",
+      "link": "https://www.levernews.com/you-love-to-see-it-labor-clause-is-coming-to-town/",
+      "published": "2026-12-19T13:51:00+00:00",
       "featured": false
     },
     {
@@ -416,12 +416,12 @@
       "featured": false
     },
     {
-      "id": "9e0f807bdf7c",
+      "id": "8432b03c8189",
       "source": "Al Jazeera",
-      "headline": "People in Lebanon adapt to protests and road closures",
-      "excerpt": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "published": "2026-12-23T16:38:11+00:00",
+      "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "excerpt": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "published": "2026-12-24T00:00:00+00:00",
       "featured": false
     },
     {
@@ -443,12 +443,12 @@
       "featured": false
     },
     {
-      "id": "d04946dd1aca",
+      "id": "9be079a030c3",
       "source": "The Intercept",
-      "headline": "An Update on The Intercept’s Secure Tipline",
-      "excerpt": "The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/",
-      "published": "2026-12-21T19:33:01+00:00",
+      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
+      "excerpt": "More than 70 percent of combat-deployed sailors on one aircraft carrier suffered depression, anxiety, or PTSD, a previously unreported study reveals. The post Sailors Suffer Amid Navy Mental Health Crisis appeared first...",
+      "link": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/",
+      "published": "2026-12-22T10:00:00+00:00",
       "featured": false
     },
     {
@@ -461,21 +461,21 @@
       "featured": false
     },
     {
-      "id": "92f67fbf0e61",
+      "id": "a08031fbe84a",
       "source": "Dropsite News",
-      "headline": "No, Ro Khanna Is Not Trading Stocks in Congress",
-      "excerpt": "Khanna’s father-in-law, who funds a trust for Khanna’s wife and children, confirmed the two keep their finances separate.",
-      "link": "https://www.dropsitenews.com/p/ro-khanna-stock-trades-father-in-law",
-      "published": "2026-12-18T23:25:58+00:00",
+      "headline": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
+      "excerpt": "Drop Site Latin America: December 19, 2026",
+      "link": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
+      "published": "2026-12-19T14:02:11+00:00",
       "featured": false
     },
     {
-      "id": "818e7b47f0c1",
+      "id": "69cc57251bb6",
       "source": "The Lever",
-      "headline": "FAA Still Doesn’t Have Enough Storm Watchers, Watchdog Warns",
-      "excerpt": "Ahead of the holiday travel rush, a new report raises concerns about the agency’s ability to respond to severe weather events.",
-      "link": "https://www.levernews.com/faa-still-doesnt-have-enough-storm-watchers-watchdog-warns/",
-      "published": "2026-12-17T23:53:17+00:00",
+      "headline": "Senator Chris Van Hollen On 2028",
+      "excerpt": "David Sirota gets Senator Van Hollen’s thoughts on the upcoming 2028 Democratic primary.",
+      "link": "https://www.levernews.com/sen-chris-van-hollen-on-2028/",
+      "published": "2026-12-19T02:57:23+00:00",
       "featured": false
     },
     {
@@ -506,12 +506,12 @@
       "featured": false
     },
     {
-      "id": "7d7aef8b871a",
+      "id": "010692455c46",
       "source": "Al Jazeera",
-      "headline": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "excerpt": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "published": "2026-12-23T16:34:23+00:00",
+      "headline": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "excerpt": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+      "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "published": "2026-12-23T23:37:15+00:00",
       "featured": false
     },
     {
@@ -533,12 +533,12 @@
       "featured": false
     },
     {
-      "id": "2fd3da069885",
+      "id": "d04946dd1aca",
       "source": "The Intercept",
-      "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "excerpt": "An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth. The post U.S....",
-      "link": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/",
-      "published": "2026-12-21T11:00:00+00:00",
+      "headline": "An Update on The Intercept’s Secure Tipline",
+      "excerpt": "The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/",
+      "published": "2026-12-21T19:33:01+00:00",
       "featured": false
     }
   ]
