@@ -1,14 +1,41 @@
 {
-  "generated_at": "2026-12-24T18:44:58.687819+00:00",
+  "generated_at": "2026-12-25T01:20:39.134114+00:00",
   "articles": [
     {
-      "id": "b36e78c4ec73",
+      "id": "fdd3877f16e2",
       "source": "Al Jazeera",
-      "headline": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "excerpt": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "published": "2026-12-24T18:01:52+00:00",
+      "headline": "A Christmas message from the International Space Station",
+      "excerpt": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "published": "2026-12-25T00:36:09+00:00",
       "featured": true
+    },
+    {
+      "id": "c8a1e773a434",
+      "source": "The Lever",
+      "headline": "How Democrats Can Hold Trump Accountable",
+      "excerpt": "For years, Wall Street has begged to get its hands on Americans’ retirement accounts. Trump just granted its wish.",
+      "link": "https://www.levernews.com/how-democrats-can-hold-trump-accountable/",
+      "published": "2026-12-24T23:05:00+00:00",
+      "featured": true
+    },
+    {
+      "id": "05bec1cbf4a7",
+      "source": "The Intercept",
+      "headline": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
+      "excerpt": "After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human...",
+      "link": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/",
+      "published": "2026-12-24T21:41:09+00:00",
+      "featured": true
+    },
+    {
+      "id": "f556b946dbd5",
+      "source": "ProPublica",
+      "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "excerpt": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+      "published": "2026-12-24T19:15:00+00:00",
+      "featured": false
     },
     {
       "id": "63f4b95347e9",
@@ -17,7 +44,7 @@
       "excerpt": "Why does ESPN suck now? A former ESPN host explains how corporate greed, gambling, and conflicts of interest brought down this beloved sports network.",
       "link": "https://substack.perfectunion.us/p/how-corporate-greed-sunk-espn",
       "published": "2026-12-24T14:26:28+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "cfdca2775c18",
@@ -26,24 +53,6 @@
       "excerpt": "New dead internet just dropped.",
       "link": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
       "published": "2026-12-24T14:01:00+00:00",
-      "featured": true
-    },
-    {
-      "id": "0a07cadf660c",
-      "source": "The Lever",
-      "headline": "Lever Weekly: Tidings Of Comfort And Accountability",
-      "excerpt": "Billionaire wish lists, AI protection rackets, and more from The Lever before the holiday break.",
-      "link": "https://www.levernews.com/lever-weekly-tidings-of-comfort-and-accountability/",
-      "published": "2026-12-24T13:57:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "894b8828fe82",
-      "source": "The Intercept",
-      "headline": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
-      "excerpt": "The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
-      "published": "2026-12-24T11:00:00+00:00",
       "featured": false
     },
     {
@@ -53,15 +62,6 @@
       "excerpt": "In Lebanon’s first formal indictment over the 2020 Beirut blast, dozens of officials and entities face negligence and other charges after years of political obstruction.",
       "link": "https://www.occrp.org/en/news/lebanon-judge-indicts-over-50-former-top-officials-over-2020-beirut-blast",
       "published": "2026-12-24T10:34:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "b05613a2b5f9",
-      "source": "ProPublica",
-      "headline": "The Most Read ProPublica Stories of 2026",
-      "excerpt": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/propublica-most-read-stories-2026",
-      "published": "2026-12-24T10:00:00+00:00",
       "featured": false
     },
     {
@@ -110,12 +110,21 @@
       "featured": false
     },
     {
-      "id": "29cc3d9ba373",
+      "id": "4810b6cedf06",
       "source": "Al Jazeera",
-      "headline": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-      "excerpt": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
-      "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-      "published": "2026-12-24T17:56:22+00:00",
+      "headline": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "excerpt": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "published": "2026-12-25T00:21:25+00:00",
+      "featured": false
+    },
+    {
+      "id": "9c7f0256a26b",
+      "source": "The Intercept",
+      "headline": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+      "excerpt": "The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for...",
+      "link": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
+      "published": "2026-12-24T20:33:40+00:00",
       "featured": false
     },
     {
@@ -128,30 +137,21 @@
       "featured": false
     },
     {
-      "id": "80c4b4667bfe",
-      "source": "The Intercept",
-      "headline": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-      "excerpt": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret...",
-      "link": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
-      "published": "2026-12-24T10:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "8dfbd130e935",
+      "id": "0a07cadf660c",
       "source": "The Lever",
-      "headline": "Texas Conservatives Race To Greenlight Big Tech And Big Oil Before Democrats Take Over",
-      "excerpt": "As Gov.-elect Gina Hinojosa prepares to take office, outgoing Gov. Greg Abbott and other Texas officials are rushing through semiconductor tax breaks, SpaceX land deals, and fossil fuel projects.",
-      "link": "https://www.levernews.com/texas-conservatives-race-to-greenlight-big-tech-and-big-oil-before-democrats-take-over/",
-      "published": "2026-12-23T22:01:57+00:00",
+      "headline": "Lever Weekly: Tidings Of Comfort And Accountability",
+      "excerpt": "Billionaire wish lists, AI protection rackets, and more from The Lever before the holiday break.",
+      "link": "https://www.levernews.com/lever-weekly-tidings-of-comfort-and-accountability/",
+      "published": "2026-12-24T13:57:00+00:00",
       "featured": false
     },
     {
-      "id": "68b6b4089906",
+      "id": "b05613a2b5f9",
       "source": "ProPublica",
-      "headline": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
-      "excerpt": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
-      "published": "2026-12-23T17:30:00+00:00",
+      "headline": "The Most Read ProPublica Stories of 2026",
+      "excerpt": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+      "published": "2026-12-24T10:00:00+00:00",
       "featured": false
     },
     {
@@ -218,21 +218,39 @@
       "featured": false
     },
     {
-      "id": "c30ee9c7f252",
+      "id": "f089590f2783",
       "source": "Al Jazeera",
-      "headline": "Yemen’s children take on the burden of feeding families as war rages",
-      "excerpt": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-      "published": "2026-12-24T17:38:04+00:00",
+      "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "excerpt": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "published": "2026-12-25T00:00:00+00:00",
       "featured": false
     },
     {
-      "id": "71a0fe6fc924",
+      "id": "894b8828fe82",
       "source": "The Intercept",
-      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "excerpt": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept.",
-      "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
-      "published": "2026-12-23T19:31:04+00:00",
+      "headline": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
+      "excerpt": "The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
+      "published": "2026-12-24T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "8dfbd130e935",
+      "source": "The Lever",
+      "headline": "Texas Conservatives Race To Greenlight Big Tech And Big Oil Before Democrats Take Over",
+      "excerpt": "As Gov.-elect Gina Hinojosa prepares to take office, outgoing Gov. Greg Abbott and other Texas officials are rushing through semiconductor tax breaks, SpaceX land deals, and fossil fuel projects.",
+      "link": "https://www.levernews.com/texas-conservatives-race-to-greenlight-big-tech-and-big-oil-before-democrats-take-over/",
+      "published": "2026-12-23T22:01:57+00:00",
+      "featured": false
+    },
+    {
+      "id": "68b6b4089906",
+      "source": "ProPublica",
+      "headline": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+      "excerpt": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
+      "published": "2026-12-23T17:30:00+00:00",
       "featured": false
     },
     {
@@ -251,24 +269,6 @@
       "excerpt": "From high-end villas to a Palm Jumeirah apartment, leaked property records expose the past and present Dubai real estate holdings of Ukrainians facing embezzlement-related charges back home, plus the purchases of their...",
       "link": "https://www.occrp.org/en/investigation/how-ukrainians-accused-of-corruption-at-home-snapped-up-luxury-real-estate-in-dubai",
       "published": "2026-12-23T15:18:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f4a5bea5ee8c",
-      "source": "ProPublica",
-      "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
-      "excerpt": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
-      "published": "2026-12-23T10:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "04f9b2d7b142",
-      "source": "The Lever",
-      "headline": "Abundance Turns Right — With Billionaire Backing",
-      "excerpt": "At the latest Abundance Conference, Democratic-aligned policy wonks preached deregulation, courted Republicans, and sidestepped how their agenda could benefit the billionaires funding their movement.",
-      "link": "https://www.levernews.com/abundance-turns-right-with-billionaire-backing/",
-      "published": "2026-12-21T22:55:59+00:00",
       "featured": false
     },
     {
@@ -317,21 +317,21 @@
       "featured": false
     },
     {
-      "id": "b3c8c962e8f8",
+      "id": "14ae11041615",
       "source": "Al Jazeera",
-      "headline": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-      "excerpt": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-      "link": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-      "published": "2026-12-24T17:21:51+00:00",
+      "headline": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "excerpt": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "published": "2026-12-24T23:37:00+00:00",
       "featured": false
     },
     {
-      "id": "d927dfcffd79",
+      "id": "80c4b4667bfe",
       "source": "The Intercept",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "excerpt": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD...",
-      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
-      "published": "2026-12-23T15:57:06+00:00",
+      "headline": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+      "excerpt": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret...",
+      "link": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+      "published": "2026-12-24T10:00:00+00:00",
       "featured": false
     },
     {
@@ -353,21 +353,21 @@
       "featured": false
     },
     {
-      "id": "f8cdaf774a16",
+      "id": "f4a5bea5ee8c",
       "source": "ProPublica",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "excerpt": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
-      "published": "2026-12-22T21:55:00+00:00",
+      "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "excerpt": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+      "published": "2026-12-23T10:00:00+00:00",
       "featured": false
     },
     {
-      "id": "83df03fbb0a6",
+      "id": "04f9b2d7b142",
       "source": "The Lever",
-      "headline": "The Hardship Economy Is Not Making Us Stronger",
-      "excerpt": "The difficulty is not making us great.",
-      "link": "https://www.levernews.com/the-hardship-economy-is-not-making-us-stronger/",
-      "published": "2026-12-21T18:10:20+00:00",
+      "headline": "Abundance Turns Right — With Billionaire Backing",
+      "excerpt": "At the latest Abundance Conference, Democratic-aligned policy wonks preached deregulation, courted Republicans, and sidestepped how their agenda could benefit the billionaires funding their movement.",
+      "link": "https://www.levernews.com/abundance-turns-right-with-billionaire-backing/",
+      "published": "2026-12-21T22:55:59+00:00",
       "featured": false
     },
     {
@@ -416,30 +416,30 @@
       "featured": false
     },
     {
-      "id": "646343febfd5",
+      "id": "00e860ad0f45",
       "source": "Al Jazeera",
-      "headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "excerpt": "Meta says it will appeal after court finds smart glasses enable covert filming.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-      "published": "2026-12-24T17:00:29+00:00",
+      "headline": "Libya’s eastern commander hands military command to son in succession move",
+      "excerpt": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "published": "2026-12-24T23:28:18+00:00",
       "featured": false
     },
     {
-      "id": "200359e96aa7",
+      "id": "71a0fe6fc924",
       "source": "The Intercept",
-      "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
-      "excerpt": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s...",
-      "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
-      "published": "2026-12-23T12:00:00+00:00",
+      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+      "excerpt": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept.",
+      "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+      "published": "2026-12-23T19:31:04+00:00",
       "featured": false
     },
     {
-      "id": "291a649393a3",
+      "id": "f8cdaf774a16",
       "source": "ProPublica",
-      "headline": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
-      "excerpt": "The post 2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/2026-newsroom-diversity-inclusion-report",
-      "published": "2026-12-22T19:00:00+00:00",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "excerpt": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "published": "2026-12-22T21:55:00+00:00",
       "featured": false
     },
     {
@@ -461,21 +461,21 @@
       "featured": false
     },
     {
+      "id": "83df03fbb0a6",
+      "source": "The Lever",
+      "headline": "The Hardship Economy Is Not Making Us Stronger",
+      "excerpt": "The difficulty is not making us great.",
+      "link": "https://www.levernews.com/the-hardship-economy-is-not-making-us-stronger/",
+      "published": "2026-12-21T18:10:20+00:00",
+      "featured": false
+    },
+    {
       "id": "a08031fbe84a",
       "source": "Dropsite News",
       "headline": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
       "excerpt": "Drop Site Latin America: December 19, 2026",
       "link": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
       "published": "2026-12-19T14:02:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "202cd2458a2f",
-      "source": "The Lever",
-      "headline": "You Love To See It: Labor Clause Is Coming To Town",
-      "excerpt": "Amazon workers deliver labor rights, a toy giant fails its saving throw, clean water scores a watershed win, and Google’s ultimatum backfires.",
-      "link": "https://www.levernews.com/you-love-to-see-it-labor-clause-is-coming-to-town/",
-      "published": "2026-12-19T13:51:00+00:00",
       "featured": false
     },
     {
@@ -506,30 +506,30 @@
       "featured": false
     },
     {
-      "id": "4fcc0b4fcbc6",
+      "id": "df322f4efbe3",
       "source": "Al Jazeera",
-      "headline": "Can India challenge China’s manufacturing dominance?",
-      "excerpt": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "published": "2026-12-24T17:00:00+00:00",
+      "headline": "What’s behind the $1 trillion US holiday shopping spree?",
+      "excerpt": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "published": "2026-12-24T22:08:21+00:00",
       "featured": false
     },
     {
-      "id": "099dcb13fe73",
+      "id": "d927dfcffd79",
       "source": "The Intercept",
-      "headline": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-      "excerpt": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first...",
-      "link": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
-      "published": "2026-12-22T21:22:24+00:00",
+      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "excerpt": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD...",
+      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "published": "2026-12-23T15:57:06+00:00",
       "featured": false
     },
     {
-      "id": "4cf38ec6a7ea",
+      "id": "291a649393a3",
       "source": "ProPublica",
-      "headline": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
-      "excerpt": "The post Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/illegal-trash-dumping-adobe-mountain-vandalism-charges",
-      "published": "2026-12-22T18:00:00+00:00",
+      "headline": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
+      "excerpt": "The post 2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/2026-newsroom-diversity-inclusion-report",
+      "published": "2026-12-22T19:00:00+00:00",
       "featured": false
     },
     {
