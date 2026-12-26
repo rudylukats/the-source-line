@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-25T18:43:35.204319+00:00",
+  "generated_at": "2026-12-26T01:11:37.488005+00:00",
   "articles": [
     {
-      "id": "08e0df6ba0d3",
+      "id": "251268dbdc4d",
       "source": "Al Jazeera",
-      "headline": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "excerpt": "This is a breaking news story.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-      "published": "2026-12-25T18:23:08+00:00",
+      "headline": "King Charles warns of technology’s potential for harm in Christmas message",
+      "excerpt": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "published": "2026-12-26T00:19:26+00:00",
+      "featured": true
+    },
+    {
+      "id": "b6f1607f87d1",
+      "source": "Dropsite News",
+      "headline": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
+      "excerpt": "Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.",
+      "link": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
+      "published": "2026-12-25T22:12:39+00:00",
       "featured": true
     },
     {
@@ -26,7 +35,7 @@
       "excerpt": "We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared...",
       "link": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
       "published": "2026-12-25T11:00:00+00:00",
-      "featured": true
+      "featured": false
     },
     {
       "id": "c8a1e773a434",
@@ -62,15 +71,6 @@
       "excerpt": "In Lebanon’s first formal indictment over the 2020 Beirut blast, dozens of officials and entities face negligence and other charges after years of political obstruction.",
       "link": "https://www.occrp.org/en/news/lebanon-judge-indicts-over-50-former-top-officials-over-2020-beirut-blast",
       "published": "2026-12-24T10:34:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "7be00661ab33",
-      "source": "Dropsite News",
-      "headline": "What the “USAID Files” Say About Imran Khan and Pakistan’s Military",
-      "excerpt": "An internal USAID report recommending funding for “democracy assistance” justified omitting Pakistan by citing anti-America sentiment among the Pakistani public and Imran Khan’s party.",
-      "link": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
-      "published": "2026-12-23T19:08:02+00:00",
       "featured": false
     },
     {
@@ -110,12 +110,12 @@
       "featured": false
     },
     {
-      "id": "873d6c47e828",
+      "id": "b5c8d942cae8",
       "source": "Al Jazeera",
-      "headline": "How is Iran exporting oil despite the US naval blockade?",
-      "excerpt": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "published": "2026-12-25T18:18:20+00:00",
+      "headline": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "excerpt": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "published": "2026-12-26T00:00:00+00:00",
       "featured": false
     },
     {
@@ -155,6 +155,15 @@
       "featured": false
     },
     {
+      "id": "7be00661ab33",
+      "source": "Dropsite News",
+      "headline": "What the “USAID Files” Say About Imran Khan and Pakistan’s Military",
+      "excerpt": "An internal USAID report recommending funding for “democracy assistance” justified omitting Pakistan by citing anti-America sentiment among the Pakistani public and Imran Khan’s party.",
+      "link": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
+      "published": "2026-12-23T19:08:02+00:00",
+      "featured": false
+    },
+    {
       "id": "98b669a9471e",
       "source": "OCCRP",
       "headline": "Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts",
@@ -170,15 +179,6 @@
       "excerpt": "One member of Congress has a plan to rein in super PACs’ billionaire-fueled political spending.",
       "link": "https://substack.perfectunion.us/p/want-to-unrig-elections-tax-big-campaign",
       "published": "2026-12-22T13:04:53+00:00",
-      "featured": false
-    },
-    {
-      "id": "cf0175d1f140",
-      "source": "Dropsite News",
-      "headline": "Chinese Intelligence Agents Took Control of The Intercept’s Tip Line",
-      "excerpt": "An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.",
-      "link": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach",
-      "published": "2026-12-21T14:17:32+00:00",
       "featured": false
     },
     {
@@ -218,12 +218,12 @@
       "featured": false
     },
     {
-      "id": "666f666d4667",
+      "id": "827300df60d8",
       "source": "Al Jazeera",
-      "headline": "Stampede at Nigeria Christmas charity event kills 19",
-      "excerpt": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "published": "2026-12-25T17:57:12+00:00",
+      "headline": "Pro-unification parties agree to form Northern Cyprus government",
+      "excerpt": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "published": "2026-12-25T23:50:58+00:00",
       "featured": false
     },
     {
@@ -272,12 +272,12 @@
       "featured": false
     },
     {
-      "id": "a6acad1e48c0",
+      "id": "cf0175d1f140",
       "source": "Dropsite News",
-      "headline": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
-      "excerpt": "War Brief: Episode 12",
-      "link": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
-      "published": "2026-12-20T17:05:35+00:00",
+      "headline": "Chinese Intelligence Agents Took Control of The Intercept’s Tip Line",
+      "excerpt": "An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.",
+      "link": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach",
+      "published": "2026-12-21T14:17:32+00:00",
       "featured": false
     },
     {
@@ -317,12 +317,12 @@
       "featured": false
     },
     {
-      "id": "9b23b41a22f0",
+      "id": "cad7b98529b5",
       "source": "Al Jazeera",
-      "headline": "Air attack kills two at Yemen fuel port",
-      "excerpt": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "published": "2026-12-25T17:51:58+00:00",
+      "headline": "AI Disaster Deadlines",
+      "excerpt": "Four powerful people put a date on an AI disaster, all within two weeks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "published": "2026-12-25T23:31:32+00:00",
       "featured": false
     },
     {
@@ -371,12 +371,12 @@
       "featured": false
     },
     {
-      "id": "1652ceaee318",
+      "id": "a6acad1e48c0",
       "source": "Dropsite News",
-      "headline": "“Step by Step”: How Jeffrey Epstein Tried to Lure Qatar’s Emir to His Private Island",
-      "excerpt": "Jeffrey Epstein spent over a year ghost-writing messages from a female assistant to Sheikh Tamim bin Hamad Al Thani and paid her travel expenses, hoping to arrange a liaison.",
-      "link": "https://www.dropsitenews.com/p/jeffrey-epstein-al-thani-qatar",
-      "published": "2026-12-20T16:58:01+00:00",
+      "headline": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
+      "excerpt": "War Brief: Episode 12",
+      "link": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
+      "published": "2026-12-20T17:05:35+00:00",
       "featured": false
     },
     {
@@ -416,12 +416,12 @@
       "featured": false
     },
     {
-      "id": "5f0a7d17db77",
+      "id": "c1b412e484f3",
       "source": "Al Jazeera",
-      "headline": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "excerpt": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "published": "2026-12-25T16:09:27+00:00",
+      "headline": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "excerpt": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "published": "2026-12-25T23:08:46+00:00",
       "featured": false
     },
     {
@@ -470,12 +470,12 @@
       "featured": false
     },
     {
-      "id": "a08031fbe84a",
+      "id": "1652ceaee318",
       "source": "Dropsite News",
-      "headline": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
-      "excerpt": "Drop Site Latin America: December 19, 2026",
-      "link": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
-      "published": "2026-12-19T14:02:11+00:00",
+      "headline": "“Step by Step”: How Jeffrey Epstein Tried to Lure Qatar’s Emir to His Private Island",
+      "excerpt": "Jeffrey Epstein spent over a year ghost-writing messages from a female assistant to Sheikh Tamim bin Hamad Al Thani and paid her travel expenses, hoping to arrange a liaison.",
+      "link": "https://www.dropsitenews.com/p/jeffrey-epstein-al-thani-qatar",
+      "published": "2026-12-20T16:58:01+00:00",
       "featured": false
     },
     {
@@ -506,12 +506,12 @@
       "featured": false
     },
     {
-      "id": "9da01ae76f6f",
+      "id": "1796e4ad86c8",
       "source": "Al Jazeera",
-      "headline": "Europe’s far right says it is saving Christmas; but from whom?",
-      "excerpt": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "published": "2026-12-25T15:11:51+00:00",
+      "headline": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "excerpt": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "published": "2026-12-25T22:13:39+00:00",
       "featured": false
     },
     {
